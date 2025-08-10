@@ -28,7 +28,6 @@ const Chat = () => {
   const [userText, setUserText] = useState(false);
   const [showTypeAMessage, setShowTypeAMessage] = useState(true);
   const [focus, setFocus] = useState(false);
-  const API_KEY = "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";
 
   const [open, setOpen] = useState(false);
   const [submitConfimModal, setSubmitConfimModal] = useState(false);
