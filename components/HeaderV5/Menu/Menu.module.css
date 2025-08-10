@@ -1,0 +1,22 @@
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.menu svg {
+  font-size: 24px !important;
+}
+
+.menu>p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 14px;
+}
+
+@media screen and (max-width:600px) {
+  .menu>p {
+    display: none;
+  }
+}

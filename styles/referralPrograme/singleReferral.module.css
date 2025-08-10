@@ -1,0 +1,205 @@
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap");
+.singleReferralContainer {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  max-width: 480px;
+
+  margin: auto;
+  box-shadow: 0px 3px 6px #00000029;
+  height: 100vh;
+}
+
+.singleReferralContainerBanner {
+  width: 90%;
+  height: 100px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 24px 0px;
+}
+
+.singleReferralContainer > h4 {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  width: 90%;
+  color: #2b2b2b;
+}
+
+.single_referral_instruction_head {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  width: 90%;
+  color: #2b2b2b;
+  margin: 20px 0 0 0;
+}
+
+.singleReferralContainer > a {
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e00646;
+
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  height: 40px;
+  color: #ffffff;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  margin: 18px 0px;
+  font-family: Jost;
+  color: #fff !important;
+}
+
+.singleReferralContainerCard {
+  display: flex;
+  align-items: center;
+  width: 90%;
+  height: 155px;
+  background: linear-gradient(224.97deg, #0e3f6c 2.25%, #266096 99.4%);
+  border-radius: 10px;
+  margin-top: 18px;
+  position: relative;
+}
+
+.singleReferralContainerCardCircleLeft {
+  position: absolute;
+  width: 21px;
+  height: 21px;
+  background-color: white;
+  border-radius: 50%;
+  left: -10px;
+}
+
+.singleReferralContainerCardCircleRight {
+  position: absolute;
+  width: 21px;
+  height: 21px;
+  background-color: white;
+  border-radius: 50%;
+  right: -10px;
+}
+.singleReferralContainerCardContent {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+.singleReferralContainerCardContent > h4 {
+  font-family: "Dancing Script";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  /* identical to box height */
+
+  color: #ffffff;
+}
+
+.singleReferralContainerCardContent > div {
+  width: 90%;
+
+  height: 46px;
+  margin: 10px 0px;
+  background: rgba(217, 217, 217, 0.2);
+  border: 1px dashed #ffffff;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.singleReferralContainerCardContent > div > p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 29px;
+  /* identical to box height */
+  padding-left: 15px;
+  color: #ffffff;
+}
+
+.singleReferralContainerCardContent > p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 14px;
+
+  color: rgba(255, 255, 255, 0.8);
+}
+.singleReferralContainerCardContent > a {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 8px;
+  line-height: 12px;
+  /* identical to box height */
+
+  color: #a7a7a7 !important;
+}
+
+.terms__policy__wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 10px;
+}
+
+.clipboard__copy__toast {
+  height: 48px;
+  width: 90%;
+  margin: 0 auto;
+  background-color: #31ccb0;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 14px;
+  border-radius: 5px;
+
+  position: fixed;
+  bottom: 10px;
+  right: 5%;
+  left: 5%;
+  animation: shake linear 0.5s;
+}
+
+@keyframes shake {
+  0% {
+    transform: rotate(5deg);
+  }
+
+  20% {
+    transform: rotate(0deg);
+  }
+  40% {
+    transform: rotate(5deg);
+  }
+  60% {
+    transform: rotate(0deg);
+  }
+  80% {
+    transform: rotate(5deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}

@@ -1,0 +1,73 @@
+pipeline {
+    agent {label 'Jenkins_slave'}
+    environment {
+        AWS_ACCOUNT_ID="796470438857"
+        AWS_DEFAULT_REGION="ap-south-1" 
+        IMAGE_REPO_NAME="staging-frontend-ingress-nextjs"
+        IMAGE_TAG="${env.GIT_COMMIT}"
+        REPOSITORY_URI = "${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_DEFAULT_REGION}.amazonaws.com/${IMAGE_REPO_NAME}"
+        registryCredential = "awsdev"
+        EKS_CLUSTER="rld-stg-eks"
+    }
+   
+    stages {
+
+    // Tests
+    // stage('Unit Tests') {
+    //   steps{
+    //     script {
+    //       sh 'pip freeze'
+    //     }
+    //   }
+    // }
+        
+    stage('Replace credentials') {
+      steps{
+        script {
+          sh 'sed -i -e "s/devf.redcliffelabs.com/qa.redcliffelabs.com/g" config/Axios.js'
+          sh 'sed -i -e "s/devf.redcliffelabs.com/qa.redcliffelabs.com/g" next.config.js'
+        }
+      }
+    }
+
+    // Building Docker images
+    stage('Building image') {
+      steps{
+        script {
+          dockerImage = docker.build "${IMAGE_REPO_NAME}:${IMAGE_TAG}"
+        }
+      }
+    }
+   
+    // Uploading Docker images into AWS ECR
+    stage('Pushing to ECR') {
+     steps{  
+         script {
+			docker.withRegistry("https://" + REPOSITORY_URI, "ecr:${AWS_DEFAULT_REGION}:" + registryCredential) {
+                    	dockerImage.push()
+                	}
+         }
+        }
+      }
+      
+    stage('Deploy') {
+     steps{
+            withAWS(credentials: registryCredential, region: "${AWS_DEFAULT_REGION}") {
+                script {
+                  sh 'aws eks --region ap-south-1 update-kubeconfig --name $EKS_CLUSTER'
+                  sh 'kubectl set image deployment/staging-frontend-nextjs staging-frontend-nextjs=$REPOSITORY_URI:$IMAGE_TAG -n redcliffelabs-staging'
+                  sh 'kubectl rollout status deployment staging-frontend-nextjs -n redcliffelabs-staging'
+                  sh 'aws cloudfront create-invalidation --distribution-id=E15OSZE3GM3MFG --paths "/*"'
+                }
+            } 
+        }
+      }      
+      
+    }
+    
+    post { 
+      always {
+          slackSend baseUrl: "https://hooks.slack.com/services/", channel: "#redcliffelabs_crm", color: "#439FE0", message: "Build Started: ${env.JOB_NAME} with commit id ${env.GIT_COMMIT}   ${JENKINS_URL}/job/${JOB_NAME}/lastBuild/consoleText", tokenCredentialId: 'slack-redcliffelabs-crm'
+        }
+      }
+}

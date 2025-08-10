@@ -1,0 +1,21 @@
+@import "/styles/responsive";
+
+.editBooking {
+  &__container {
+    margin-top: 23px;
+    padding: 0 16px;
+  }
+}
+
+@include respond(desktop) {
+  .editBooking {
+    max-width: 1040px;
+      margin: auto;
+  }
+
+  .bookingsOrReportsSwitch {
+    button {
+      cursor: pointer;
+    }
+  }
+}

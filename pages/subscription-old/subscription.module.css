@@ -1,0 +1,109 @@
+.subscriptionBanner{
+    background:url("https://staticcdn.redcliffelabs.com/media/gallary-images/None/a30f8f89-acff-430a-be95-a6c6d132b246.png");
+    width: 100%;
+    height: 148px;
+    background-size: 100% 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 4rem auto;
+}
+
+.model {
+    position: absolute;
+    top: 47%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+.content{
+    height: 9rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+}
+
+.content > span{
+    color: #D3D3D3;
+    font-size: 1.4rem;
+}
+.content > p{
+   
+    font-size: 1.2rem;
+}
+
+.bannerText{
+    font-size: 2.8rem;
+    font-weight: 500;
+}
+
+.bottomBanner{
+    background: url("https://staticcdn.redcliffelabs.com/media/gallary-images/None/d68244b0-4237-430f-a37a-b38fbdac6030.png");
+    height: 132px;
+    width: 100%;
+    background-size: 100% 100%;
+    margin: 4rem auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    color: #fff;
+}
+ 
+.cardParent{
+    display: flex;
+}
+.list{
+    width: 50%;
+}
+
+.widthDiv{
+    max-width: 114rem;
+    /* border: 1px solid; */
+    margin: 2rem auto;
+}
+
+@media(max-width:780px){
+.cardParent{
+    flex-direction: column;
+}
+.subscriptionBanner{
+    width: 100%;
+    height: 238px;
+    background-size: 100% 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 4rem auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.content{
+    height: 12rem;
+}
+.bannerText{
+    font-size: 3rem;
+    font-weight: 500;
+
+}
+.bottomBanner{
+    height: 139px;
+width: 100%;
+background-size: 100% 100%;
+margin: 4rem auto;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+font-size: 1.5rem;
+color: #fff;
+}
+.list{
+    width: 100%;
+}
+ 
+}

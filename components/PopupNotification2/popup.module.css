@@ -1,0 +1,182 @@
+.main_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+  }
+  
+  .main_container > .popup_container {
+    box-shadow: 0px 3px 6px #00000029;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+  
+  .popup_container > .popup_sec1 {
+    background: url(https://staticcdn.redcliffelabs.com/media/gallary-file/None/a0b76825-778e-45b6-85bd-a08c39d6a9a8.png);
+    padding: 2rem;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 10px 10px 0 0;
+  }
+  
+  .popup_sec1 > .popup_sec1Logo > Image {
+    width: 120px;
+    height: auto;
+  }
+  
+  .popup_sec1 > .popup_sec1Text > p {
+    font-size: 32px;
+    font-weight: 500;
+    text-align: center;
+    color: #fff;
+  }
+  
+  .popup_container > .popup_sec2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 4rem 6rem;
+  }
+  
+  .popup_sec2 > .popup_sec2Cards {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+  }
+  
+  .popup_sec2Cards > .popup_sec2Card {
+    border: 1px solid #2e2e2e;
+    border-radius: 10px;
+    padding: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  
+  .popup_sec2Card > .sec2card_Heading {
+    color: #0e3f6c;
+    font-size: 2.4rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 0rem;
+  }
+  
+  .popup_sec2Card > .sec2card_Para {
+    color: #0e3f6c;
+    font-size: 1.9rem;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 0rem;
+    line-height: 1.2;
+  }
+  
+  .popup_sec2 > .popup_sec2Btn {
+    margin-top: 2rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: #fff;
+  }
+  
+  .popup_sec2 > .popup_sec2Btn > p {
+    font-size: 1.9rem;
+    font-weight: 500;
+    color: #0e3f6c;
+  }
+  
+  .popup_sec2 > .popup_sec2Btn > a {
+    background-color: #e5184e;
+    padding: 8px 22px;
+    border-radius: 10px;
+    font-size: 2.4rem;
+    font-weight: 500;
+    border: none;
+    user-select: none;
+    color: #fff;
+  }
+  
+  .notificationPopup_modal_root {
+    z-index: 1250 !important;
+  }
+  
+  
+  @media (max-width: 620px) {
+    .popup_container > .popup_sec2 {
+      padding: 4rem;
+    }
+  
+    .popup_sec2Cards > .popup_sec2Card {
+      padding: 2rem;
+    }
+  }
+  
+  @media (max-width: 620px) {
+    .popup_container > .popup_sec2 {
+      padding: 4rem 2rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .popup_sec1 > .popup_sec1Logo > Image {
+      width: 25px;
+      height: auto;
+    }
+  
+    .popup_sec1 > .popup_sec1Text > p {
+      font-size: 22px;
+      font-weight: 400;
+      line-height: 1.4;
+    }
+  
+    .popup_container > .popup_sec2 {
+      padding: 3rem 1rem;
+    }
+  
+    .popup_sec2Cards > .popup_sec2Card {
+      padding: 0.5rem;
+    }
+  
+    .popup_sec2Cards > .popup_sec2Card > Image {
+      width: 25px;
+      height: auto;
+    }
+  
+    .popup_sec2Card > .sec2card_Heading {
+      font-size: 2rem;
+    }
+  
+    .popup_sec2Card > .sec2card_Para {
+      font-size: 1.5rem;
+    }
+  
+    .popup_sec2 > .popup_sec2Btn > p {
+      font-size: 2.4rem;
+    }
+  
+    .popup_sec2 > .popup_sec2Btn > a {
+      font-size: 2.2rem;
+    }
+  }
+  
+  @media (max-width: 390px) {
+    .popup_container > .popup_sec2 {
+      padding:2rem 1rem;
+    }
+  }
+  
+  @media (max-width: 340px) {
+    .popup_container > .popup_sec2 {
+      padding: 2rem 1rem;
+    }
+  
+    .popup_sec2Cards > .popup_sec2Card {
+      padding: 0.5rem;
+    }
+  }
+  

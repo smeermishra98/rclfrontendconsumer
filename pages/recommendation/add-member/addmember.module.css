@@ -1,0 +1,91 @@
+.container_for_add_member {
+  padding: 30px 16px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 5px;
+}
+
+.add_new_member_btn {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 21px;
+  color: #164978;
+  height: 48px;
+  width: 100%;
+  background: #fff;
+  border-radius: 15px;
+  border: 1px solid #164978;
+  margin-top: 10px;
+}
+
+.empty_screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  row-gap: 20px;
+}
+
+.empty_screen span {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 29px;
+  text-align: center;
+  color: #000;
+}
+
+.select__heading {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: #2b2b2b;
+}
+
+@media (min-width: 601px) and (max-width: 1100px){
+  .container {
+    margin-top: 28px;
+    padding: 0;
+  }
+
+  .add_new_member_btn {
+    height: 60px;
+    width: 520px;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 27px;
+    cursor: pointer;
+  }
+
+  .container_for_add_member {
+    padding: 16px;
+    margin-bottom: 40px;
+    gap: 10px;
+  }
+  .select__heading {
+    display: none;
+  }
+}
+
+@media (min-width: 1101px) {
+  .container {
+    margin-top: 28px;
+  }
+
+  .add_new_member_btn {
+    height: 60px;
+    width: 520px;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 27px;
+    cursor: pointer;
+  }
+
+  .container_for_add_member {
+    padding: 0;
+    margin-bottom: 40px;
+    gap: 10px;
+  }
+  .select__heading {
+    display: none;
+  }
+}

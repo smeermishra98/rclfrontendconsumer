@@ -1,0 +1,140 @@
+.modalRoot {
+  z-index: 1250;
+}
+.modalOverlay {
+  background: #17181a36 !important;
+}
+.modalModal {
+  max-height: 90vh;
+  width: 50rem;
+  margin-top: 0 !important;
+  border-radius: 7px !important;
+}
+.container {
+  background-color: #fff;
+}
+.cityDiv {
+  height: auto;
+  margin-top: 3rem;
+}
+.enterCity {
+  color: #707070;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.citySelect {
+  margin-top: 0;
+  margin-left: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  width: calc(100% - 2rem);
+  height: 4rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0.5rem;
+}
+.locIcon {
+  font-size: 2rem;
+  margin-right: 1rem;
+  margin-left: 0.5rem;
+  color: gray;
+}
+.cityInput {
+  border: none;
+  font-size: 1.7rem;
+  width: 100%;
+}
+.cityList {
+  width: calc(100% - 2rem);
+  margin-left: 0.5rem;
+  border: 1px solid gainsboro;
+  border-top: none;
+  padding: 0.5rem;
+  /* padding-top: 0; */
+  /* margin-left: 0.5rem; */
+}
+.city {
+  font-size: 1.5rem;
+  cursor: grab;
+  padding: 0.5rem;
+  /* border-bottom: 1px solid #ccc; */
+  /* margin-left: 0.5rem; */
+}
+.city:hover {
+  background: #faf4f4;
+}
+.addressSelect {
+  height: auto;
+}
+.addressForm {
+  position: relative;
+  height: auto;
+}
+.addressFormAddresses {
+  overflow-y: scroll;
+  max-height: calc(90vh - 27rem);
+}
+.addressFormAddresses::-webkit-scrollbar {
+  display: none;
+}
+.addressFormSubmit {
+  background-color: #db406a;
+  opacity: 1;
+  height: 5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: 400;
+  font-size: 3rem;
+  margin: 0 auto;
+  display: block;
+  width: 25rem;
+  position: sticky;
+  bottom: 0;
+}
+.addressDiv {
+  padding: 1rem 2rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  display: flex;
+  margin: auto;
+  margin-bottom: 1rem;
+  color: rgba(126, 109, 109, 0.904) !important;
+  width: 90%;
+}
+.addressDiv:hover {
+  outline: 0;
+  box-shadow: 5px 5px 15px #00000029;
+  transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  transform: scale(1.025);
+  border: none;
+}
+.addressDivDetails {
+  width: 100%;
+}
+.addressDivAddressHead {
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+.addressDivAddress {
+  font-size: 1.6rem;
+  font-weight: 400;
+  margin-bottom: 2rem;
+}
+.addressDivPriceHead {
+  font-weight: 500;
+  font-size: 1.7rem;
+  line-height: 1.5rem;
+}
+.addressDivPrice {
+  color: #31ccb0;
+  font-size: 1.5rem;
+  font-weight: 500;
+  font-family: Jost, sans-serif;
+  display: block;
+}
+.addressDivRadio {
+  height: 5rem;
+}

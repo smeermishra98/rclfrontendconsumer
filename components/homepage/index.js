@@ -1,0 +1,15 @@
+export { default as HomePageBanners } from "./banners/banners";
+export { default as DownloadApp } from "./downloadApp/downloadApp";
+export { default as FAQNew } from "./faqNew/faqNew";
+export { default as HowItWorks } from "./howItWorks/howItWorks";
+export { default as MyHealth } from "./myHealth/myHealth";
+export { default as OurServicesNew } from "./ourServicesNew/ourServicesNew";
+export { default as PackageCategories } from "./packageCategories/packageCategories";
+export { default as PackageRecommendation } from "./packageRecommendation/packageRecommendation";
+export { default as PackagesCarousel } from "./packagesCarousel/packagesCarousel";
+export { default as PackagesImagesCarousel } from "./packagesImagesCarousel/packagesImagesCarousel";
+export { default as ReportsDownload } from "./reportsDownload/reportsDownload";
+export { default as TestimonialsNew } from "./testimonialsNew/testimonialsNew";
+export { default as WhatMakesUsSpecial } from "./whatMakesUsSpecial/whatMakesUsSpecial";
+export { default as WhyChooseUsNew } from "./whyChooseUsNew/whyChooseUsNew";
+export { default as DoctorReview } from "./DoctorReview/DoctorReview";

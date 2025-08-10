@@ -1,0 +1,179 @@
+.faq_header {
+    background-color: #0e3f6c;
+    width: 100%;
+    color: #ffffff;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* font-size: 24px; */
+  }
+  .faq_header >h1{
+    font-size: 24px;
+    font-weight: 400;
+  }
+  
+  .faq_breadcrumb {
+    background-color: #f6f6f6;
+    font-size: 16px;
+    padding: 2rem 7rem;
+  }
+  
+  .faq_breadcrumbText {
+    cursor: pointer;
+  }
+  
+  .faq_breadcrumbText > span {
+    font-weight: 600;
+  }
+  .faq_faq44{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #0E3F6C;
+      font-size: 24px;
+      padding: 3rem;
+      
+  }
+  .faq_faq44Mobile{
+    display: none;
+  }
+  .faq_faq44 >h1{
+      font-size: 24px;
+  }
+
+  .mainCont {
+    width: 100%;
+  }
+  /* .faqContainer {
+  } */
+  .faq {
+    border-radius: 5px;
+    border: 1px solid #D6D6D6;
+    max-width: 1280px;
+    margin: 1.4rem auto;
+    /* background: #f1f5f9; */
+    padding: 2.2rem;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: gray;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+  }
+
+  .faqs {
+    max-width: 1280px;
+    padding: 2.2rem;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0e3e6c;
+    color: #fff;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+  
+  .faq2 {
+    border-radius: 5px;
+    border: 1px solid #D6D6D6;
+    max-width: 1280px;
+    margin: 1.4rem auto;
+    /* background: #f1f5f9; */
+    padding: 2.2rem;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: gray;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+  }
+  .faq:hover {
+    outline: 2px solid #D6D6D6;
+    background-color: #F6F6F6;
+  }
+  .faqExpand {
+    background-color: #0e3e6c;
+    color: #fff;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    outline: 2px solid gainsboro;
+  }
+  .faq > span > svg {
+    color: black;
+    font-size: 1.5rem;
+  }
+  .faq > span > svg:hover {
+    background-color: white;
+  }
+  .faqs> span > svg {
+    color: black;
+    font-size: 1.5rem;
+  }
+  .faqs > span > svg:hover {
+    background-color: white;
+  }
+  .faqExpand > span > svg:hover {
+    background-color: #0e3e6c;
+  }
+  .faqExpand > span > svg {
+    color: #fff;
+    font-size: 3rem;
+  }
+  .answer {
+    padding: 1.5rem;
+    /* background: #f1f5f9; */
+    border: 1px solid #D6D6D6;
+    margin-top: -12px;
+    color: #666;
+    font-size: 1.65rem;
+  }
+  .answer2 {
+    padding: 16px;
+    background: #f1f5f9;
+    border: 1px solid #D6D6D6;
+    /* margin-top: -12px; */
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 15px;
+  }  
+  @media(max-width:780px){
+    .faq_breadcrumb{
+        background-color: #f6f6f6;
+        font-size: 16px;
+        height: 7rem;
+        padding: 1.8rem;
+        
+      }
+      .faq_header {
+        background-color: #0e3f6c;
+        width: 100%;
+        color: #ffffff;
+        height: 200px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* font-size: 24px; */
+      }
+      .faq_faq44{
+        display: none;
+      }
+      .faq_faq44Mobile{
+        display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #0E3F6C;
+      font-size: 24px;
+      padding: 3rem;
+
+      }
+      .faq_faq44Mobile > h1{
+        font-size: 24px;
+      }
+    
+}
+  

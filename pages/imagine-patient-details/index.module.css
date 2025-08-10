@@ -1,0 +1,399 @@
+.add_more_test_div > button {
+    width: 100%;
+    color: #31CCB0;
+    background: white;
+    border: 1px solid #31CCB0;
+    padding: 0.5rem;
+    font-size: 1.6rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.familyMembersDiv{
+    border: 1px solid #e6e7e8;
+    width: 100%;
+    border-radius: 5px;
+    padding: 2rem;
+    padding-bottom: 4rem;
+}
+.selectPeople > p {
+    color: #0E3F6C;
+    font-size: 2.2rem;
+    font-weight: 600;
+    margin: 1rem 0 3rem 0;
+}
+.select_people_card {
+    border: 1px solid #e6e7e8;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 1rem 0;
+    border-radius: 10px;
+}
+.name_and_relation > p{
+    font-size: 1.5rem;
+    /* color: #0E3F6C; */
+    /* font-weight: 600; */
+}
+.name_and_relation_cart > p {
+    font-size: 1.5rem;
+    color: #0E3F6C;
+    font-weight: 600;
+}
+.people_image > img {
+    width: 8rem;
+    border-radius: 50%;
+}
+.grid_select_people {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column-gap: 4rem;
+    grid-row-gap: 2rem;
+}
+
+.add_patients_btn_div {
+    width: 100%;
+    margin: 3rem 0 3rem 0;
+    display: flex;
+    justify-content: center;
+}
+.add_patients_btn_div > button {
+    font-size: 2rem;
+    color: #31CCB0;
+    border: 1px solid #31CCB0;
+    background: white;
+    border-radius: 5px;
+    /* padding: 1rem 10rem; */
+    padding: 1rem 0rem;
+    width: 50rem;
+    font-weight: 500;
+    box-shadow: 0px 3px 6px #00000029;
+}
+
+.family_member_with_package {
+    border: 1px solid #e6e7e8;
+    width: 90%;
+    padding: 17px;
+    border-radius: 5px;
+    margin-left: 5%;
+    margin-top: 1rem;
+}
+.familyMember_card {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #e6e7e8;
+    justify-content: space-between;
+
+    padding-bottom: 2rem;
+}
+.familyMember_card > img {
+    width: 8rem;
+    border-radius: 50%;
+    margin-right: -4rem;
+ 
+}
+
+.familyMember_card > svg {
+    font-size: 3rem;
+    color: #E5184E;
+}
+.package_pricing_family {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    border-bottom: 1px solid #e6e7e8;
+}
+.package_pricing_family > .package_name_area {
+    width: 60%;
+    padding-right: 3px;
+}
+.package_pricing_family > .pricing_area {
+    width: 40%;
+    display: flex;
+    align-items: center;
+}
+.package_pricing_family > span{
+    font-size: 1.5rem;
+    color: #0E3F6C;
+    font-weight: 600;
+}
+#red_mrp {
+    color: #E5184E;
+    margin-right: 5px;
+}
+#pack_price {
+    font-size: 2.4rem;
+}
+
+
+
+
+.neonBox {
+    border: 0.5px solid #e6e7e8;
+    opacity: 1;
+    margin-bottom: 3rem;
+    border-radius: 5px;
+}
+
+.neonBox>span {
+    font-weight: 600;
+    color: gray;
+}
+
+.topDiv_form {
+    font-size: 1.8rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.patientDetails {
+    max-width: 1250px;
+    margin: auto;
+}
+
+.patientForm>h1 {
+    color: rgb(49, 204, 176);
+    font-size: 2.5rem;
+    font-weight: 500;
+    margin: 1rem 0;
+}
+
+.patientLabel {
+    color: #A7A7A7;
+    font-size: 1.8rem !important;
+}
+
+.patentInput {
+    font-size: 1.8rem;
+    font-weight: 500;
+    border: 1px solid #A7A7A7;
+    padding: 0 1rem;
+    width: 50%;
+    outline: none;
+    height: 4rem;
+    margin: 1rem 0;
+    background: #FAFAFA 0% 0% no-repeat padding-box;
+    border: 0.20000000298023224px solid #A2A2A2;
+    border-radius: 5px;
+    opacity: 1;
+    color: #666 !important;
+}
+
+
+.patientForm {
+    margin-top: 1rem;
+    margin-bottom: 3rem;
+    width: 100%;
+    padding: 2rem;
+
+}
+
+.miniInput {
+    text-align: center;
+    font-size: 1.8rem;
+    width: 100px !important;
+}
+
+.bottom_form {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.d_flex {
+    display: flex;
+}
+
+.flex_column {
+    flex-direction: column;
+}
+
+/** */
+.maleFemale span input {
+    display: none;
+}
+
+.maleFemale span label {
+    text-align: center;
+    font-size: 1.8rem;
+    width: 100px !important;
+}
+
+.maleFemale span input:checked~label.male {
+    color: #fff;
+    border: 1px solid #31CCB0;
+}
+
+.maleFemale span input:checked~label.female {
+    color: #A7A7A7;
+    border-color: #31CCB0;
+    background-color: #eeeeee;
+}
+
+/** */
+
+.patientGenderBox {
+    width: 48%;
+}
+
+.patientGenderBox label {
+    position: relative;
+    cursor: pointer;
+    text-align: left;
+}
+
+.patientGenderBox label input {
+    display: none;
+}
+
+.patientGenderBox label span {
+    position: relative;
+    display: inline-block;
+    font-size: 1.8rem;
+    margin: 0.25rem;
+    width: 100px;
+    padding: 0.5rem;
+    transition: background-color 0.5s ease-out;
+    border: 0.5px solid #707070;
+    text-align: center;
+}
+
+.patientGenderBox label input:checked~span {
+    color: #fff;
+    border: 1px solid #31CCB0;
+}
+
+.patientGenderBox label input:checked~span.male {
+    color: #31CCB0 !important;
+    border-color: #31CCB0;
+    background-color: #eeeeee;
+}
+
+.patientGenderBox label input:checked~span.female {
+    color: #31CCB0 !important;
+    border-color: #31CCB0;
+    background-color: #eeeeee;
+}
+
+
+/*.male,.female{padding: 0!important;}*/
+.disabledButton {
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+.disabledButton:hover {
+    cursor: not-allowed !important;
+}
+
+.patientForm .error {
+    font-size: 1.5rem;
+    height: 1.5rem;
+}
+
+.patientPincode {
+    width: 50%;
+}
+
+.cityAndPincode .d_flex {
+    display: flex;
+    width: 48%;
+    position: relative;
+}
+
+.patientPincode {
+    width: 100%;
+    position: absolute;
+    top: 77px;
+    z-index: 9999;
+}
+
+.patientPincode .pincodeError {
+    padding: 0 10px;
+    margin-bottom: 3rem;
+}
+
+.cityAndPincode .patentInput {
+    width: 100%;
+}
+
+
+@media (max-width : 780px) {
+    .grid_select_people {
+        grid-template-columns: 1fr;
+    }
+    .add_patients_btn_div > button {
+        width: 30rem;
+    }
+    .family_member_with_package{
+        width: 100%;
+        margin-left: 0;
+    }
+    .patentInput {
+        font-size: 1.5rem;
+        border: 1px solid #A7A7A7;
+        padding: 0 1rem;
+        width: 100%;
+        outline: none;
+        height: 4rem;
+        margin: 1rem 0;
+        background: #FAFAFA 0% 0% no-repeat padding-box;
+        border: 0.20000000298023224px solid #A2A2A2;
+        border-radius: 5px;
+        opacity: 1;
+    }
+
+    .patientDetails {
+        margin-top: 5rem;
+    }
+
+    .patient-margin {
+        margin-top: 0rem;
+    }
+
+    .patient-detail {
+        margin-top: 2rem;
+    }
+
+    .patientLabel {
+        color: #A7A7A7;
+        font-size: 1.5rem;
+    }
+
+    .miniInput {
+        text-align: center;
+        font-size: 1.8rem;
+        width: 75px !important;
+    }
+
+    
+
+    .patientPincode {
+        top: 60px;
+    }
+
+    /* .patientForm .error {
+        font-size: 1rem;
+    } */
+
+    /*.male,.female{padding: 0 0.5rem!important;}*/
+    /*.patientGenderBox{width: unset;}*/
+}
+
+@media (min-width: 781px) and (max-width: 1024px) {
+    .patientPincode {
+        top: 60px;
+    }
+}
+.backIcon {
+    display: flex;
+    align-items: center;
+    color: gray;
+    margin: 1rem auto;
+    max-width: 1250px;
+    font-size: 2rem;
+}

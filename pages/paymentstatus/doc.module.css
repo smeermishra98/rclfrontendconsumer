@@ -1,0 +1,39 @@
+.textThank {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #f5f5f5;
+    padding: 50px 0;
+    width: 97.9vw;
+    margin:auto;
+}
+.textThank p{
+color: #e43e3d;
+font-size: 2.4rem;
+font-weight: 500;
+text-align: center;
+}
+.logoDiv{
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+width: 100%;
+}
+.logoDiv img{
+margin: 50px;
+display: flex;
+flex-direction: column;
+position: relative;
+max-width: 150px;
+height: auto;
+
+}
+.textThank h1{
+    font-size: 1.8rem;
+    font-weight: 500;
+    color: #707070;
+    margin-top: 18px;
+
+}

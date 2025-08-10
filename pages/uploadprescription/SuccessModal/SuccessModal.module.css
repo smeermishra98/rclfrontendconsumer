@@ -1,0 +1,17 @@
+.success__modal__container {
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.success__modal__container > h4 {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  display: flex;
+  align-items: center;
+  color: #31ccb0;
+  text-align: center;
+}

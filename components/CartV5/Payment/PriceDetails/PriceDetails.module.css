@@ -1,0 +1,308 @@
+.head {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: #2E2E2E;
+}
+
+.wrapper {
+  border: 1px solid #D9D9D9;
+  border-radius: 15px;
+  /* padding: 20px 16px 0; */
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 20px;
+}
+
+.details {
+  display: flex;
+  padding: 0 16px;
+  align-items: center;
+  justify-content: space-between;
+
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #2F3032;
+}
+
+.details>p {
+  flex-basis: 100%;
+}
+
+.details>span {
+  flex-shrink: 0;
+  margin-left: 8px;
+}
+
+.additionalOfferMsg {
+  padding: 0 16px;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #0E3F6C;
+  margin-top: -10px;
+}
+
+.additionalOfferMsg>em {
+  font-style: normal;
+  font-weight: 500;
+}
+
+.amountDetails {
+  background: linear-gradient(223.23deg, rgba(255, 255, 255, 0.5) -39.74%, rgba(249, 224, 219, 0.5) 94.44%);
+  padding: 10px 16px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 21px;
+  border-radius: 0 0 15px 15px;
+}
+
+.infoIcon {
+  font-size: 2rem !important;
+  margin-left: 5px;
+  vertical-align: text-top;
+}
+
+.collectionChargesDrawer {
+  min-height: 150px;
+}
+
+.collectionDrawerHeadCont {
+  padding: 20px 16px;
+  border: 1px solid #D9D9D9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.collectionDrawerHeadCont>h6 {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  color: #2B2B2B;
+}
+
+.collectionDrawerHeadCont>svg {
+  font-size: 2.5rem;
+}
+
+.collectionChargesMsgCont {
+  padding: 16px;
+}
+
+.collectionChargesMsgCont>p {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  color: #2B2B2B;
+}
+
+.collectionChargesMsgCont>p>em {
+  color: #0e3f6c;
+  font-style: normal;
+  font-weight: 500;
+}
+
+.diagnosticChargesDrawer {
+  min-height: 150px;
+}
+
+.diagnosticDrawerHeadCont {
+  padding: 20px 16px;
+  border: 1px solid #D9D9D9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.diagnosticDrawerHeadCont>h6 {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  color: #2B2B2B;
+}
+
+.diagnosticDrawerHeadCont>svg {
+  font-size: 2.5rem;
+}
+.diagnosticChargesMsgCont {
+  padding: 16px;
+}
+
+.diagnosticChargesMsgCont>p {
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 18px;
+  color: #2B2B2B;
+}
+.diagnosticChargesMsgCont>p:nth-child(2){
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 20px;
+  color: #2B2B2B;
+  padding: 15px 0 0 20px;
+}
+
+.discountInfoCont {
+  padding: 16px;
+}
+
+.discountInfoCont>p {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  color: black;
+}
+
+.couponBreakdownDetailsCont {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  margin-top: 15px;
+}
+
+.couponBreakdownDetails {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.couponBreakdownDetails:first-child {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.couponBreakdownDetails:last-child {
+  font-weight: 600;
+}
+
+@media screen and (min-width:601px) {
+  .head {
+    font-size: 21px;
+    line-height: 31px;
+  }
+
+  .details {
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .additionalOfferMsg {
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .amountDetails {
+    font-size: 16px;
+    line-height: 23px;
+  }
+
+  .collectionChargesDrawer {
+    width: 450px;
+  }
+
+  .collectionDrawerHeadCont>h6 {
+    font-size: 21px;
+    line-height: 31px;
+  }
+
+  .collectionDrawerHeadCont>svg {
+    cursor: pointer;
+  }
+  
+  .collectionChargesMsgCont>p {
+    font-size: 16px;
+    line-height: 23px;
+  }
+
+  .diagnosticChargesDrawer {
+    width: 450px;
+  }
+  .diagnosticDrawerHeadCont>h6 {
+    font-size: 21px;
+    line-height: 31px;
+  }
+
+  .diagnosticDrawerHeadCont>svg {
+    cursor: pointer;
+  }
+  .diagnosticChargesMsgCont>p {
+    font-size: 16px;
+    line-height: 23px;
+  }
+  .diagnosticChargesMsgCont>p:nth-child(2){
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #2B2B2B;
+    padding: 15px 0 0 20px;
+  }
+  .zeroAmount {
+    margin-top: 20px;
+    border-radius: 15px;
+    /* background: rgba(249, 224, 219, 0.5); */
+    background: linear-gradient(223.23deg, rgba(255, 255, 255, 0.5) -39.74%, rgba(219, 245, 249, 0.5) 94.44%);
+    font-weight: 400 !important;
+    padding: 10px 10px !important;
+  }
+
+  .infoIcon {
+    cursor: pointer;
+  }
+
+  /* .couponBreakdown {
+    width: 450px;
+    padding: 20px;
+  }
+
+  .couponBreakdown>h6 {
+    font-size: 18px;
+  } */
+
+  .discountInfoCont {
+    padding: 16px;
+  }
+
+  .discountInfoCont>p {
+    font-size: 16px;
+    line-height: 23px;
+    font-weight: 500;
+  }
+
+  .couponBreakdownDetailsCont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    margin-top: 15px;
+  }
+
+  .couponBreakdownDetails {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    color: #2F3032;
+    width: 100%;
+  }
+
+  .couponBreakdownDetails:first-child {
+    font-weight: 600;
+    margin-bottom: 5px;
+  }
+
+  .couponBreakdownDetails:last-child {
+    font-weight: 600;
+  }
+}

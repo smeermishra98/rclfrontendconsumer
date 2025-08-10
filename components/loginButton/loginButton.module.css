@@ -1,0 +1,38 @@
+.btlContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 1rem;
+  height: 65vh;
+  margin: auto;
+  max-width: 450px;
+}
+
+.btlPara {
+  font-size: 14px;
+  color: #2e2e2e;
+  font-weight: 500;
+  padding: 40px 0 18px 0;
+  text-align: center;
+}
+
+.btlBtn {
+  background: #e5184e;
+  font-size: 17px;
+  height: 50px;
+  width: min(85vw, 400px);
+  color: #fff;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-family: "Jost";
+  font-weight: 500;
+}
+@media screen and (min-width: 481px) {
+  .btlContainer {
+    padding: 0;
+    height: 50vh;
+  }
+}

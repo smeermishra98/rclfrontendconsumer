@@ -1,0 +1,36 @@
+.checkout__right__side__panel__container {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+
+  /* border: 1px solid green; */
+  width: 35%;
+}
+
+.checkout__bill__summary__wrapper {
+  /* width: 90%;
+  margin: 0 auto; */
+}
+
+.checkout__bill__summary__container {
+  /* border: 1px solid red; */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@media screen and (max-width: 768px) {
+  .checkout__right__side__panel__container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    /* border: 1px solid green; */
+    width: 100%;
+  }
+  .checkout__bill__summary__wrapper {
+    width: 90%;
+    margin: 0 auto;
+    /* margin-bottom: 11rem; */
+  }
+}

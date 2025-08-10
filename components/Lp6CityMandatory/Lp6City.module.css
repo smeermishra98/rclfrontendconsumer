@@ -1,0 +1,63 @@
+.centre {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.successMessageCont {
+  background: white;
+  border-radius: 4px;
+  width: 800px;
+}
+
+.successMessageCont a {
+  color: #0000ffad !important;
+}
+
+.closeIcon {
+  color: darkslategray;
+  font-size: 2.5rem;
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  cursor: pointer;
+}
+.inputDiv_city {
+  width: 100%;
+}
+.inputDiv_city > input {
+  border: none;
+  width: 90%;
+  height: 40px;
+  font-size: 18px;
+  font-family: 'Poppins';
+}
+
+.inputDiv_city > select {
+  border: none;
+  font-size: 16px;
+  width: 90%;
+  color: #82777e;
+  background-color: white;
+  cursor: pointer;
+  outline: none;
+}
+
+@media screen and (max-width: 600px) {
+  .successMessageCont {
+    width: 90vw;
+  }
+
+  .successMessage {
+    padding: 2rem !important;
+  }
+  .form__input {
+    display: flex;
+    border: 1px solid #ccc;
+    flex-direction: revert;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+  }
+}

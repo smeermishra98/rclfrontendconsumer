@@ -1,0 +1,448 @@
+.drawer {
+  width: 380px;
+  margin: 4rem;
+  padding: 1rem;
+}
+.errorMsg {
+  color: red;
+  font-size: 14px;
+  margin-top: -2rem;
+  margin-bottom: 1rem;
+}
+.head {
+  font-size: 1.94rem;
+  font-weight: 500;
+  color: #2E2E2E;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+.head > svg {
+  font-size: 3.1rem;
+  margin-right: 0.5rem;
+  cursor: pointer;
+}
+.packName {
+  width: 94%;
+  margin-inline: auto;
+  margin-block: 3rem;
+  background: transparent linear-gradient(180deg, #0e3f6c 0, #0b355d 100%) 0 0
+    no-repeat padding-box;
+  color: white;
+  padding: 1.4rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  border-radius: 5px;
+}
+.subHead {
+  font-size: 1.8rem;
+  color: #a7a7a7;
+  text-align: center;
+}
+.containerCard{
+  border-radius: 5px;
+  box-shadow: 0px 3px 6px #00000029;
+  padding-inline: 2rem;
+  padding-block: 3rem;
+  margin-bottom: 3rem;
+}
+.cards {
+  margin-block: 2rem;
+  max-height: 255px;
+  overflow-y: scroll;
+}
+.card {
+  background: #fbfbfb;
+  border: 0.2px solid #a2a2a2;
+  border-radius: 5px;
+  padding: 1rem;
+  padding-block: 1.6rem;
+  margin-bottom: 1.8rem;
+  /* margin-inline: 0.8rem; */
+  padding-inline-start: 2rem;
+}
+.Name {
+  font-size: 1.58rem;
+  font-weight: 500;
+  color: #707070;
+  margin-bottom: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.ageGender {
+  font-size: 1.6rem;
+  color: #a7a7a7;
+}
+.ageGender>span{
+  text-transform: capitalize;
+}
+.patientDesc {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.editBtn {
+  font-size: 1.58rem;
+  color: #ff763e;
+  font-weight: 500;
+  cursor: pointer;
+}
+.addMoreBtn {
+  width: 100%;
+  font-size: 1.6rem;
+  font-weight: 550;
+  color: #31ccb0;
+  padding: 1rem;
+  padding-block: 1.5rem;
+  border: 1px solid #31ccb0;
+  border-radius: 5px;
+  background-color: white;
+  cursor: pointer;
+}
+.hr {
+  width: 100%;
+  margin-block: 3rem;
+  opacity: 0.5;
+}
+.addtocartBtn {
+  width: 100%;
+  font-size: 1.6rem;
+  font-weight: 550;
+  color: white;
+  border: none;
+  padding: 1.2rem;
+  border-radius: 5px;
+  background-color: #e5184e;
+  cursor: pointer;
+  /* margin-block: 2rem; */
+}
+.info {
+  color: #f75010;
+  font-size: 1.2rem;
+  font-weight: 500;
+  background-color: #ffefe9;
+  padding: 0.5rem;
+  border-radius: 5px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-block: 3rem;
+}
+.info > svg {
+  font-size: 1.6rem;
+  margin-right: 0.8rem;
+}
+.form {
+  width: 100%;
+  margin: auto;
+}
+.form > form > label {
+  color: #000000DE;
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+.formName >div> label {
+  color: #000000DE;
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+.form > form > input {
+  color: #2e2e2e;
+  font-size: 1.4rem;
+  padding: 1rem;
+  padding-block: 1.6rem;
+  width: 100%;
+  border: 0.2px solid #a2a2a2;
+  background-color: #fafafa;
+  border-radius: 5px;
+  margin-bottom: 2rem;
+}
+.formName>select{
+  color: #2e2e2e;
+  font-size: 1.4rem;
+  padding-block: 1.6rem;
+  width: 45%;
+  border: 0.2px solid #a2a2a2;
+  background-color: #fafafa;
+  border-radius: 5px;
+  margin-bottom: 2rem;
+  margin-right: 2rem;
+  -moz-appearance:none; /* Firefox */
+  -webkit-appearance:none; /* Safari and Chrome */
+  appearance:none;
+  padding-inline: 1.2rem;
+}
+.form>form>select{
+  color: #2e2e2e;
+  font-size: 1.4rem;
+  padding-block: 1.6rem;
+  width: 100%;
+  border: 0.2px solid #a2a2a2;
+  background-color: #fafafa;
+  border-radius: 5px;
+  margin-bottom: 2rem;
+  margin-right: 2rem;
+  -moz-appearance:none; /* Firefox */
+  -webkit-appearance:none; /* Safari and Chrome */
+  appearance:none;
+  padding-inline: 1.2rem;
+}
+.formName{
+  display: flex;
+  justify-content: space-between;
+}
+.formName>svg{
+  font-size: 3rem;
+  position: absolute;
+  margin-left: 6.5rem;
+  margin-top: .9rem;
+  pointer-events: none;
+}
+.form>form>svg{
+  position: absolute;
+  font-size: 3rem;
+  margin-top: -6rem;
+  margin-left: 29rem;
+  pointer-events: none;
+}
+.formName>input{
+  color: #2e2e2e;
+  font-size: 1.4rem;
+  padding: 1rem;
+  padding-block: 1.6rem;
+  width: 100%;
+  border: 0.2px solid #a2a2a2;
+  background-color: #fafafa;
+  border-radius: 5px;
+  margin-bottom: 2rem;
+}
+.formName>div>input{
+  color: #2e2e2e;
+  font-size: 1.4rem;
+  padding: 1rem;
+  padding-block: 1.6rem;
+  width: 100%;
+  border: 0.2px solid #a2a2a2;
+  background-color: #fafafa;
+  border-radius: 5px;
+  /* margin-bottom: 2rem; */
+}
+.reportTxt{
+  float: right;
+  font-style: italic;
+  color: #00000061;
+}
+.marginInput > input {
+  color: #2e2e2e;
+  font-size: 1.4rem;
+  padding: 1.1rem;
+  width: 100%;
+  border: 0.2px solid #a2a2a2;
+  background-color: #fafafa;
+  border-radius: 5px;
+}
+.inputClass {
+  color: #2e2e2e;
+  font-size: 1.4rem;
+  padding: 1.1rem;
+  width: 100%;
+  border: 0.2px solid #a2a2a2;
+  background-color: #fafafa;
+  border-radius: 5px;
+  margin-bottom: 2rem;
+}
+.formGender {
+  margin-bottom: 2rem;
+  white-space: nowrap;
+}
+.formGender > span {
+  color: #a7a7a7;
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+.formGender > label {
+  color: #000;
+  font-size: 1.4rem;
+  font-weight: 400;
+  padding: 0.5rem;
+  margin-right: 4rem;
+}
+.formGender > input {
+  margin-top: 5px;
+}
+.form > form > button {
+  width: 100%;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #fff;
+  padding: 1.2rem;
+  padding-block: 1.5rem;
+  background-color: #31ccb0;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+.patientName {
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #707070;
+  margin-bottom: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.mmiOprions{
+  padding-inline: .5rem;
+  max-height: 12rem;
+  overflow-y: auto;
+  margin-top: -2rem;
+  margin-bottom: 2rem;
+}
+.mmiOprions>div{
+  font-size: 1.5rem;
+  margin-block: 1rem;
+  cursor: pointer;
+}
+.tipContainer{
+  display:none;
+}
+.getStarted{
+  display: none;
+}
+.cartModalMob{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 50rem!important;
+  border-radius: 5px!important;
+}
+.step{
+  text-align: left;
+}
+.step>span{
+  color: #2E2E2E;
+  font-weight: 500;
+
+}
+.stepSub{
+  font-size: 1.4rem;
+  text-align: left;
+  color: #a7a7a7;
+  margin-bottom: 2rem;
+}
+.gender{
+  width: 40%;
+}
+.age{
+  width: 53%;
+}
+@media (max-width: 450px) {
+}
+@media (max-width: 720px) {
+  .getStarted{
+    display: block;
+  }
+  .getStarted svg{
+    font-size: 1.6rem;
+    stroke-width:6rem;
+    margin-right: 1.5rem;
+  }
+  .drawer {
+    width: -webkit-fill-available;
+    margin-top: 2rem;
+    margin-inline: 1rem;
+  }
+  .drawerCont {
+    width: 100% !important;
+  }
+  .tipContainer{
+    display: block;
+    position: fixed;
+    background-color: white;
+    width: 100%;
+    left: 0;
+    margin: auto;
+    height: 24px;
+    margin-top: -26px;
+    border-radius:20px 20px 0 0;
+  }
+  .sliderTip{
+    width: 66px;
+    height: 3px;
+    border-radius: 10px;
+    background-color: #707070;
+    margin: auto;
+    margin-top: 5px;
+  }
+  .cartModalMob{
+    width: 35rem !important;
+    text-align: center;
+  }
+  .cards{
+    max-height: 220px;
+  }
+  .formName>svg{
+    margin-left: 20rem;
+  }
+  .form>form>svg{
+    margin-left: 75rem;
+  }
+}
+
+@media (max-width: 600px)  { 
+  .formName>svg{
+    margin-left: 19rem;
+  }
+  .form>form>svg{
+    margin-left: 75rem; 
+  }
+}
+@media (max-width: 500px)  { 
+  .formName>svg{
+    margin-left: 9rem;
+  }
+  .form>form>svg{
+    margin-left: 35rem; 
+  }
+}
+
+@media (max-width: 400px)  {
+  .formName>svg{
+    margin-left: 8rem;
+  } 
+  .form>form>svg{
+    margin-left: 34rem; 
+  }
+}
+@media (max-width: 391px) {
+  .form>form>svg{
+    margin-left: 33rem; 
+  }
+}
+@media (max-width: 381px) {
+  .formName>svg{
+    margin-left: 7.5rem; 
+  }
+  .form>form>svg{
+    margin-left: 32rem; 
+  }
+}
+@media (max-width: 371px) {
+  .formName>svg{
+    margin-left: 7.3rem; 
+  }
+  .form>form>svg{
+    margin-left: 31rem; 
+  }
+}
+@media (max-width: 361px) {
+  .formName>svg{
+    margin-left: 5rem; 
+  }
+  .form>form>svg{
+    margin-left: 28rem; 
+  }
+}

@@ -1,0 +1,185 @@
+.container {
+  background-color: #f6f6f6;
+}
+.container1 {
+  max-width: 1250px;
+  margin: auto;
+  /* padding-block: 20px; */
+  padding-top: 20px;
+}
+.heading {
+  font-size: 24px;
+  color: #2e2e2e;
+  font-weight: 700;
+}
+.headDiv {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  align-items: center;
+}
+.seeAll {
+  display: flex;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.seeAllTxt {
+  margin-right: 2rem;
+}
+.seeAllBtn {
+  background-color: white;
+  height: 35px;
+  width: 35px;
+  margin-top: -5px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.seeAllBtn > svg {
+  margin-top: 5px;
+  margin-left: 5px;
+}
+.reportBox {
+  width: 288px;
+  background-color: white;
+  margin-block: 2rem;
+  margin-right: 2rem;
+  border-radius: 5px;
+}
+.nameAndId {
+  padding: 2rem;
+  padding-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.reportName {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2b2b2b;
+}
+.reportId {
+  font-size: 12px;
+  color: #a7a7a7;
+}
+.packageNameAndDate {
+  /* padding-inline: 2rem; */
+  /* padding-bottom: 1rem; */
+  padding: 0 2rem 1rem;
+  display: flex;
+  align-items: flex-start;
+  /* justify-content: space-between; */
+}
+.packageNameCont {
+  display: flex;
+  flex-direction: column;
+}
+.packageName {
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  /* max-width: 14rem; */
+}
+.memCount {
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  /* width: 6rem; */
+}
+.packageDate {
+  color: #7b7b7b;
+  font-weight: 500;
+  font-size: 12px;
+  white-space: nowrap;
+  word-break: keep-all;
+  text-align: end;
+  margin-left: 0.5rem;
+}
+.reportStatus {
+  width: 250px;
+  padding-left: 2rem;
+  font-size: 12px;
+  border-radius: 0px 5px 5px 0px;
+  margin-bottom: 1rem;
+  padding-block: 0.5rem;
+}
+.downloadReportSec {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 2rem 2rem 2rem;
+}
+.btnDownloadBtn {
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  background: transparent linear-gradient(256deg, #0e3f6c 0%, #235b8e 100%) 0%
+    0% no-repeat padding-box;
+  width: 140px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.downloadBtn {
+  padding-bottom: 2rem;
+}
+.reportIcons {
+  display: flex;
+  margin-right: 1rem;
+  margin-bottom: 2rem;
+}
+.reportIcon {
+  background: #f6f6f6;
+  padding: 1rem;
+  padding-block: 0.5rem;
+  margin-right: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.reportCards {
+  padding-bottom: 2rem;
+  display: flex;
+  justify-content: flex-start;
+  overflow-x: auto;
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.reportCards::-webkit-scrollbar {
+  display: none;
+}
+@media screen and (max-width: 720px) {
+  .headDiv {
+    margin-inline: 2rem;
+  }
+  .heading {
+    font-size: 16px;
+  }
+  .seeAll {
+    font-size: 12px;
+    margin-bottom: -15px;
+  }
+  .seeAllBtn {
+    background-color: #f6f6f6;
+    width: 0;
+  }
+  .seeAllBtn > svg {
+    margin-top: 1px;
+    margin-left: -15px;
+  }
+  .reportCards {
+    margin-left: 2rem;
+    scroll-snap-type: x mandatory;
+  }
+  .reportBox{
+    scroll-snap-align: start;
+    margin-top: 0;
+  }
+}

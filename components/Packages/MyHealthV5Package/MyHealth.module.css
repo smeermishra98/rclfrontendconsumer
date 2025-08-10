@@ -1,0 +1,138 @@
+.myHealth_sec {
+  max-width: 1250px;
+  margin: auto;
+  padding: 40px 0px;
+}
+.display {
+  display: flex;
+  background: #f6f6f6;
+  border-radius: 10px;
+  padding: 40px;
+}
+.leftside {
+  width: 70%;
+  display: flex;
+  align-items: center;
+}
+.content span {
+  font-size: 18px;
+  color: #2b2b2b;
+  font-weight: 400;
+}
+.container2 {
+  width: 72%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 3rem;
+}
+.rightside {
+  width: 293px;
+  height: 289px;
+  margin: auto;
+}
+
+.btn2 button {
+  width: auto;
+  height: 48px;
+  background: #0e3f6c 0% 0% no-repeat padding-box;
+  border-radius: 10px;
+  display: flex;
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 600;
+  align-items: center;
+  padding: 0.8rem 0.5rem 0.8rem 2rem;
+  border: none;
+  font: normal normal medium 20px/18px Jost;
+  letter-spacing: 0px;
+  column-gap: 2rem;
+  cursor: pointer;
+}
+.arrowdiv2 {
+  width: 40px;
+  height: 40px;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border-radius: 10px;
+  border: none;
+  padding: 0.5rem;
+  color: #0e3f6c;
+}
+.arrowdiv2 svg {
+  font-size: 3rem;
+  text-align: center;
+}
+
+.hpHeading {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .myHealth_sec {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+  }
+  .display {
+    display: flex;
+    flex-direction: column-reverse;
+    row-gap: 3rem;
+    margin: 2rem;
+    background: #f6f6f6;
+    border-radius: 5px;
+    opacity: 1;
+    padding: 20px 16px;
+    margin-bottom: 20px;
+  }
+  .container2 {
+    width: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    row-gap: 3rem;
+  }
+  .rightside {
+    padding-top: 0;
+    display: block;
+    width: 60vw;
+    height: auto;
+    margin: auto;
+  }
+  .leftside {
+    width: 100%;
+    margin-top: 20px;
+  }
+  .content span {
+    font-size: 14px;
+    color: #707070;
+  }
+
+  .btn2 button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background: transparent
+      linear-gradient(264deg, #659ac9 0%, #386b99 51%, #0e3f6c 100%) 0% 0%
+      no-repeat padding-box;
+    border-radius: 10px;
+    opacity: 1;
+    cursor: pointer;
+    padding: 0;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .arrowdiv2 {
+    display: none;
+  }
+  .hpHeading {
+    font-size: 18px;
+    font-weight: 600;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1100px) {
+  .myHealth_sec {
+    padding: 30px 16px;
+  }
+}

@@ -1,0 +1,316 @@
+/* .feedbackMain1 {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  height: 44vw;
+}
+.RecommendForFeedback2 {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  text-align: left;
+  width: 818px;
+  height: 273px;
+
+  /* UI Properties 
+  background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+  border: 0.5px solid var(--unnamed-color-a7a7a7);
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border: 0.5px solid #a7a7a7;
+  border-radius: 10px;
+  opacity: 1;
+}
+.RecommendForFeedback2 > .h1 {
+  top: 470px;
+  left: 664px;
+  width: 350px;
+  height: 26px;
+  /* UI Properties 
+  font: var(--unnamed-font-style-normal) normal
+    var(--unnamed-font-weight-medium) var(--unnamed-font-size-18) / 20px
+    var(--unnamed-font-family-jost);
+  letter-spacing: var(--unnamed-character-spacing-0);
+  text-align: left;
+  font: normal normal medium 18px/20px Jost;
+  letter-spacing: 0px;
+  color: #2e2e2e;
+  text-transform: capitalize;
+  opacity: 1;
+  height: 2vw;
+}
+.experience {
+  width: 593px;
+  height: 153px;
+  font-size: medium;
+}
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 5vw;
+}
+.feedBtnx {
+  background-color: #fff;
+  color: #e5184e;
+  height: 4rem;
+  margin-right: 1rem;
+  width: 15rem;
+  border-radius: 4px;
+}
+.feedBtny {
+  background-color: #e5184e;
+  color: #fff;
+  height: 4rem;
+  width: 15rem;
+  border: none;
+  margin-left: 1rem;
+  border-radius: 4px;
+}
+.Heading {
+  font-size: 2.4rem;
+  font-weight: 500;
+  margin-right: 48rem;
+  height: 3vw;
+} */
+
+/* @media (max-width: 480px) {
+  .feedbackMain1 {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 132vw;
+    width: 77vw;
+  }
+
+  .Heading {
+    font-size: 2.4rem;
+    font-weight: 500;
+    margin-right: 48rem;
+    height: 16vw;
+  }
+  .RecommendForFeedback2 {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+    width: 818px;
+    height: 273px;
+
+    /* UI Properties 
+    background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+    border: none;
+    background: none;
+    border: none;
+    border-radius: none;
+    opacity: 1;
+  }
+  .RecommendForFeedback2 > .h1 {
+    top: none;
+    left: none;
+    width: none;
+    height: none;
+    /* UI Properties 
+    font: none;
+    text-align: none;
+    font: none;
+    color: #2e2e2e;
+    text-transform: none;
+    opacity: 1;
+    height: none;
+    box-sizing: none;
+    font-family: none;
+    font-size: 3rem;
+  }
+  .experience {
+    flex-direction: column;
+    width: 79vw;
+    margin-left: 7rem;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    font-size: 2rem;
+  }
+  .buttonContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vw;
+  }
+  .feedBtnx {
+    background-color: #fff;
+    color: #e5184e;
+    height: 5rem;
+    margin-right: 1rem;
+    width: 14rem;
+    font-size: 3rem;
+    border-radius: 4px;
+  }
+  .feedBtny {
+    background-color: #e5184e;
+    color: #fff;
+    height: 4rem;
+    width: 20rem;
+    border: none;
+    margin-left: 5rem;
+    font-size: 2.5rem;
+    border-radius: 4px;
+  }
+  .h2 {
+    text-align: center;
+    margin-left: 28rem;
+  }
+  .h1 {
+    text-align: center;
+    margin-left: 28rem;
+  }
+
+  /* .bookingSummary h1, h2 {
+    
+    text-align: center;
+    margin-left: 28rem;
+} 
+} */
+
+.feedbackMain1 {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  
+  .feedbackContainer {
+    padding: 5rem;
+    padding: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  
+  .countNum {
+    font-size: 2rem;
+    font-weight: 500;
+    padding: 2rem 0;
+  }
+  
+  .feedHeading {
+    font-size: 2.4rem;
+    font-weight: 500;
+    color: #2e2e2e;
+    text-align: center;
+  }
+  
+  .feedBoxContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  
+  .RecommendForFeedback2 {
+    border: 0.5px solid #a7a7a7;
+    padding: 3rem 10rem;
+    border-radius: 10px;
+  }
+  
+  .Heading {
+    padding: 1rem 0;
+  }
+  
+  .Heading > p {
+    font-size: 2rem;
+    color: #2e2e2e;
+    font-weight: 500;
+    padding-top: 1rem;
+  }
+  
+  .textareaContainer > textarea {
+    width: 450px;
+    height: 100px;
+    padding: 10px;
+    outline: none;
+    border: 1px solid #a7a7a7;
+    border-radius: 10px;
+  }
+  
+  .textareaContainer > textarea:focus {
+    border: 1px solid #a7a7a7;
+    border-radius: 5px;
+    outline: none;
+  }
+  
+  .buttonContainer {
+    padding: 2rem 1rem;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+  }
+  
+  .feedBtnx {
+    background-color: #fff;
+    color: #e5184e;
+    height: 4rem;
+    margin-right: 1rem;
+    width: 11rem;
+    border-radius: 4px;
+    border: 1px solid #e5184e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    font-family: "Jost";
+  }
+  
+  .feedBtny {
+    background-color: #e5184e;
+    color: #fff;
+    width: 17rem;
+    height: 4rem;
+    border: none;
+    margin-left: 1rem;
+    border-radius: 4px;
+    border: 1px solid #e5184e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    font-family: "Jost";
+  }
+  
+  @media (max-width: 480px) {
+    .feedbackMain1 {
+      height: 100vh;
+    }
+  
+    .feedbackContainer {
+      padding: 2rem;
+      width: 100%;
+    }
+  
+    .feedBoxContainer {
+      width: 100%;
+    }
+  
+    .RecommendForFeedback2 {
+      border: none;
+      padding: 0rem;
+      width: 90%;
+    }
+  
+    .Heading > p {
+      font-size: 1.8rem;
+    }
+  
+    .textareaContainer > textarea {
+      width: 100%;
+      height: 100px;
+      padding: 10px;
+    }
+  }
+  

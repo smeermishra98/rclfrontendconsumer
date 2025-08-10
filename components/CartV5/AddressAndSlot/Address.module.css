@@ -1,0 +1,107 @@
+.addressesCont {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 0 8px;
+}
+
+.addressCont {
+  padding: 16px;
+  border-radius: 15px;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  transition: all 300ms linear;
+}
+
+.addressName {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  word-break: break-word;
+  word-wrap: break-word;
+}
+
+.addressName>span {
+  color: #2f3032;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 21px;
+  margin: 0 0 10px 0;
+}
+
+.addressName>p {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #9d9fa1;
+  word-break: break-word;
+}
+
+.addressEdit {
+  flex-shrink: 0;
+  color: #0e3f6c;
+  font-size: 24px;
+  /* margin: 16px; */
+  padding: 16px;
+  font-size: 56px;
+  position: relative;
+  top: -16px;
+  right: -16px;
+  cursor: none;
+}
+
+.addButtonCont {
+  margin: 20px 0;
+  padding: 0 8px;
+  width: 100%;
+}
+
+.addButton {
+  height: 48px;
+  border-radius: 15px;
+  width: 100%;
+  font-weight: 600;
+  font-size: 14px;
+  background: white;
+  color: #235b8e;
+  border: 1px solid #235b8e;
+  cursor: none;
+}
+
+@media screen and (min-width: 601px) {
+
+  .addressesCont {
+    padding: 0;
+  }
+
+  .addressCont {
+    cursor: pointer;
+  }
+
+  .addressName>span {
+    font-size: 16px;
+    line-height: 23px;
+    margin: 0 0 3px 0;
+  }
+
+  .addressName>p {
+    font-size: 14px;
+    line-height: 21px;
+    word-break: break-word;
+  }
+
+  .addressEdit {
+    cursor: pointer;
+  }
+
+  .addButtonCont {
+    padding: 0;
+  }
+
+  .addButton {
+    height: 60px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+}

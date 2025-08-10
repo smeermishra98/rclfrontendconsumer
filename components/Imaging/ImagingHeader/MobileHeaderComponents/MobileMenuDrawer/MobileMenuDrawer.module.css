@@ -1,0 +1,83 @@
+@keyframes slideInLeft {
+  from {
+    transform: translate3d(-100%, 0, 0);
+    visibility: visible;
+  }
+
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.slideInLeft {
+  animation-name: slideInLeft;
+  animation-duration: 0.25s;
+}
+
+@keyframes slideOutLeft {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    visibility: hidden;
+    transform: translate3d(-100%, 0, 0);
+  }
+}
+
+.slideOutLeft {
+  animation-name: slideOutLeft;
+  animation-duration: 0.25s;
+}
+
+.mobileMenu {
+  position: fixed;
+  z-index: 1010;
+  background: #fefefe;
+  width: 100%;
+  top: 0;
+  height: 100vh;
+  overflow: auto;
+}
+.topHeaderToggle {
+  background: #f5f5f5;
+  display: flex;
+  padding: 1.7rem;
+  font-size: 2rem;
+  align-items: center;
+}
+.iconContainer {
+  border: 1px solid gainsboro;
+  width: 41px;
+  overflow: hidden;
+  height: 40px;
+  position: relative;
+  background: #bab6b61c 0% 0% no-repeat padding-box;
+  opacity: 1;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.menuIcon {
+  font-size: 2.5rem !important;
+  color: gray;
+}
+.toggleHeadingMoble {
+  margin-left: 2rem;
+  color: gray;
+  font-size: 2.3rem;
+}
+.bottomHeaderToggle {
+  padding: 1.8rem;
+}
+.listItem {
+  padding-top: 4px !important;
+  padding-bottom: 4px !important;
+}
+.listButton {
+  padding: 0 !important;
+}
+.forwardIcon {
+  font-size: 2.3rem !important;
+}

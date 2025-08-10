@@ -1,0 +1,136 @@
+.selectCityModal {
+  width: 300px !important;
+  padding: 0 !important;
+  border-radius: 5px;
+  height: auto !important;
+  margin-top: 10rem;
+}
+
+.backBlue {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  color: #fff;
+}
+.gridCard {
+  margin-top: -1rem;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 3rem;
+  margin-top: 25px;
+}
+
+.gridCard_container {
+  height: 100%;
+}
+
+
+.gridCard > div:first-child {
+  margin-left: 0;
+}
+
+.packChipDiv {
+  border: 1px solid #1d1d1b;
+  border-radius: 3rem;
+  background-color: #f1f9f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: max-content;
+  margin: 0 1rem;
+}
+.notActivePackChipDiv {
+  border: 1px solid #1d1d1b;
+  border-radius: 3rem;
+  /* background-color: #F1F9F6; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: max-content;
+  margin: 0 1rem;
+}
+.notActivePackChipDiv > svg {
+  display: none;
+}
+.packChipDiv > svg {
+  font-size: 1.8rem;
+  margin-right: 1rem;
+  color: black;
+  cursor: pointer;
+}
+
+.inActiveBookButton {
+  border: none;
+  border-radius: 5px;
+  font-size: 1.48rem;
+  padding: 0.8rem;
+  padding-inline: 2rem;
+  color: #fff;
+  font-weight: 500;
+  margin-top: 2rem;
+  cursor: pointer;
+  width: 175px;
+  background-color: #e5184e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.healthpackage_filter2{
+  font-size: 24px;
+  font-weight: 600;
+  color: #235B8E;
+  display: block;
+}
+.healthpackage_filter{
+  display: none;
+}
+
+
+@media (max-width: 1100px) {
+  .gridCard {
+    grid-column-gap: 1rem;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+  /* .gridCard>div:nth-child(odd) {
+    width: 350px;
+  } */
+}
+
+@media (max-width: 780px) {
+  .backBlue {
+    height: 8rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 2rem;
+    color: #fff;
+    padding: 16px;
+    margin: 20px 0px 0px 0px;
+    position: sticky;
+    top: 55px;
+    background: white;
+    z-index: 99;
+  }
+  .gridCard {
+    margin-top: 2rem;
+    gap: 2rem;
+    justify-content: center;
+  }
+  /* .gridCard>div:nth-child(odd) {
+    width: 330px;
+  } */
+  .healthpackage_filter{
+    font-size: 16px;
+    font-weight: 600;
+    color: #235B8E;
+    width: 200px;
+    display: block;
+  }
+  .healthpackage_filter2{
+    display: none;
+  }
+}

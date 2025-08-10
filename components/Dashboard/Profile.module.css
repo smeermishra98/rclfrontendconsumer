@@ -1,0 +1,362 @@
+.up_topContainer {
+  width: 66%;
+  overflow: hidden;
+}
+
+.profile {
+  border: 1px solid gainsboro;
+  border-radius: 10px;
+  width: 100%;
+  margin-left: auto;
+  position: relative;
+  height: 100%;
+  padding: 40px 50px;
+}
+
+.up_navi {
+  display: none;
+}
+
+.userImage {
+  overflow: hidden;
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  border: 1px solid gainsboro;
+}
+
+.top_container {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.top_containerHeading {
+  font-size: 24px;
+  font-weight: 500;
+  color: #2e2e2e;
+}
+
+.top_containerEdit {
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  bottom: 1rem;
+  width: 100%;
+  padding-right: 100px;
+}
+
+.useRdetailsHeading {
+  font-size: 24px;
+  font-weight: 500;
+  color: #2e2e2e;
+}
+
+.btn {
+  width: 186px;
+  height: 48px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.btnCancle {
+  display: none;
+  border: 1px solid #659ac9;
+  color: #659ac9;
+}
+
+.btnSave {
+  border: 1px solid #659ac9;
+  background: #659ac9;
+}
+
+.userPofilePic {
+  border-radius: 5rem;
+}
+
+.addProfileImg {
+  position: absolute;
+  font-size: 3rem;
+  color: gray;
+  margin: 0rem;
+  /* margin-left: -2rem; */
+  background: #fff;
+  /* height: 3rem; */
+  /* width: 3rem; */
+}
+
+.inputField {
+  border: 1px solid gainsboro;
+  padding: 1.5rem;
+  border-radius: 5px;
+  display: block;
+  width: 100%;
+  color: #a7a7a7 !important;
+  height: 56px;
+}
+
+.editBtn {
+  width: 173px;
+  height: 48px;
+  border: 1px solid #659ac9 !important;
+  font-size: 24px !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #659ac9;
+}
+
+.useRdetails label {
+  color: #a7a7a7;
+}
+
+.detail_row {
+  margin: 1rem 0 2rem 0;
+}
+
+.pInfo_textDiv {
+  padding-bottom: 15px !important;
+}
+
+.pInfo_textDiv label {
+  color: #2e2e2e;
+  font-size: 14px !important;
+  text-transform: uppercase;
+}
+
+.pInfo_textDivEdit label {
+  text-transform: uppercase;
+  font-size: 14px !important;
+  color: #2e2e2e;
+}
+
+.pInfo_textDiv p {
+  color: #2e2e2e;
+  background: #fafafa;
+  border: 0.20000000298023224px solid #a2a2a2;
+  border-radius: 5px;
+  padding: 16px 20px;
+  height: 56px;
+}
+
+.pInfo_nameDiv {
+  display: flex;
+  justify-content: space-between;
+}
+
+.up_name {
+  width: 70%;
+}
+
+.pInfo_textDivEditName {
+  padding-top: 3rem;
+  width: 72%;
+}
+
+.pInfo_inputGender {
+  margin-right: 50px;
+}
+
+/* .pInfo_textDivEditPrefix > select {
+  height: 45px;
+} */
+
+.pInfo_textDivEditGender,
+.pInfo_textDivEditAge {
+  width: 47%;
+}
+
+.up_selectCon {
+  background-color: #fafafa;
+  color: #00000061;
+  outline: none;
+  border: 0.20000000298023224px solid #a2a2a2;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  position: relative;
+}
+
+.up_selectCon > svg {
+  font-size: 3rem;
+  position: absolute;
+  /* margin-left: 6.5rem; */
+  pointer-events: none;
+  color: #000000;
+  right: 5px;
+}
+
+.up_selectCon select {
+  color: #2e2e2e;
+  font-size: 16px;
+  padding-block: 1.6rem;
+  border: none;
+  background-color: #fafafa;
+  border-radius: 5px;
+  -moz-appearance: none;
+  -webkit-appearance: none;
+  appearance: none;
+  padding-inline: 1.2rem;
+  height: 56px;
+  width: 100%;
+}
+
+.pInfo_textDivEditPrefix {
+  width: 22% !important;
+}
+
+.up_nameSalutation {
+  width: 16%;
+}
+
+@media (max-width: 780px) {
+  .profile {
+    border: 1px solid gainsboro;
+    border-radius: 10px;
+
+    width: 100%;
+    margin-left: auto;
+  }
+
+  .btnCancle {
+    display: initial;
+  }
+
+  .pInfo_textDivEditName {
+    padding-top: 2rem;
+    width: 57%;
+  }
+}
+
+@media (max-width: 768px) {
+  .up_topContainer {
+    width: 100%;
+  }
+
+  .top_containerEdit {
+    bottom: -1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .up_topContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    overflow: inherit;
+  }
+
+  .top_containerHeading {
+    display: none;
+  }
+
+  .useRdetailsHeading {
+    display: none;
+  }
+
+  .up_navi {
+    display: flex;
+    padding: 14px 16px;
+    box-shadow: 0px 3px 6px #00000029;
+    width: 100%;
+  }
+
+  .up_navi > image {
+    cursor: pointer;
+  }
+
+  .up_naviPara {
+    font-size: 20px;
+    font-weight: 600;
+    color: #030303;
+    padding-left: 8px;
+  }
+
+  .profile {
+    border: none;
+    position: relative;
+    padding: 14px 24px;
+  }
+
+  .top_container {
+    position: absolute;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    bottom: -8rem;
+    padding: 0 24px;
+    right: 0;
+  }
+
+  .top_containerEdit {
+    bottom: -6rem;
+    width: 88%;
+    padding: 0;
+  }
+
+  .pInfo_textDivEditPrefix {
+    width: 37% !important;
+  }
+
+  .up_selectCon > svg {
+    /* margin-left: 7.5rem; */
+    right: 4px;
+  }
+
+  .up_EditBtnContainer {
+    width: 100%;
+    justify-content: space-around;
+  }
+
+  .btn {
+    width: 124px;
+    height: 48px;
+  }
+
+  .top_container button {
+    width: 100%;
+  }
+
+  .pInfo_textDiv {
+    padding-bottom: 0px !important;
+  }
+
+  .pInfo_textDiv > label {
+    font-size: 12px !important;
+    text-transform: uppercase;
+  }
+
+  .pInfo_textDiv > p {
+    font-size: 16px !important;
+    font-weight: 500;
+  }
+
+  .editBtn {
+    font-size: 16px !important;
+    box-shadow: 0px 3px 2px #00000014;
+  }
+
+  .up_nameSalutation {
+    width: 80px !important;
+    padding: 16px 10px !important;
+  }
+}
+
+@media (max-width: 360px) {
+  .pInfo_textDivEditName {
+    width: 50%;
+  }
+
+  .up_name {
+    width: 65%;
+  }
+
+  .pInfo_textDivEditPrefix {
+    width: 43% !important;
+  }
+}

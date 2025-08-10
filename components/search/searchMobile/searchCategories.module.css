@@ -1,0 +1,15 @@
+.categoryContainer {
+  display: flex;
+  column-gap: 1rem;
+  padding: 1rem 0 0;
+  padding: 1rem 2rem 1.6rem;
+  overflow-x: scroll;
+}
+.checkBoxIcon {
+  color: #31ccb0 !important;
+}
+.categoryChip {
+  font-family: "Jost" !important;
+  font-size: 1.8rem !important;
+  line-height: 2.4rem !important;
+}

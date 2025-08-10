@@ -1,0 +1,20 @@
+User-Agent: *
+Disallow: 
+Disallow: /lp/
+Disallow: /lp/fb/
+Disallow: /bcv/
+Disallow: /lp2/
+Disallow: /lp3/
+Disallow: /lp4/
+Disallow: /lp5/
+Disallow: /lp6/
+Disallow: /lp7/
+Disallow: /affiliate/
+Disallow: /wd/
+Disallow: /yd/
+Disallow: /cms-lp/
+Disallow: /partner-lp/
+Disallow: /sponsor-lp/
+Disallow: /lp-pages/
+Disallow: /campaign/
+sitemap: https://redcliffelabs.com/sitemap.xml

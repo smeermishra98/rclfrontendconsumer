@@ -1,0 +1,54 @@
+.desktop {
+  display: contents;
+}
+.mobile {
+  display: none;
+}
+
+.familyfriends__container {
+  width: 100%;
+}
+
+.familyfriends__login {
+  background-color: #fff;
+}
+.up_outerDiv {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+@media (max-width: 480px) {
+  .desktop {
+    display: none;
+  }
+  .mobile {
+    display: contents;
+  }
+  .up_outerDiv {
+    display: none !important;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .familyfriends {
+    background: #E5E5E5;
+  }
+
+  .familyfriends__container {
+    max-width: 720px;
+    margin: auto;
+  }
+
+  .familyfriends__login {
+    height: calc(100vh - 182px);
+  }
+  .desktopView{
+    display: flex;
+    max-width: 1050px;
+    margin: auto;
+    justify-content: space-evenly;
+    column-gap: 80px;
+    flex-direction: row;
+  }
+}

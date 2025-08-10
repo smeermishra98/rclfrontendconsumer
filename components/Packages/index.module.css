@@ -1,0 +1,256 @@
+.component {
+  height: 100%;
+  padding: 30px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 1250px;
+  margin: auto;
+}
+
+.component_container {
+  background-color: #dbf5f9;
+  height: 100%;
+  padding: 30px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+.component > div > div > ul > li {
+  margin-left: 2rem;
+}
+
+.component > div > div > h3 {
+  font-size: 24px !important;
+}
+
+.viewMore {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+.viewMore44 > a {
+  background: #ffffff;
+  font-size: 2rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.455, 0.03, 0.515, 0.955);
+  font-family: "Poppins";
+  color: #0e3f6c;
+  font-weight: 500;
+  outline: 1px solid #0e3f6c;
+  padding: 1rem 4rem;
+  border: 1px solid black;
+}
+
+.viewMore44 > button:hover {
+  background: #e5184e;
+  font-size: 2rem;
+  cursor: pointer;
+  border: none;
+  font-family: "Poppins";
+  color: #fff;
+  font-weight: 500;
+  outline: 1px solid #ffffff;
+  padding: 1rem 4rem;
+}
+
+.btnView {
+  display: none;
+}
+.presence {
+  background-color: #ffffff;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+  justify-content: center;
+  max-width: 1250px;
+  margin: auto;
+}
+
+.presence a,
+.presence li {
+  font-size: 16px;
+  font-weight: 400;
+  padding: 0.5rem 0rem;
+  text-decoration: dashed;
+  width: 16rem;
+  margin: 1rem 2rem;
+  color: #000000;
+  cursor: pointer;
+}
+
+.li_link {
+  color: #8ab4f8 !important;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.normal_text {
+  font-size: 18px !important;
+  font-weight: 400;
+  font-family: "Poppins";
+  color: #000000;
+  line-height: 27px;
+}
+
+.normal_text > h2 {
+  color: #235b8e;
+  font-size: 24px;
+  font-weight: 600;
+  margin: 5px 0;
+}
+
+.heading {
+  color: #235b8e;
+  font-size: 24px;
+  font-weight: 600;
+  margin: 5px 0;
+}
+.component_faq {
+  max-width: 1250px;
+  margin: auto;
+}
+@media (max-width: 600px) {
+  .heightFixed {
+    height: 45rem;
+  }
+  .presence a,
+  .presence li {
+    font-size: 13px;
+    padding: 0.5rem 0rem;
+    text-decoration: dashed;
+    width: 16rem;
+    margin: 1rem 1rem;
+    color: #000000;
+    cursor: default;
+  }
+  .component {
+    /* background-color: #dbf5f9; */
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    padding-bottom: 3rem;
+    margin-top: 3rem;
+  }
+
+  .presence {
+    background-color: #ffffff;
+    display: flex;
+    /* align-items: flex-start; */
+    justify-content: flex-start;
+    padding: 16px;
+    height: auto;
+    /* overflow-y: scroll; */
+    overflow: hidden;
+  }
+
+  .presence {
+    background-color: #ffffff;
+    display: flex;
+    /* align-items: flex-start; */
+    justify-content: flex-start;
+    padding: 16px;
+    height: auto;
+    overflow-y: scroll;
+    overflow: hidden;
+  }
+  .listCity {
+    display: flex;
+    flex-wrap: wrap;
+    height: 28rem;
+    overflow: hidden;
+    justify-content: space-between;
+  }
+
+  .btnView {
+    display: block;
+    border-radius: 15px;
+    opacity: 1;
+    height: 48px;
+    width: 158px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-items: 4rem;
+    border: 1px solid #0e3f6c;
+    bottom: 0px;
+    left: 50%;
+    margin: 0rem 0rem;
+    padding: 0rem 0rem;
+  }
+
+  .btnView > div {
+    font-size: 14px;
+    font-weight: 600;
+    color: #0e3f6c;
+  }
+
+  .presenceChild {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .expand {
+    height: auto !important;
+  }
+  .normal_text {
+    font-size: 12px !important;
+    font-weight: 400;
+    font-family: "Poppins";
+    color: #000000;
+    line-height: 18px;
+  }
+
+  .heading {
+    color: #235b8e;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 5px 0;
+  }
+  .component > div > div > h3 {
+    font-size: 16px !important;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1100px) {
+  .component_faq {
+    padding: 16px;
+  }
+  .component {
+    padding: 16px;
+  }
+  .presence {
+    padding: 16px;
+  }
+
+  .presence a,
+  .presence li {
+    font-size: 13px;
+    font-weight: 400;
+    padding: 0.5rem 0rem;
+    text-decoration: dashed;
+    width: 16rem;
+    margin: 1rem 2rem;
+    color: #000000;
+    cursor: pointer;
+  }
+  .component_container {
+    padding: 30px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

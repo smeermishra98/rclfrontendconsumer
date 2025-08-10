@@ -1,0 +1,258 @@
+.LoginDiv {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: #e5e5e5;
+  height: 100vh;
+}
+
+.loginHeader {
+  background-color: #fff;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  height: 56px;
+  padding: 0px 16px;
+  margin: 0 0 3rem 0;
+}
+
+.backArrowContainer {
+  display: flex;
+  align-items: center;
+  width: 3rem;
+  height: 2rem;
+  justify-content: center;
+  cursor: pointer;
+}
+.loginHeaderFont {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loginHeaderFont > strong {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  padding-left: 15px;
+  color: #000000;
+}
+
+.loginContainer {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  flex-direction: column;
+  padding: 0px 16px;
+}
+
+.loginForm {
+  background-color: #fff;
+  padding: 24px 16px;
+  border-radius: 15px;
+  width: 100%;
+}
+
+.loginFormEnterNumber {
+  font-style: normal;
+  font-weight: 600;
+  font-size: 20px;
+  color: #2f3032;
+  margin: auto;
+  width: 100%;
+}
+
+.loginFormInputNineOne {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  color: #000000;
+  opacity: 0.5;
+}
+
+.loginFormInput {
+  width: 100%;
+  margin: auto;
+  border-radius: 10px;
+  padding: 0px 13px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 22px;
+  border: 1px solid;
+  border-image-slice: 1;
+  border-width: 1px;
+}
+
+.loginTermsCondition {
+  width: 100%;
+  margin: 12px auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.loginTermsConditionText {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 10px;
+  color: #a2a2a2;
+}
+
+.loginTermsConditionText > strong > a {
+  font-weight: 200;
+  font-size: 10px;
+  width: min-content;
+  color: #000000;
+  text-decoration: underline;
+  padding: 0px 1px;
+}
+
+.loginForm > button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(225.9deg, #0e3f6c 0%, #235b8e 101.63%);
+  border-radius: 15px;
+  height: 48px;
+  margin: 40px 0px 0px 0px;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 21px;
+  cursor: pointer;
+}
+
+.otpCont {
+  width: 100%;
+  font-size: 1.6rem;
+}
+.otpInput {
+  width: 4rem !important;
+  height: 4rem;
+  color: grey;
+  border-radius: 5px;
+  border: 1px solid gainsboro;
+}
+
+.numberWidth {
+  width: 55%;
+}
+
+.loginInput {
+  height: 4rem;
+  border: none;
+  padding-left: 1rem;
+
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  background-color: #fff;
+  flex: 1;
+  max-width: 90%;
+}
+.error {
+  color: #ff1313;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 10px auto;
+  padding: 0px 25px;
+  width: 100%;
+}
+.login_wolter_kluwer {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  padding-left: 5px;
+  color: #cccccc;
+}
+
+.login_banner {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  margin-top: 3rem;
+}
+.login_banner > img {
+  object-fit: contain;
+  object-position: center;
+}
+
+@media (min-width: 601px) {
+  .LoginDiv {
+    width: 45rem;
+    background: white;
+  }
+  .loginHeader {
+    justify-content: space-between;
+    padding: 0px 24px;
+    border: 1px solid #d9d9d9;
+    margin: 0px;
+    height: 84px;
+  }
+  .loginHeaderFont > strong {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 24px;
+    padding-left: 0px;
+    color: #000000;
+  }
+  .loginContainer {
+    padding: 0px;
+  }
+  .loginForm {
+    background-color: #fff;
+    padding: 24px;
+  }
+  .loginFormInput {
+    border: 1px solid #d9d9d9;
+    height: 56px;
+    border-radius: 15px;
+  }
+  .loginFormEnterNumber {
+    font-size: 22px;
+    font-weight: 500;
+  }
+  .loginInput {
+    font-size: 18px;
+  }
+  .loginTermsConditionText {
+    font-size: 14px;
+  }
+  .loginForm > button {
+    width: 100%;
+    height: 60px;
+    font-size: 18px;
+  }
+
+  .loginTermsConditionText > strong > a {
+    font-size: 14px;
+  }
+
+  .loginFormInputNineOne {
+    font-size: 18px;
+  }
+  .login_wolter_kluwer {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 24px;
+    padding-left: 10px;
+    color: #cccccc;
+    cursor: pointer;
+  }
+
+  .login_banner {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16/9;
+    margin-top: 0rem;
+  }
+  .login_banner > img {
+    padding: 24px;
+    object-fit: contain;
+    object-position: center;
+  }
+}

@@ -1,0 +1,17 @@
+.container {
+  width: 100%;
+  height: auto;
+  margin: 3rem auto;
+}
+
+.heading {
+  line-height: 2.4rem;
+  font-weight: 600;
+  font-size: 1.6rem;
+  color: #2e2e2e;
+  margin: 0 1rem 1rem;
+}
+
+.carouselContainer {
+  position: relative !important;
+}

@@ -1,0 +1,286 @@
+@import "../../../../styles/_responsive.scss";
+
+.productCard {
+  border-bottom: 1px solid #d9d9d9;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+
+  &__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    &__heading {
+      width: 70%;
+
+      &__text {
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 21px;
+        color: #e00646;
+
+        &::after {
+          content: ">";
+          font-size: 16px;
+          position: absolute;
+          font-weight: 400;
+          transform: rotate(90deg);
+          color: #2f3032;
+        }
+      }
+    }
+
+    &__price {
+      display: flex;
+      flex-direction: column;
+
+      &__offerPrice {
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 21px;
+        text-align: right;
+        color: #2f3032;
+      }
+
+      &__mainPrice {
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 1;
+        text-align: right;
+        text-decoration-line: line-through;
+        color: #c7c7c7;
+      }
+    }
+  }
+
+  &__body {
+    &__description {
+      font-weight: 500;
+      font-size: 12px;
+      line-height: 18px;
+      color: #2F3032;
+      width: 85%;
+
+      & span {
+        color: #9D9FA1;
+      }
+    }
+  }
+
+  &__foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    &__left {
+      display: flex;
+      column-gap: 8px;
+      font-weight: 500;
+      font-size: 12px;
+      line-height: 18px;
+      color: #9d9fa1;
+
+      div {
+        display: flex;
+        align-items: center;
+        column-gap: 8px;
+
+        span {
+          font-size: 10px;
+          line-height: 15px;
+          color: #000000;
+        }
+      }
+
+      &__reportsIn__days {
+        background: linear-gradient(223.23deg, #ffffff -39.74%, #dbf5f9 94.44%);
+        border-radius: 5px;
+        padding: 2px;
+        text-transform: capitalize;
+      }
+
+      &__tests__pipe {
+        color: #9d9fa1 !important;
+      }
+
+      &__tests__count {
+        background: #f5f5f5;
+        border-radius: 5px;
+        padding: 2px;
+      }
+    }
+
+    &__right {
+      display: flex;
+      justify-content: flex-end;
+      align-items: flex-start;
+      column-gap: 6px;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 21px;
+      background: linear-gradient(225.9deg, #0e3f6c 0%, #235b8e 101.63%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-fill-color: transparent;
+
+      & svg {
+        & path {
+          fill: #0e3f6c;
+        }
+      }
+    }
+  }
+}
+
+@include respond(tablet) {
+  .productCard {
+    border: 1px solid #d9d9d9;
+    padding: 24px;
+    justify-content: space-between;
+    width: 48%;
+    min-height: 200px;
+
+    &__head {
+      &__heading {
+        cursor: pointer;
+
+        &__text {
+          font-size: 18px;
+          line-height: 27px;
+
+          &::after {
+            font-size: 20px;
+            margin-top: 1px;
+          }
+        }
+      }
+
+      &__price {
+        &__offerPrice {
+          font-size: 18px;
+          line-height: 27px;
+        }
+
+        &__mainPrice {
+          font-size: 16px;
+        }
+      }
+    }
+
+    &__body {
+      &__description {
+        font-size: 16px;
+        line-height: 24px;
+      }
+    }
+
+    &__foot {
+      &__left {
+        column-gap: 12px;
+        font-size: 14px;
+        line-height: 21px;
+
+        div {
+          column-gap: 12px;
+
+          span {
+            font-size: 14px;
+            line-height: 21px;
+          }
+        }
+
+        &__reportsIn__days {
+          padding: 4px;
+        }
+
+        &__tests__count {
+          padding: 4px;
+        }
+      }
+
+      &__right {
+        font-size: 16px;
+        line-height: 24px;
+        cursor: pointer;
+      }
+    }
+  }
+}
+
+@include respond(desktop) {
+  .productCard {
+    border: 1px solid #d9d9d9;
+    padding: 24px;
+    justify-content: space-between;
+    width: 48%;
+    min-height: 200px;
+
+    &__head {
+      &__heading {
+        cursor: pointer;
+
+        &__text {
+          font-size: 18px;
+          line-height: 27px;
+
+          &::after {
+            font-size: 20px;
+            margin-top: 1px;
+          }
+        }
+      }
+
+      &__price {
+        &__offerPrice {
+          font-size: 18px;
+          line-height: 27px;
+        }
+
+        &__mainPrice {
+          font-size: 16px;
+        }
+      }
+    }
+
+    &__body {
+      &__description {
+        font-size: 16px;
+        line-height: 24px;
+      }
+    }
+
+    &__foot {
+      &__left {
+        column-gap: 12px;
+        font-size: 14px;
+        line-height: 21px;
+
+        div {
+          column-gap: 12px;
+
+          span {
+            font-size: 14px;
+            line-height: 21px;
+          }
+        }
+
+        &__reportsIn__days {
+          padding: 4px;
+        }
+
+        &__tests__count {
+          padding: 4px;
+        }
+      }
+
+      &__right {
+        font-size: 16px;
+        line-height: 24px;
+        cursor: pointer;
+      }
+    }
+  }
+}

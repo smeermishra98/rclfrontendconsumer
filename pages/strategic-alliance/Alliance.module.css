@@ -1,0 +1,695 @@
+.mainImg {
+  text-align: center;
+  padding: 1rem;
+  margin-block: 3rem;
+  margin-bottom: 4rem;
+}
+
+.leadingPartner {
+  padding: 1rem;
+  margin-block: 3rem;
+}
+
+.leadingCards {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 3rem;
+  padding-inline: 4rem;
+}
+
+.lcard {
+  width: 280px;
+  height: 420px;
+  box-shadow: 0px -1px 6px #00000029;
+  border-radius: 8px;
+}
+
+.lcard > h2 {
+  padding: 1rem;
+}
+
+.lcard > hr {
+  border: 0.5px solid rgb(131, 208, 244);
+  border-bottom: none;
+}
+
+.lcard > p {
+  padding: 1rem;
+  font-size: 1.4rem;
+  color: #a7a7a7;
+}
+
+.whyRedcliffe {
+  padding: 1rem;
+  margin-block: 3rem;
+}
+
+.whyRedcliffe > h1 {
+  margin-top: 2rem;
+}
+
+.whyRedcliffeCards {
+  margin-block: 3rem;
+  padding-inline: 4rem;
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  row-gap: 4rem;
+  column-gap: 4rem;
+}
+
+.wcard {
+  border-radius: 8px;
+  width: 255px;
+  height: 280px;
+  background: #ffffff;
+}
+
+.wcard > p {
+  color: #2e2e2e;
+  font-size: 1.3rem;
+  padding: 1rem;
+  padding-inline: 1.4rem;
+}
+
+.whead {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  border-radius: 8px 8px 0px 0px;
+  height: 80px;
+  padding: 2rem;
+  background: transparent
+    linear-gradient(269deg, #1a4871 0%, #1b4d78 53%, #16334b 100%) 0% 0%
+    no-repeat padding-box;
+}
+
+.whead > h1 {
+  color: #ffffff;
+  padding-inline: 1.5rem;
+}
+
+.wCardButton {
+  width: 10rem;
+  margin: auto;
+  margin-bottom: 3rem;
+}
+
+.wCardButton > button {
+  color: #e5184e;
+  border: 2px solid #e5184e;
+  border-radius: 5px;
+  padding-inline: 2rem;
+  padding: 0.8rem;
+  width: 10rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.partnerBox {
+  /* background: transparent linear-gradient(255deg, #0E3F6C 0%, #659AC9 100%) 0% 0% no-repeat padding-box; */
+  background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/5d2bd261-09c6-4b26-b9db-b37e06dc55d5.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+}
+
+.partnerNavCont {
+  overflow: hidden;
+  position: relative;
+  align-items: center;
+  display: flex;
+}
+
+.arrowLeftCont {
+  position: absolute;
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+.arrowaRightCont {
+  position: absolute;
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  right: 0;
+}
+
+.arrowaRightCont::before {
+  height: 100%;
+  width: 32px;
+  content: "";
+  pointer-events: none;
+  background: linear-gradient(
+    to left,
+    #ffffff,
+    #ffffff 20%,
+    rgba(249, 249, 249, 0) 80%
+  );
+}
+
+.arrow {
+  font-size: 2.4rem;
+  height: 37px;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #2e2e2e;
+  cursor: pointer;
+}
+
+.arrowLeftCont::after {
+  height: 100%;
+  width: 32px;
+  content: "";
+  pointer-events: none;
+  background: linear-gradient(
+    to right,
+    #ffffff,
+    #ffffffa8 20%,
+    rgb(249 249 249 / 0%) 80%
+  );
+}
+
+.partnerTxt {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 60%;
+}
+
+.partnerTxt > div {
+  font-size: 2.6rem;
+  color: #ffffff;
+  font-weight: 400;
+  margin-bottom: 2rem;
+}
+
+.partnerTxt > p {
+  font-size: 1.8rem;
+  color: #ffffff;
+  padding-right: 12rem;
+}
+
+.partnerLogos {
+  width: 40%;
+  padding: 4rem;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  row-gap: 2rem;
+  column-gap: 2rem;
+}
+
+.partnerLogos > a {
+  max-width: 125px !important;
+  max-height: 125px !important;
+  min-width: 125px !important;
+  min-height: 125px !important;
+}
+
+.partnerLogos > a > span {
+  max-width: 125px !important;
+  max-height: 125px !important;
+  min-width: 125px !important;
+  min-height: 125px !important;
+}
+
+.partnerLogos > span {
+  max-width: 125px !important;
+  max-height: 125px !important;
+  min-width: 125px !important;
+  min-height: 125px !important;
+}
+
+.partnerLogos1 {
+  width: 28%;
+  margin-right: 8rem;
+  padding: 4rem;
+  display: grid;
+  grid-template-columns: auto auto;
+  row-gap: 2rem;
+  column-gap: 2rem;
+  min-height: 350px;
+}
+
+.partnerLogos1 > span {
+  max-width: 125px !important;
+  max-height: 125px !important;
+  min-width: 125px !important;
+  min-height: 125px !important;
+}
+
+.partnerLogos1 > a {
+  max-width: 125px !important;
+  max-height: 125px !important;
+  min-width: 125px !important;
+  min-height: 125px !important;
+}
+
+.partnerLogos1 > a > span {
+  max-width: 125px !important;
+  max-height: 125px !important;
+  min-width: 125px !important;
+  min-height: 125px !important;
+}
+
+.partenerNav {
+  display: flex;
+  align-items: center;
+  margin-block: 2rem;
+  overflow-x: scroll;
+  scroll-behavior: smooth;
+}
+
+.partenerNavItem {
+  margin-right: 2rem;
+  background: #0e3f6c 0% 0% no-repeat padding-box;
+  border-radius: 4px;
+  color: #ffffff;
+  padding: 1rem;
+  padding-block: 0.8rem;
+  font-size: 1.4rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.partenerNavItemInactive {
+  background: #ffffff;
+  margin-right: 2rem;
+  border-radius: 4px;
+  color: #2e2e2e;
+  padding: 1rem;
+  padding-block: 0.8rem;
+  font-size: 1.4rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.partenerNav::-webkit-scrollbar {
+  display: none;
+}
+
+.partenerNav {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+.googleReviews {
+  margin-block: 4rem;
+}
+
+.googleReviews > div {
+  height: 52rem;
+}
+
+.partnerLogosMob {
+  display: none;
+}
+
+.getInTouchDiv {
+  display: flex;
+  justify-content: space-around;
+  padding: 1rem;
+  align-items: start;
+  margin-bottom: 3rem;
+}
+
+.getInTouch {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: left;
+}
+
+.getInTouch > h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.getInTouch > p {
+  color: #a7a7a7;
+  font-size: 1.4rem;
+}
+
+.getInTouch > div {
+  font-size: 1.4rem;
+}
+
+.getInTouch > a > button {
+  background: #e5184e 0% 0% no-repeat padding-box;
+  border: none;
+  padding: 1.2rem;
+  padding-block: 0.8rem;
+  color: #ffffff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.form > form {
+  width: 420px;
+  padding: 2rem;
+  height: auto;
+  background: #f5f5f5 0% 0% no-repeat padding-box;
+  box-shadow: 5px 5px 20px #00000029;
+}
+
+.form > form > label {
+  font-size: 1.5rem;
+  color: #707070;
+}
+
+.form > form > input {
+  width: 100%;
+  border: 1px solid #e3e3e3;
+  padding: 1rem;
+  border-radius: 4px;
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+}
+
+.form > form > textarea {
+  width: 100%;
+  border: 1px solid #e3e3e3;
+  padding: 0.8rem;
+  border-radius: 4px;
+  font-size: 1.4rem;
+}
+
+.form > form > button {
+  width: 100%;
+  margin-top: 1rem;
+  background: #e5184e 0% 0% no-repeat padding-box;
+  border: none;
+  padding: 1rem;
+  font-size: 1.4rem;
+  color: #ffffff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.inputError {
+  color: #e5184e;
+  font-size: 1.2rem;
+  margin-top: -1.2rem;
+  margin-bottom: 1rem;
+}
+
+.lcard > h1 {
+  padding: 1rem;
+}
+
+.lcard > p {
+  font-size: 16px;
+  padding: 2rem;
+  color: #5f6060;
+}
+
+.partenerNavItem {
+  font-size: 16px;
+}
+
+.partenerNavItemInactive {
+  font-size: 16px;
+}
+
+.partnerTxt > div {
+  font-size: 20px;
+}
+
+.partnerTxt > p {
+  font-size: 16px;
+}
+
+.whead > h1 {
+  font-size: 1.5rem;
+}
+
+.container {
+  max-width: 1250px;
+  width: 100%;
+  margin: auto;
+}
+.containerBg {
+  background-color: #f5f5f5;
+}
+
+.modalCheck {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.modaltxt {
+  margin-top: 2rem;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+}
+.partner__banner {
+  width: 1250px;
+  height: 450px;
+}
+
+@media screen and (max-width: 600px) {
+  .leadingCards {
+    flex-direction: column;
+  }
+
+  .lcard {
+    margin-bottom: 4rem;
+    /* width: 300px; */
+    height: auto;
+  }
+
+  .whyRedcliffeCards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .partners > h1 {
+    padding: 0 1rem;
+  }
+
+  .partners > .partnerNavCont {
+    margin: 0 1rem;
+  }
+
+  .partnerBox {
+    flex-direction: column;
+    min-height: 316px;
+    justify-content: space-evenly;
+  }
+
+  .partnerLogos {
+    width: 100%;
+  }
+
+  .partnerTxt {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+    padding-inline: 5rem;
+    margin-block: 3rem;
+  }
+
+  .partnerTxt > div {
+    font-size: 1.4rem;
+  }
+
+  .partnerTxt > p {
+    padding-right: 0;
+    font-size: 1.2rem;
+  }
+
+  .partnerLogos {
+    display: none;
+  }
+
+  .partnerLogosMob {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    row-gap: 1rem;
+    padding-top: 2rem;
+    padding-left: 2rem;
+  }
+
+  .partnerLogosMob1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-inline: 2rem;
+    padding-top: 2rem;
+  }
+
+  .wcard {
+    height: 160px;
+  }
+
+  .whead {
+    height: 55px;
+  }
+
+  .whead > span > img {
+    min-width: 80% !important;
+    max-width: 80% !important;
+    max-height: 80% !important;
+    min-height: 80% !important;
+    width: 80% !important;
+    height: 80% !important;
+  }
+
+  .wcard > p {
+    font-size: 1.4rem;
+    color: #5f6060;
+  }
+
+  .wcard > p > span {
+    text-decoration: underline;
+    color: #979797;
+    white-space: nowrap;
+  }
+
+  .getInTouchDiv {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .getInTouch {
+    margin-bottom: 5rem;
+  }
+
+  .form > form {
+    width: 300px;
+  }
+
+  .callUs {
+    justify-content: center;
+    align-items: center;
+  }
+
+  .callUs > a > button {
+    width: 15rem;
+  }
+
+  .arrowLeftCont {
+    display: none;
+  }
+
+  .arrowaRightCont {
+    display: none;
+  }
+
+  .lcard > h1 {
+    padding: 1rem;
+  }
+
+  .lcard > p {
+    font-size: 16px;
+    padding: 2rem;
+    color: #5f6060;
+  }
+
+  .wcard {
+    width: 300px;
+    min-height: 305px;
+  }
+
+  .wcard > p {
+    font-size: 15px;
+  }
+
+  .whead {
+    height: 60px;
+  }
+
+  .partenerNavItem {
+    font-size: 16px;
+  }
+
+  .partenerNavItemInactive {
+    font-size: 16px;
+  }
+
+  .partnerTxt > div {
+    font-size: 20px;
+  }
+
+  .partnerTxt > p {
+    font-size: 16px;
+  }
+
+  .whead > h1 {
+    font-size: 16px;
+  }
+
+  .whead {
+    height: 65px;
+  }
+
+  .mainImg > span {
+    border-radius: 8px;
+  }
+
+  .modaltxt {
+    margin-top: 2rem;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1100px) {
+  .mainImg {
+    text-align: center;
+    padding: 16px;
+  }
+  .googleReviews > div {
+    height: 58rem;
+  }
+  .wcard {
+    border-radius: 8px;
+    width: 100%;
+    height: 280px;
+    background: #ffffff;
+  }
+  .whyRedcliffe {
+    padding: 5px 16px 5px 16px;
+    margin-block: 3rem;
+  }
+  .partners > h1 {
+    padding: 0px 16px;
+  }
+  .partenerNav {
+    display: flex;
+    align-items: center;
+    margin-block: 2rem;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+    padding: 0px 8px;
+  }
+  .leadingCards {
+    padding-inline: 0rem;
+    gap: 10px;
+  }
+  .lcard {
+    width: 100%;
+    height: 450px;
+    box-shadow: 0px -1px 6px #00000029;
+    border-radius: 8px;
+  }
+
+}

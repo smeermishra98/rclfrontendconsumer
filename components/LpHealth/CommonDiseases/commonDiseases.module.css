@@ -1,0 +1,57 @@
+.common_diseases_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 40px;
+  max-width: 1250px;
+  margin: auto;
+}
+
+.common_diseases_container > h2 {
+  font-family: Poppins;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  background: var(--Blue-Gradient, linear-gradient(226deg, #0E3F6C 0%, #235B8E 101.63%));
+background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+}
+
+.common_diseases_card_container {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+@media screen and (max-width: 500px) {
+  .common_diseases_container > h2 {
+    text-align: center;
+    font-family: Poppins;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 20.7px; /* 115% */
+    text-transform: capitalize;
+    background: var(--Blue-Gradient, linear-gradient(226deg, #0E3F6C 0%, #235B8E 101.63%));
+background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+  }
+
+  .common_diseases_card_container {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    flex-direction: column;
+    margin-top: 20px;
+  }
+}

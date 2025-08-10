@@ -1,0 +1,55 @@
+.snackbarUp {
+  animation: slideUp 225ms cubic-bezier(0, 0, 0.2, 1) 0ms forwards;
+}
+
+@keyframes slideUp {
+  from {
+    bottom: -35px
+  }
+
+  to {
+    bottom: 85px;
+  }
+}
+
+.snackbarDown {
+  animation: slideDown 225ms cubic-bezier(0, 0, 0.2, 1) 0ms forwards;
+}
+
+@keyframes slideDown {
+  from {
+    bottom: 85px;
+  }
+
+  to {
+    bottom: -35px;
+  }
+}
+
+.messageCont {
+  position: fixed;
+  left: 5vw;
+  right: 5vw;
+  bottom: -35px;
+
+  margin: auto;
+  padding: 8px;
+  font-size: 13px;
+  font-family: 'Jost';
+  font-weight: 500;
+  color: white;
+
+  background-color: #2e2e2e;
+  text-align: center;
+  border-radius: 5px;
+  z-index: 2000;
+  transition: bottom 225ms cubic-bezier(0, 0, 0.2, 1) 0ms;
+}
+
+@media screen and (min-width:576px) {
+  .messageCont {
+    width: 350px;
+    font-size: 15px;
+  }
+
+}

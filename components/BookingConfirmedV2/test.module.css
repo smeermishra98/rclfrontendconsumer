@@ -1,0 +1,49 @@
+.testInstructions {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 14px;
+}
+
+.testInstructions h3 {
+  color: #000000;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.testInstructions ul {
+  margin-top: 9px;
+  padding-left: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.testInstructions ul li {
+  color: #2f3032;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+}
+
+.testInstructions .testInstructions__showMoreLess {
+  font-weight: 600;
+  text-decoration: underline;
+  margin-left: 4px;
+  cursor: pointer;
+}
+
+@media screen and (min-width: 768px) {
+  .testInstructions {
+    padding: 18px;
+  }
+  
+
+  .testInstructions h3 {
+    font-size: 16px;
+  }
+
+  .testInstructions ul li {
+    font-size: 14px;
+  }
+}

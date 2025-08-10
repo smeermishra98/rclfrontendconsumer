@@ -1,0 +1,22 @@
+@import "/styles/responsive";
+
+.button {
+  border: 1px solid #d9d9d9;
+  border-radius: 15px;
+  background: linear-gradient(225.9deg, #0e3f6c 0%, #235b8e 101.63%);
+  padding: 4px 10px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  color: #fff;
+  cursor: pointer;
+}
+
+@include respond(desktop) {
+  .button {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 27px;
+    padding: 6.5px 21.5px;
+  }
+}

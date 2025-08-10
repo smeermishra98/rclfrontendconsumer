@@ -1,0 +1,257 @@
+.inputDiv {
+  margin-bottom: 2rem;
+  justify-content: space-between;
+}
+
+.extend {
+  height: auto !important;
+}
+
+.addnewAddress {
+  /* width: 80rem; */
+  margin-left: auto;
+  /* min-height: 401px; */
+  overflow-y: scroll;
+  border-radius: 5px;
+  margin-bottom: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.add__address__container__div {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  margin: 40px auto;
+}
+
+.add_address__parent__container {
+  border: 0.1px solid gainsboro;
+
+  padding: 40px;
+  width: 65%;
+  border-radius: 10px;
+}
+
+.add_address__address__form__parent__container {
+  padding: 0;
+  border: 0.1px solid gainsboro;
+
+  width: 65%;
+  border-radius: 7px;
+}
+
+.add__address__mono__card {
+  border: 0.1px solid gainsboro;
+  display: flex;
+  /* align-items: center; */
+  justify-content: space-between;
+  background-color: #fbfbfb;
+  border-radius: 10px;
+  padding: 16px 12px;
+  gap: 20px;
+  min-height: 87px;
+}
+
+.add__address__left__panel {
+  /* border: 1px solid blue; */
+  display: flex;
+  flex-direction: column;
+  /* justify-content: space-between; */
+  width: 200px;
+}
+
+.add__address__left__panel > p {
+  font-size: 16px;
+  color: #2e2e2e;
+}
+
+.add__address__right__panel {
+  /* border: 1px solid green; */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.add__address__right__panel > svg {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.add__address__editAddress__btn {
+  color: #ff763e;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.addnewAddress h1 {
+  text-align: center;
+  margin: 1rem 0rem;
+}
+
+.addnewAddress::-webkit-scrollbar {
+  display: none;
+}
+.input {
+  border-radius: 5px;
+  border: 1px solid gainsboro;
+  height: 4rem;
+  padding-left: 1rem;
+  background: #f0f0f0f0;
+}
+
+.input:focus {
+  border: 2px solid #9dcaf1;
+}
+
+.add__address__btn {
+  width: 249px;
+  height: 48px;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  box-shadow: 1px 3px 6px #00000029;
+  border: 1px solid #659ac9;
+  border-radius: 10px;
+  opacity: 1;
+  cursor: pointer;
+  color: #659ac9;
+  font-size: 16px;
+  font-family: jost;
+}
+
+.add__address__loader__parent {
+  width: 795px;
+  /* height: 756px; */
+  position: relative;
+
+  /* border: 2px solid red; */
+}
+
+.add__address__loader__parent > div {
+  margin-top: 0 !important;
+
+  /* border: 2px solid red; */
+}
+
+.add__address__loader__parent > img {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 100px;
+  width: 100px;
+}
+
+.mmiSelect input {
+  height: 0.5rem;
+  font-size: 1.4rem;
+}
+.mmiOptions {
+  background-color: #f0f0f0f0;
+  padding-inline: 1rem;
+  max-height: 20rem;
+  overflow-y: scroll;
+}
+.mmiOptions > div {
+  margin: 1rem;
+  cursor: pointer;
+}
+
+.addnewAddress > form {
+  width: 100%;
+}
+
+@media (max-width: 780px) {
+  .addnewAddress {
+    width: 100%;
+    gap: 25px;
+    margin: 25px 0;
+  }
+  .addnewAddress > form {
+    width: 100%;
+  }
+
+  .add__address__container__div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 90%;
+    margin: 56px auto;
+  }
+
+  .add_address__parent__container {
+    border: none;
+    width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .add_address__address__form__parent__container {
+    padding: 0;
+    border: 0.1px solid gainsboro;
+
+    width: 100%;
+    border-radius: 7px;
+    margin: 20px auto;
+  }
+
+  .add__address__loader__parent {
+    width: 100%;
+    height: 100%;
+
+    min-width: 300px;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .add__address__loader__parent > img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 100px;
+    width: 100px;
+  }
+
+  .add__address__mobile__header {
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+    padding: 14px 20px;
+    background: #ffffff 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 6px #00000029;
+    opacity: 1;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+  }
+
+  .add__address__mobile__header > span > svg {
+    height: 20px;
+    width: 20px;
+    color: #030303;
+  }
+
+  .add__address__mobile__header > h3 {
+    font-size: 20px;
+    color: #030303;
+  }
+
+  .add__address__mono__card {
+    width: 100%;
+  }
+
+  .add__address__btn {
+    width: 100%;
+    border-radius: 5px;
+  }
+}

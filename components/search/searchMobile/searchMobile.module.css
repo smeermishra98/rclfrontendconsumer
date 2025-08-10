@@ -1,0 +1,70 @@
+.searchContainer {
+  background: white;
+  padding: 1.6rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.searchTextContainer {
+  background: #f6f6f6;
+  /* padding: 1.6rem 2rem 0; */
+  border-radius: 10px;
+  height: 4.5rem;
+  display: flex;
+  align-items: center;
+  /* margin-bottom: 2rem; */
+  position: relative;
+}
+.searchBackArrow {
+  /* height: auto;
+  width: 2.5rem; */
+  font-size: 2.5rem !important;
+  /* font-weight: 900; */
+  margin-right: 1rem !important;
+  margin-left: 1rem !important;
+  height: 100% !important;
+}
+.searchBackArrowActive::before {
+  content: "\25CF";
+  color: #696969 !important;
+  font-size: 10rem;
+  position: absolute;
+  left: -6px;
+  top: -48px;
+  opacity: 0.3;
+  animation: clickFadeOut 1s linear;
+  animation-fill-mode: forwards;
+}
+@keyframes clickFadeOut {
+  from {
+    /* color: #696969d6; */
+    opacity: 0.3;
+  }
+  to {
+    /* color: #f6f6f6; */
+    opacity: 0;
+  }
+}
+.searchText {
+  border: none;
+  background: #f6f6f6;
+  height: 100%;
+  /* align-self: center; */
+  width: 100%;
+  line-height: 100%;
+  color: #2b2b2b;
+  font-size: 2rem;
+  padding: 1rem 1rem 1rem 0;
+  border-radius: 10px;
+}
+.searchText:focus {
+  font-size: 2rem !important;
+}
+
+.divider {
+  border: 2px solid #d6d6d6;
+  position: sticky;
+  top: 7.6rem;
+  z-index: 1;
+  border-bottom: none;
+}

@@ -1,0 +1,96 @@
+.card{
+    width: 250px;
+    min-height: 350px;
+    border-radius: 8px;
+    background-color: white;
+    margin-top: 1rem;
+} 
+.cardTop{
+    height: 110px;
+    background-color: #DBF5F9;
+    font-size: 1.8rem;
+    font-weight: 600;
+    border-radius: 8px 8px 0px 0px;
+    padding: 2rem;
+}
+.head{
+    color: #2E2E2E;
+    font-size: 1.6rem;
+    font-weight: 500;
+}
+.subHead{
+    color: #659AC9;
+    font-size: 1.2rem;
+    margin-top: .5rem;
+    font-weight: 400;
+}
+.cardBottom{
+    padding: 2rem;
+    min-height: 250px;
+}
+.cardData{
+    min-height: 155px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.cardCont{
+    display: flex;
+    justify-content: flex-start;
+    align-items:flex-start;
+    margin-bottom: 1.2rem;
+}
+.cardCont>svg{
+    font-size: 2rem;
+    margin-right: 1rem;
+}
+.cardCont>div{
+    color: #2E2E2E;
+    font-size: 1.28rem;
+    font-weight: 500;
+    width: 200px;
+}
+.cardCont>div>div{
+    color: #707070;
+    font-size: 1.28rem;
+    font-weight: 400;
+}
+.button{
+    text-align: center;
+    margin-top: 2rem;
+}
+.button>button{
+    background-color: #E5184E;
+    font-size: 1.4rem;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding-inline: 2rem;
+    padding-block: .8rem;
+    align-self: center;
+    cursor: pointer;
+}
+.centre_button{
+    background-color: #e5184e;
+    font-size: 1.4rem;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding-inline: 2rem;
+    padding-block: 0.8rem;
+    cursor: pointer;
+}
+@media (max-width : 720px) {
+    .card{
+        min-height: 333px;
+    }
+    .cardTop{
+        height: 95px;
+    }
+    .cardData{
+        height: 140px;
+    }
+    .cardBottom{
+        min-height: 238px;
+    }
+}

@@ -1,0 +1,237 @@
+.primaryMemberSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  row-gap: 16px;
+  margin-top: 73px;
+  padding: 0px 16px;
+}
+
+.primaryMemberSection__profile {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 15px;
+}
+
+.primaryMemberSection__profileDetails {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  border-bottom: 1px solid #d9d9d9;
+  padding-right: 16px;
+  border-radius: 15px 15px 0px 0px;
+}
+
+.primaryMemberSection__profileDetails_div {
+  display: flex;
+  column-gap: 5px;
+  /* justify-content: space-between; */
+  align-items: center;
+  border-radius: 15px;
+  width: 90%;
+}
+
+.primaryMemberSection__profileIconPremium {
+  height: 76px;
+  border-radius: 10px;
+  margin-left: 10px;
+  padding-right: 10px;
+  padding-top: 15px;
+}
+
+.primaryMemberSection__profileIcon {
+  width: 76px;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.primaryMemberSection__profileText {
+  display: flex;
+  flex-direction: column;
+}
+
+.primaryMemberSection__profile__premiumTextBecome {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  color: #659ac9;
+}
+
+.primaryMemberSection__userName {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 26px;
+  color: #2f3032;
+  text-transform: capitalize;
+}
+
+.primaryMemberSection__userNumber {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+  color: #a7a7a7;
+}
+
+.primaryMemberSection__profile__premium {
+  padding: 14px 25px;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 12px;
+  cursor: pointer;
+  border-radius: 15px;
+}
+
+.primaryMemberSection__profile__premiumText {
+  color:  #659ac9;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  padding-right: 5px;
+}
+
+.primaryMemberSection__actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  column-gap: 16px;
+}
+
+.primaryMemberSection__action {
+  background: #ffffff;
+  border-radius: 10px;
+  width: 47.5%;
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  row-gap: 5px;
+  height: 70px;
+  cursor: pointer;
+}
+
+.primaryMemberSection__action > span {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+  color: #2b2b2b;
+}
+.primaryMemberSection__profileEdit > path {
+  stroke: #0e3f6c;
+}
+
+.vip_content_container {
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: 5px;
+}
+
+.vip_status_container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  width: 100%;
+  max-width: 132px;
+  padding: 10px;
+  gap: 10px;
+  border-radius: 8px;
+  background: #ffefef;
+}
+
+.vip_status_container > p {
+  color: #c00a0a;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+@media screen and (min-width: 601px) {
+  .primaryMemberSection {
+    row-gap: 24px;
+  }
+  .primaryMemberSection__profile {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    width: 100%;
+    background: #ffffff;
+    border-radius: 15px;
+    border: 1px solid #d9d9d9;
+  }
+  .primaryMemberSection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    row-gap: 16px;
+    margin-top: 0px;
+    padding: 0px 16px;
+  }
+  .primaryMemberSection__userName {
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 4px;
+  }
+  .primaryMemberSection__userNumber {
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    color: #a7a7a7;
+  }
+  .primaryMemberSection__profile__premiumTextBecome {
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    color: #659ac9;
+  }
+  .primaryMemberSection__profileDetails {
+    cursor: pointer;
+    border-radius: 15px 15px 0px 0px;
+  }
+  .primaryMemberSection__profile__premium {
+    border-radius: 0px 0px 15px 15px;
+  }
+  .primaryMemberSection__profile__premiumText {
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+  }
+  .primaryMemberSection__profileEdit {
+    cursor: pointer;
+  }
+
+  .primaryMemberSection__profileIconPremium {
+    padding-right: 18px;
+    overflow: hidden;
+  }
+}

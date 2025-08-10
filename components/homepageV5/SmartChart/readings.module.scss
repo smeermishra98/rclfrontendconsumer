@@ -1,0 +1,148 @@
+@import "/styles/responsive";
+
+.readings {
+  display: grid;
+  grid-template-columns: minmax(max-content, auto) 1fr minmax(max-content, auto);
+  // grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  row-gap: 8px;
+  column-gap: 12px;
+
+  @include respond (mobile){
+    padding: 10px;
+  }
+
+  &__head {
+    grid-column: 1 / -1;
+    &__item {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+
+      p {
+        color: #2f3032;
+
+        font-size: 10px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+      }
+
+      &__value {
+        width: 100%;
+        text-align: center;
+      }
+
+      &__icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+  }
+
+  &__data {
+    &__item {
+      p {
+        font-family: Poppins;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+      }
+    }
+
+    &__value {
+      width: 100%;
+      text-align: center;
+    }
+
+    &__bookingDate {
+      color: #9d9fa1;
+    }
+
+    &__range {
+      place-self: center;
+      color: #2f3032;
+    }
+  }
+
+  &__modal {
+    padding: 20px;
+    p {
+      color: #000;
+      font-family: Poppins;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: normal;
+    }
+
+    button {
+      margin-top: 20px;
+      border-radius: 10px;
+      background: linear-gradient(226deg, #0e3f6c 0%, #235b8e 100%);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      height: 40px;
+    }
+  }
+}
+
+@include respond(desktop) {
+  .readings {
+    &__head {
+      &__item {
+        p {
+          font-size: 12px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: normal;
+        }
+
+        &__icon {
+          width: 20px;
+          height: 20px;
+          cursor: pointer;
+        }
+      }
+    }
+
+    &__data {
+      &__item {
+        p {
+          font-size: 12px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: normal;
+        }
+      }
+    }
+
+    &__modal {
+      padding: 24px;
+      p {
+        color: #000;
+        text-align: center;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+      }
+
+      button {
+        width: 60%;
+        margin: auto;
+        cursor: pointer;
+        margin-top: 16px;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+      }
+    }
+  }
+}

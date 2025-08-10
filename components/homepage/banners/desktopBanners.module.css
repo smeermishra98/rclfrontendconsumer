@@ -1,0 +1,57 @@
+.mainCaraousel {
+  margin-bottom: 0rem;
+  position: relative;
+  display: block;
+  margin-bottom: 1rem;
+}
+.carouselCont {
+  position: relative !important;
+  width: min(1200px, 90vw);
+  margin: 4rem auto;
+}
+.carouselItem {
+  display: list-item;
+  justify-content: normal;
+  margin: 0;
+}
+.image {
+  width: 100%;
+  margin: 0;
+  border-radius: 10px;
+}
+.carouselDotCont {
+  bottom: 0 !important;
+}
+/* .carouselDotCont::before{
+  content: '<div></div>';
+} */
+.carouselCustomDotButton {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  opacity: 1;
+  padding: 5px 5px 5px 5px;
+  box-shadow: none;
+  transition: background 0.5s;
+  border: none;
+  padding: 0;
+  margin: 0;
+  margin-right: 6px;
+  outline: 0;
+  cursor: pointer;
+  background: #c1c1c1;
+  transition: all 0.2s linear;
+  /* margin: 1rem 6px 1rem 0; */
+  margin: 1rem 12px 1.2rem 0;
+}
+.carouselCustomDotButton:hover {
+  transform: scale(1.5);
+}
+.carouselCustomDotButtonActive {
+  background: #ffffff;
+}
+.dotSlider{
+  position: absolute;
+  background: white;
+}

@@ -1,0 +1,67 @@
+.stillLookingDiv {
+    width: 100%;
+    display: flex;
+    background-color: #0e3f6c;
+    padding: 4rem 6.5rem;
+}
+.lookingDiv1 {
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+}
+.lookingDiv2 {
+    width: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.lookingTitle {
+    font-size: 4.5rem;
+    color: #fefefe;
+}
+.lookingSubTitle {
+    font-size: 2rem;
+    color: #ececec;
+  }
+  .lookingDiv2 {
+    width: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+  }
+  .radioLogyBtn {
+    background-color: #e5184e;
+    color: #ffffff;
+    font-size: 2rem;
+    padding: 1rem 2rem;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    width: 20rem;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  /* .radioLogyBtn:hover {
+    width: 2rem;
+    outline: 0;
+    transition: all 0.1s ease-in-out;
+    box-shadow: 5px 5px 15px #00000029;
+    transform: scale(1.03);
+  } */
+  @media (max-width: 768px){
+.stillLookingDiv {
+    flex-direction: column;
+    padding: 3rem;
+}
+.lookingDiv1 {
+  width: 100%;
+}
+.lookingDiv2 {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin-top: 3rem;
+  justify-content: flex-start;
+}
+}

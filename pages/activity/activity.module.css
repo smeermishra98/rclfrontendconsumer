@@ -1,0 +1,138 @@
+/* .topNav {
+  display: flex;
+  height: 6rem;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 6px #00000029;
+  opacity: 1;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+.topNav > svg {
+  margin: 0 1rem;
+  font-size: 3rem;
+}
+.topNav > span {
+  font-size: 1.9rem;
+  font-weight: 500;
+} */
+
+.bannersGridDiv {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: 6rem;
+  cursor: pointer;
+}
+.bannerdiv {
+  margin-top: 0rem;
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: center;
+  cursor: none;
+}
+.container {
+  max-width: 1250px;
+  margin: auto;
+  width: 100%;
+}
+.activityBannerDiv {
+  margin-bottom: 8rem;
+}
+
+.activity__card__wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 23px;
+}
+
+.mono__activity__card {
+  width: 90%;
+  height: 100%;
+  min-height: 155px;
+  max-width: 385px;
+
+  border-radius: 10px;
+  display: flex;
+  /* align-items: center; */
+  justify-content: space-between;
+  padding: 16px;
+}
+
+.card__left__panel {
+  display: flex;
+  flex-direction: column;
+  width: 67%;
+}
+
+.card__right__panel {
+  display: flex;
+  flex-direction: column;
+  width: 31%;
+  height: 100%;
+}
+
+.card__left__panel > h1 {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 23px;
+  color: #2b2b2b;
+  margin: 0 0 8px 0;
+  width: 100%;
+}
+
+.card__left__panel > p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+  margin: 0 0 15px 0;
+  color: #000000;
+  width: 95%;
+}
+
+.button_wrapper {
+  height: 36px;
+  width: 148px;
+  background-color: #fff;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px;
+}
+
+.button_wrapper > span {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+
+  color: #0e3f6c;
+}
+
+.link__button {
+  background-color: #0e3f6c;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 25px;
+  width: 25px;
+}
+
+@media (max-width: 450px) {
+  .bannersGridDiv {
+    grid-template-columns: 1fr;
+  }
+  .bannersGridDiv {
+    grid-gap: 0rem;
+    margin: 0 1rem;
+  }
+
+  .card__right__panel {
+  }
+}

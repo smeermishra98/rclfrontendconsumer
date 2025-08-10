@@ -1,0 +1,76 @@
+.card {
+    border-radius: 8px;
+    background: #fff;
+    border: 1px solid #c5c5c5;
+    width: 33rem;
+    height: 41rem;
+    padding: 2rem;
+    margin: auto;
+  }
+
+  .card1{
+    width: 300px;
+    height: 360px;
+  }
+  .cardHead {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  .username {
+    margin-left: 1.2rem;
+    color: #707070;
+    font-size: 1.8rem;
+    font-weight: 500;
+  }
+  .username1{
+    font-size: 16px;
+    margin-left: 0;
+    color: #2E2E2E;
+    font-weight: 600;
+  }
+  .cardTitle {
+    height: 4rem;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-top: 4rem;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    font-weight: 500;
+    color: #707070;
+  }
+  .cardTitle1{
+    font-size: 16px;
+    margin-bottom: 1rem;
+  }
+  .cardContent {
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: #707070;
+  }
+  .cardContent1{
+    font-size: 16px;
+    margin-top: 2rem;
+  }
+
+  @media (max-width: 720px) {
+    .card1{
+        width: 255px;
+        height: 285px;
+      }
+      .username1{
+        font-size: 1.8rem;
+      }
+      .cardTitle1{
+        font-size: 1.6rem;
+      }
+      .cardTitle1{
+        font-size: 1.6rem;
+      }
+      .cardContent1{
+        font-size: 1.6rem;
+      }
+
+  }

@@ -1,0 +1,43 @@
+.bottom__login__backdrop__wrapper {
+  background-color: rgba(0, 0, 0, 0.5);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+}
+
+.bottom__login__container {
+  z-index: 12;
+  background-color: #fff;
+  bottom: 0;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  left: 0;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.bottom__login__container > h4 {
+  font-size: 20px;
+  text-align: center;
+}
+
+.bottom__login__container > input {
+  height: 40px;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.bottom__login__container > button {
+  height: 40px;
+  background-color: aqua;
+  color: black;
+  text-transform: uppercase;
+  font-weight: 600;
+  width: 80%;
+  margin: 0 auto;
+}

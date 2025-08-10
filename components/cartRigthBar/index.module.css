@@ -1,0 +1,99 @@
+.booking_Razordiv {
+    width: 90%;
+    padding: 17px;
+    margin: 1rem auto;
+    background: var(--unnamed-color-ffffff) 0 0 no-repeat padding-box;
+    border: 0.5px solid var(--unnamed-color-a7a7a7);
+    background: #fff 0 0 no-repeat padding-box;
+    border: 0.5px solid #e6e7e8;
+    opacity: 1;
+    display: flex;
+    justify-content: center;
+    border-radius: 5px;
+    flex-direction: column;
+}
+.topRazor {
+    display: flex;
+    justify-content: space-between;
+    font-size: 2rem;
+    align-items: center;
+}
+.btn_neon {
+    background: #47cacc;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 1rem;
+    border-radius: 5px;
+}
+.textblueBold {
+    color: #0e3f6c;
+    font-weight: 600;
+}
+
+.offerprice {
+    font-size: 3.5rem;
+    font-weight: 600;
+}
+.sellingPrice {
+    text-decoration: line-through;
+    color: #a7a7a7;
+}
+.borderBook {
+    border: 1px solid #eee;
+    margin: 1rem 0;
+}
+.toogleBook {
+    transition: all .3s cubic-bezier(.075,.82,.165,1);
+    overflow: hidden;
+}
+.priceBreakParent {
+    color: #707070;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+.priceBreakParent {
+    color: #707070;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+.guidelines {
+    font-size: 1.3rem;
+    color: #827878;
+}
+.booking_RazordivM {
+    width: 90%;
+    padding: 17px;
+    margin: 1rem auto;
+    background: var(--unnamed-color-ffffff) 0 0 no-repeat padding-box;
+    border: 0.5px solid var(--unnamed-color-a7a7a7);
+    background: #fff 0 0 no-repeat padding-box;
+    border: 0.5px solid #e6e7e8;
+    opacity: 1;
+    display: flex;
+    justify-content: center;
+    border-radius: 5px;
+    flex-direction: column;
+}
+.note {
+    text-align: left;
+    letter-spacing: 0;
+    color: #31ccb0;
+    opacity: 1;
+    font-size: 15px;
+    font-weight: 500;
+}
+.add_tocart {
+    border: 1px solid;
+    font-size: 2rem;
+    padding: 1rem 5rem;
+    color: #ffff;
+    cursor: pointer;
+    border-radius: 5px;
+    text-align: center;
+    background: #e5184e;
+}

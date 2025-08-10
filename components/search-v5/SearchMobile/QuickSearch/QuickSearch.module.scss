@@ -1,0 +1,68 @@
+@import "/styles/responsive";
+
+.quickSearch {
+  padding: 24px 16px 18px 16px;
+
+  &__heading {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 21px;
+    color: #2f3032;
+    margin-bottom: 10px;
+  }
+
+  &__items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    &__item {
+      border: 1px solid #d9d9d9;
+      border-radius: 15px;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      padding: 6px 8px;
+      column-gap: 10px;
+      width: max-content;
+
+      &__icon {
+        display: flex;
+        flex-shrink: 0;
+      }
+
+      &__text {
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 18px;
+        color: rgba(0, 0, 0, 0.87);
+        word-break: break-word;
+      }
+    }
+  }
+}
+
+@include respond(desktop) {
+  .quickSearch {
+    border-top: 1px solid #d9d9d9;
+
+    &__heading {
+      font-size: 18px;
+      line-height: 27px;
+      margin-bottom: 12px;
+    }
+
+    &__items {
+      gap: 16px;
+      &__item {
+        cursor: pointer;
+        &__text {
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 24px;
+          color: rgba(0, 0, 0, 0.87);
+        }
+      }
+    }
+  }
+}

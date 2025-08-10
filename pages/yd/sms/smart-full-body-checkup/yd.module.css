@@ -1,0 +1,305 @@
+.container_banner {
+  background: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/f4c72130-ac3a-47c9-808f-a3ab4ad54fbd.webp");
+  background-size: 100% 100%;
+  height: 510px;
+  background-repeat: no-repeat;
+}
+.container {
+  max-width: 1250px;
+}
+
+.mobileView {
+  display: none !important;
+}
+
+.mobile_benfits {
+  display: none;
+}
+.callbtn {
+  border: 1px solid;
+  display: block;
+  z-index: 8;
+  width: 13%;
+  height: 5rem;
+  position: absolute;
+  top: 0;
+  right: 24px;
+  font-size: 2rem;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  background: #e71950;
+  color: #fff;
+  border-radius: 5px;
+  /* margin-left: auto; */
+  margin: 0.5rem 1rem;
+}
+
+.testparameter {
+  max-width: 1250px;
+  margin: auto;
+}
+
+.childContainer {
+  width: 750px;
+  margin-left: auto;
+  margin-top: -3rem;
+  position: relative;
+  top: 6rem;
+}
+
+.childContainer > h2 {
+  font-size: 2.3rem;
+  text-align: left;
+
+  letter-spacing: 0;
+
+  font-weight: 500;
+  opacity: 1;
+}
+.margin_bottom {
+  margin-bottom: 3rem;
+}
+.childContainer > p,
+.childContainer > span {
+  text-align: left;
+  font: normal normal medium 28px/35px Futura PT;
+  letter-spacing: 0;
+  color: #707070;
+  opacity: 1;
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 0;
+}
+
+.desktopView {
+  display: block;
+}
+.lpformDiv {
+  width: 30%;
+  border: 1px solid gainsboro;
+  border-radius: 5px;
+  background-color: #fff;
+}
+.Report__Params {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.oldPrice {
+  color: #dcdcdc;
+  font-weight: 500;
+  /* align-items: center; */
+  font-size: 15px;
+  justify-content: center;
+}
+.Report__rightSide {
+  flex: 2;
+  display: flex;
+  /* border: 2px solid #fff; */
+  background: #e71950;
+  border-left: 2px solid #fff;
+}
+
+.Report__Test,
+.Report__Mrp,
+.Report__offerPrice {
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  font-size: 2rem;
+  align-items: center;
+  /* width: 28%; */
+  flex: 1;
+  /* border-right: 2px solid; */
+  font-weight: 500;
+  padding: 7px 3px;
+}
+.faqTitle {
+  height: 80px;
+  display: flex;
+
+  margin-bottom: 0;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10rem;
+}
+.faqTitle > p {
+  width: 94%;
+}
+
+.logoRed {
+  padding: 1rem 5rem;
+}
+.packageName {
+  font-size: 3.4rem;
+  width: 45rem;
+  height: 9rem;
+  font-weight: 600;
+}
+
+.positionRealtive {
+  position: relative;
+  z-index: -1;
+}
+
+.mobileViewFlex {
+  display: none;
+}
+.mobileFooterDiv{
+  display: none;
+}
+
+@media (max-width: 780px) {
+  .callbtn {
+    width: 100%;
+    position: relative;
+    margin-left: 5px;
+  }
+  .margin_bottom {
+    margin: 2rem 0;
+  }
+  .lpformDiv {
+    width: 90%;
+    margin: 2rem auto;
+  }
+  .container_banner {
+    width: 100%;
+    background-size: 100%;
+    height: auto;
+    background: #f0f0f0;
+    background-repeat: no-repeat;
+  }
+  .desktopView {
+    display: none;
+  }
+  .logoRed {
+    padding: 1rem 0rem 1rem 2rem;
+  }
+
+  .mobileViewFlex {
+    display: flex;
+  }
+  .mobileView {
+    display: block !important;
+  }
+  .childContainer {
+    margin-left: auto;
+    margin-top: 2rem;
+    padding: 0 2rem;
+    position: relative;
+    top: 0;
+    width: 100%;
+  }
+  .packageName {
+    font-size: 3.4rem;
+    width: 90%;
+    height: auto;
+    font-weight: 600;
+    margin: auto;
+  }
+
+  .mobileestparams {
+    font-size: 1.7rem;
+    font-weight: 600;
+    color: #707070;
+    margin-bottom: 1rem;
+  }
+
+  .mobile_benfits {
+    padding: 2rem;
+    display: block;
+  }
+  .mobile_row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  .parentCall {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+  }
+  .benfits_cards {
+    align-items: baseline;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px 4px;
+    width: 100%;
+    background: #f3f3f3;
+    border: 1px solid #666;
+    border-radius: 9px;
+    box-shadow: 0 3px 6px #00000014;
+    display: flex;
+    margin: 3px auto;
+    opacity: 1;
+    width: auto;
+  }
+  .benfits_cards > h3 {
+    color: #a7a7a7;
+    font-size: 1.5rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    opacity: 1;
+  }
+
+  .benfits_cards > span {
+    color: #e5184e;
+    font-size: 1.2rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    opacity: 1;
+    padding: 0 4px;
+  }
+  .faqTitle {
+    margin-bottom: 3rem;
+    height: 0rem;
+    margin-top: 0rem;
+  }
+
+  .logo_withIcon {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+  .searchLogo {
+    border: 1px solid gainsboro;
+    width: 5rem;
+    height: 5rem;
+    font-size: 2.5rem;
+    display: flex;
+    border-radius: 50%;
+    color: gray;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem 1rem 1rem 0rem;
+    background: #fff;
+  }
+  .mobileFooterDiv>button {
+    background: #e5184e;
+    border-radius: 0;
+    height: auto;
+    width: 100%;
+    color: #ffffff !important;
+    font-weight: 500;
+    font-size: 19px;
+    text-transform: capitalize;
+    padding: 10px;
+    border: none;
+    outline: none;
+    position: fixed;
+    bottom: 0px;
+  }
+
+  #MobFotterButton {
+    background: #e5184e;
+  }
+
+  .mobileFooterDiv{
+    display: block;
+  }
+  
+}

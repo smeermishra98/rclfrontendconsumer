@@ -1,0 +1,205 @@
+.background {
+  height: 9rem;
+  background: #d6d6d6 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 6px #00000014;
+  border-radius: 5px;
+  opacity: 1;
+  font-size: 1.5rem;
+  font-weight: 400;
+  display: flex;
+  padding-left: 2rem;
+  color: #666;
+  align-items: center;
+  cursor: pointer;
+  margin: 2rem 0;
+}
+.localityInput{
+  position: relative;
+}
+.crossIcon{
+  position: absolute;
+  right: 5px;
+  top: 33px;
+  font-size: 2.5rem;
+  cursor: pointer;
+  width: 4rem;
+  background: #fafafa;
+}
+.dropList{
+  /* width: 8rem; */
+}
+.AddNewUser {
+  min-width: 330px;
+  margin: 0 2rem;
+}
+.okBtn {
+  width: 8rem;
+  height: 4rem;
+  background-color: #e5184e;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+.inputWidth {
+  width: 22rem;
+}
+
+.cityDropdown {
+  overflow-y: scroll;
+  position: absolute;
+  width: 100%;
+  background: #fff;
+  height: 54.4rem;
+  z-index: 1;
+}
+
+.slotForm{
+ 
+    /* max-width: 450px; */
+    margin: 2rem;
+    /* height: auto; */
+    /* min-height: 23rem; */
+    /* overflow-y: scroll; */
+    /* max-height: 630px; */
+    /* border: 1px solid; */
+    width: 400px;
+}
+
+
+
+.hr {
+  border-top: 1px solid gainsboro;
+  margin: 1rem 0;
+}
+
+.patientDiv {
+  background: #ebf1f7 0% 0% no-repeat padding-box;
+  border: 1px solid #31ccb0;
+  border-radius: 5px;
+  opacity: 1;
+  cursor: pointer;
+}
+
+
+.proceed{
+  position: fixed;
+  bottom: 2rem;
+  width: 34rem;
+  background-color: #e5184e;
+
+  height: 5rem;
+}
+
+.rotate {
+  transform: rotate(180deg);
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.coupnList {
+  height: 81%;
+  overflow-y: scroll;
+}
+
+
+
+
+.parmeters {
+  height: 64%;
+  margin: 2rem 0;
+  overflow-y: scroll;
+  padding: 1rem;
+}
+
+.parmeters::-webkit-scrollbar {
+  display: none;
+}
+
+.members {
+  /* max-height: 437px; */
+  overflow: auto;
+  margin-bottom: 2rem;
+}
+.members:-webkit-scrollbar {
+  display: none;
+}
+.background:hover {
+  background-color: #ece6e6e8;
+}
+
+.detailSlot {
+  border-radius: 5px;
+  opacity: 1;
+  width: 19rem;
+  height: 5rem;
+  border: 0.20000000298023224px solid #a2a2a2;
+}
+
+.activeSlot {
+  background: #31ccb0 0% 0% no-repeat padding-box !important;
+  color: #fff;
+  border: none !important;
+}
+
+.TimeSlot {
+  border-radius: 5px;
+  opacity: 1;
+  width: 18rem;
+  border: 0.20000000298023224px solid #a2a2a2;
+  height: 5rem;
+}
+
+@media (max-width: 780px) {
+
+  .proceed {
+    position: static;
+   
+    width: 100%;
+    left: 10%;
+    margin: auto;
+    height: 5rem;
+  }
+  .detailSlot {
+    border-radius: 5px;
+    opacity: 1;
+    width: unset;
+    height: 5rem;
+    font-size: 12px !important;
+    text-align: center;
+  }
+
+  .TimeSlot {
+    border-radius: 5px;
+    opacity: 1;
+    width: 16rem;
+    font-size: 12px !important;
+    height: 5rem;
+    border: 0.20000000298023224px solid #a2a2a2;
+  }
+  .slotForm {
+    width: 100%;
+    max-width: 450px;
+    margin: auto;
+    height: auto;
+    min-height: 23rem;
+    overflow-y: scroll;
+    max-height: 630px;
+  }
+
+  .inputWidth {
+    width: 26rem;
+  }
+  .members {
+    max-height: 392px;
+    overflow: auto;
+    /* margin: 3rem 0; */
+    margin-bottom: 1rem;
+   
+
+  }
+  .AddNewUser {
+    min-width: 330px;
+    margin: 0;
+  }
+}

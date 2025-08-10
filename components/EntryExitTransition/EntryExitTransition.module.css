@@ -1,0 +1,29 @@
+.slideIn {
+  overflow: hidden;
+  animation: slide-in var(--custom-transition-duration) linear var(--custom-transition-delay) forwards;
+}
+
+.slideOut {
+  overflow: hidden;
+  animation: slide-out var(--custom-transition-duration) linear var(--custom-transition-delay) forwards;
+}
+
+@keyframes slide-in {
+  from {
+    max-height: 0;
+  }
+
+  to {
+    max-height: var(--custom-transition-slide-max-height);
+  }
+}
+
+@keyframes slide-out {
+  from {
+    max-height: var(--custom-transition-slide-max-height);
+  }
+
+  to {
+    max-height: 0;
+  }
+}

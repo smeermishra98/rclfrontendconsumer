@@ -1,0 +1,52 @@
+.disabledCard {
+  width: 90vw;
+  padding: 14px 16px;
+  margin: auto;
+  background-color: #D6D6D6;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.disabledCard>h6 {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 23px;
+
+  color: #2E2E2E;
+}
+
+.disabledCard>span {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+
+  color: #707070;
+}
+
+@media screen and (min-width:576px) {
+  .disabledCard {
+    width: 100%;
+    padding: 21px;
+    margin: auto;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    cursor: pointer;
+  }
+
+  .disabledCard>h6 {
+    font-weight: 600;
+    font-size: 21px;
+    line-height: 30px;
+  }
+
+  .disabledCard>span {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+}

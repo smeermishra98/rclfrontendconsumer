@@ -1,0 +1,179 @@
+.localityCont {
+  position: relative;
+}
+
+.locInputCont {
+  justify-content: flex-start !important;
+  padding: 10px 10px 10px 0;
+  /* gap: 10px; */
+}
+
+.locIcon {
+  width: 60px;
+  margin: 0 !important;
+  display: flex;
+  justify-content: center;
+}
+
+.localityInput {
+  padding: 0 !important;
+  width: 85% !important;
+  text-overflow: ellipsis !important;
+}
+
+.suggestionsCont {
+  /* max-height: 0; */
+  position: absolute;
+  width: 100%;
+  animation: expand 300ms linear 0ms 1 normal forwards;
+  overflow: hidden;
+  height: auto;
+  border-radius: 0 0 10px 10px;
+  z-index: 1;
+  top: 50px;
+  border: 1px solid #ccc;
+}
+
+.suggestion {
+  padding: 10px;
+  opacity: 1;
+  pointer-events: all;
+  color: #a7a7a7;
+  font-size: 16px;
+  background: #efefef;
+  opacity: 1;
+  background: white;
+  color: #0e3f6c;
+  border-bottom: 1px solid #ccc;
+  cursor: pointer;
+  position: relative;
+
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  transition: all 250ms linear;
+}
+
+.suggestion:last-child {
+  border: none;
+}
+
+.suggestion:active::after {
+  content: "";
+  background-color: rgba(0, 0, 0, 0.3);
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translate(0, -50%);
+  animation: address-ripple 150ms linear 0ms forwards;
+  height: 0;
+  /* width: calc(90vw - 32px); */
+  width: 100%;
+  /* right: -16px; */
+}
+
+
+.crossIcon {
+  position: static !important;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  flex-shrink: 0;
+  color: grey !important;
+  margin-left: 10px !important;
+  font-size: 2rem !important;
+  cursor: pointer
+}
+
+.centre {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.successMessageCont {
+  background: white;
+  border-radius: 4px;
+  width: 800px;
+}
+
+.successMessageCont a {
+  color: #0000ffad !important;
+}
+
+.errorLocalityMessage {
+  background: white;
+  border-radius: 4px;
+  color: #808080;
+  font-size: 2rem;
+  font-weight: 600;
+  padding: 2rem 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+  text-align: center;
+}
+
+.errorLocalityMessage>button {
+  width: 70px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  background: #e5184e;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.closeIcon {
+  color: darkslategray;
+  font-size: 2.5rem;
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  cursor: pointer;
+}
+
+@keyframes address-ripple {
+  from {
+    /* transform: scale(0); */
+    height: 0;
+    /* width: 0; */
+  }
+
+  to {
+    /* transform: scale(1); */
+    height: 100%;
+    /* width: 100%; */
+  }
+}
+
+@keyframes expand {
+  0% {
+    max-height: 0px;
+  }
+
+  100% {
+    max-height: 500px;
+  }
+}
+
+@media screen and (max-width:600px) {
+
+  .successMessageCont {
+    width: 90vw;
+  }
+
+  .successMessage{
+    padding: 2rem !important;
+  }
+
+  .errorLocalityMessage {
+    width: 90vw;
+  }
+}

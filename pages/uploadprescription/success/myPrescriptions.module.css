@@ -1,0 +1,142 @@
+.section__members {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  -moz-column-gap: 0.5rem;
+  column-gap: 0.5rem;
+  overflow-x: scroll;
+  width: 100%;
+  padding: 0 16px 12px 16px;
+  margin-bottom: 25px;
+}
+
+.section__members::-webkit-scrollbar {
+  height: 0;
+}
+
+.section__uploadedPrescriptions {
+  width: 100%;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 36px;
+  margin-bottom: 100px;
+}
+
+.section__uploadedPrescriptions__btn {
+  background: #0e3f6c;
+  border-radius: 10px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 23px;
+  color: #ffffff;
+  padding: 10px;
+  text-align: center;
+  position: fixed;
+  bottom: 5rem;
+  z-index: 10;
+  left: 2rem;
+  right: 2rem;
+}
+
+.upload__message__wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  margin: 17px auto 0 auto;
+  background: #ffffff;
+  border: 1px solid #31ccb0;
+  border-radius: 15px;
+  gap: 10px;
+}
+
+.success_cardTop {
+  padding: 16px 27px 12px 27px;
+}
+
+.success_cardTop > h4 {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: #31ccb0;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.success_cardTop > p {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+  color: #000000;
+}
+
+.my__presc__wrap {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.success_cardBottom {
+  background: #f5f5f5;
+  border-radius: 0px 0px 14px 14px;
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.success_cardBottom__text {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #000000;
+}
+
+.call__btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 7px;
+  border: 0.5px solid #235b8e;
+  border-radius: 15px;
+  padding: 11px 15px;
+  background: #fff;
+}
+
+.success_cardBottom__callText {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 18px;
+  background: linear-gradient(225.9deg, #0e3f6c 0%, #235b8e 101.63%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Screen Above 720px */
+@media (min-width: 720px) {
+  .upload__message__wrapper {
+    width: 100%;
+  }
+
+  .success_cardTop > h4 {
+    font-size: 20px;
+  }
+
+  .success_cardTop > p {
+    font-size: 18px;
+  }
+
+  .success_cardTop > p > strong {
+    cursor: pointer;
+  }
+
+  .success_cardTop {
+    gap: 16px;
+  }
+
+  .success_cardTop > p > br {
+    display: none;
+  }
+}

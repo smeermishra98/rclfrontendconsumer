@@ -1,0 +1,149 @@
+.survey_form {
+  margin: 0 15px;
+  max-width: 440px;
+  margin: auto;
+}
+.formError{
+  color: red;
+  margin-top: -10px;
+  font-size: 12px;
+}
+
+
+.survey_form_inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.survey_form_input {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.survey_form_label {
+  display: block;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  /* text-transform: capitalize; */
+}
+
+.survey_form_input > input {
+  border: 1px solid #d9d9d9;
+  border-radius: 15px;
+  padding: 15px;
+}
+
+.survey_form_optionsForm {
+  margin-top: 32px;
+}
+
+.survey_form_options_container {
+  display: flex;
+  gap: 12px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+
+.survey_form_option {
+  border: 1px solid #d9d9d9;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  width: max-content;
+  padding: 6px 12px;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.survey_form_option > label {
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.survey_form_option > input[type="radio"] {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1.5px solid #000;
+cursor: pointer;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.survey_form_option > input[type="radio"]::after {
+  content: "";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 8px;
+  height: 8px;
+  background: #fff;
+  border-radius: 50%;
+}
+
+.survey_form_option > input[type="radio"]:checked + label {
+  color: #fff;
+}
+
+.textInputContainer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  height: auto;
+}
+
+.textInputContainer > input {
+  width: 100%;
+  max-width: 381px;
+  padding: 15px;
+  border-radius: 20.122px;
+  border: 1.341px solid #d9d9d9;
+  padding-left: 21px;
+}
+
+.survey_form_btn,
+.survey_form_btn_disabled {
+  width: 100%;
+  padding: 6px 20px;
+  color: #fff;
+  background: #d9d9d9;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  border-radius: 15px;
+  height: 48px;
+  margin: 24px 0;
+  background-color: #0e3f6c;cursor: pointer;
+}
+
+.survey_form_btn_disabled {
+  background-color: #d9d9d9;
+  cursor: not-allowed;
+}
+
+
+
+@media screen and (max-width:600px) {
+  .survey_form {
+    margin: 0 15px;
+    width: 90%;
+    max-width: 440px;
+    margin: auto;
+  }
+  .survey_form_option {
+    max-width: 100%;
+  }
+  .survey_form_option > label {
+ width: fit-content;
+  }
+}

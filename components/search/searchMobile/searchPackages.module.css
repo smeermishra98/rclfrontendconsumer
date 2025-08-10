@@ -1,0 +1,78 @@
+.selectedPackageContainer {
+  background-color: #f7f7f7;
+  /* padding: 1.4rem 2rem; */
+  display: flex;
+  column-gap: 1.4rem;
+  overflow-x: scroll;
+  padding: 0;
+  height: 0;
+
+  animation: open 0.15s linear;
+  will-change: auto;
+  overflow-y: hidden;
+  animation-fill-mode: forwards;
+}
+@keyframes open {
+  from {
+    max-height: 0;
+    padding: 0;
+  }
+  to {
+    height: auto;
+    padding: 1.4rem 2rem;
+    max-height: 7rem;
+  }
+}
+.selectedPackage {
+  font: normal normal normal 14px/20px Jost !important;
+  letter-spacing: 0.25px !important;
+  color: #000000de !important;
+  padding: 0.7rem !important;
+  background-color: #ffffff !important;
+  box-shadow: 1px 3px 6px #00000017 !important;
+  border-radius: 5px !important;
+  height: auto !important;
+  border: none !important;
+  animation: packageAdding 0.15s linear !important;
+  animation-fill-mode: forwards !important;
+}
+@keyframes packageAdding {
+  from {
+    max-height: 0;
+    max-width: 0;
+  }
+  to {
+    max-height: 4rem;
+    max-width: 25rem;
+  }
+}
+.selectedPackageDeleteIcon {
+  color: #e00646 !important;
+  font-size: 2rem !important;
+  border-radius: 10px !important;
+}
+.searchPackages {
+  padding: 2rem;
+  height: auto;
+  background: #ffffff;
+}
+.searchPackagesHeading {
+  font-size: 2rem;
+  line-height: 2.2rem;
+  font-family: "JOST";
+  font-weight: 500;
+  padding: 1rem 0;
+  display: inline-block;
+}
+.packagesContainer {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1.3rem;
+  margin-top: 2rem;
+}
+.shimmerCardsContainer {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1.3rem;
+  margin: 1.3rem 0;
+}

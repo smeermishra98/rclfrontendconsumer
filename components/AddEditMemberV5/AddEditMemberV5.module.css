@@ -1,0 +1,205 @@
+.cont {
+  width: 100vw;
+  overflow: visible;
+}
+
+.headCont {
+  padding: 20px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #d9d9d9;
+}
+
+.headCont > h6 {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  color: #2b2b2b;
+}
+
+.headCont > svg {
+  fill: #2f3032;
+  font-size: 2rem;
+}
+
+.form {
+  padding: 24px 16px;
+  gap: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.fieldCont {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 18px;
+  text-transform: capitalize;
+}
+
+.field {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 18px;
+  border: 1px solid #d9d9d9;
+  border-radius: 15px;
+  padding: 0 16px;
+  width: 100%;
+  height: 48px;
+}
+
+.genderAgeCont {
+  display: flex;
+  gap: 10px;
+}
+
+.genderAgeCont .fieldCont {
+  width: 50%;
+}
+
+.buttonsCont {
+  display: flex;
+  /* gap: 6vw; */
+  align-items: center;
+  justify-content: space-between;
+}
+
+.buttonsCont > button {
+  /* width: calc(47vw - 16px); */
+  width: 48%;
+  height: 48px;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 15px;
+  border: 1px solid #235b8e;
+  flex-shrink: 0;
+}
+
+.buttonsCont > button:first-child {
+  background: white;
+  color: #235b8e;
+}
+
+.buttonsCont > button:last-child {
+  background: #235b8e;
+  color: white;
+}
+
+.deleteIcon {
+  height: 48px;
+  width: 48px;
+  background-color: #f5f5f5;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.deleteIcon > svg {
+  font-size: 3rem;
+}
+
+.rel_error {
+  font-size: 12px;
+  text-transform: initial;
+}
+
+.fieldCont {
+  position: relative;
+}
+
+.tooltiptext {
+  visibility: hidden;
+  width: auto;
+  background-color: #555;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px;
+  position: absolute;
+  z-index: 1;
+  bottom: 80%;
+  left: 50%;
+  margin-left: -60px;
+  opacity: 0;
+  transition: opacity 0.3s;
+  font-size: 10px;
+  text-transform: initial;
+}
+
+.tooltiptext::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: #555 transparent transparent transparent;
+}
+
+.fieldCont:hover > .tooltiptext {
+  visibility: visible;
+  opacity: 1;
+}
+
+@media screen and (min-width: 601px) {
+  .cont {
+    max-width: 450px;
+  }
+
+  .headCont {
+    padding: 21px;
+  }
+
+  .headCont > h6 {
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 31px;
+  }
+
+  .headCont > svg {
+    font-size: 2.5rem;
+    cursor: pointer;
+  }
+
+  .form {
+    padding: 24px;
+    gap: 20px;
+  }
+
+  .fieldCont {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .field {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 21px;
+    width: 100%;
+  }
+
+  .buttonsCont > button {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    cursor: pointer;
+  }
+
+  .buttonsCont > button:first-child {
+    background: white;
+    color: #235b8e;
+  }
+
+  .buttonsCont > button:last-child {
+    background: #235b8e;
+    color: white;
+  }
+
+  .deleteIcon > svg {
+    font-size: 3rem;
+  }
+}

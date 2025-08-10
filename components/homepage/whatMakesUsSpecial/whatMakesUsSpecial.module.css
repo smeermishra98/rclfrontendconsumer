@@ -1,0 +1,84 @@
+.WhatMakesUs_containerdiv > h2 {
+  padding-bottom: 40px;
+}
+
+.whatmakes_box {
+  width: 57px;
+  height: 57px;
+}
+
+.whatmakes_core {
+  font-size: 24px;
+  font-weight: 600;
+  padding-top: 10px;
+}
+
+.whatmakes_content {
+  font-size: 18px;
+  font-weight: 400;
+  padding-top: 5px;
+}
+
+.whatmakes_container {
+  background: #f6f6f6;
+  padding: 1rem;
+  width: 20%;
+  border-radius: 10px;
+  padding: 20px 24px;
+}
+
+.contentDiv {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+@media (max-width: 480px) {
+  .WhatMakesUs_containerdiv > h2 {
+    padding-bottom: 20px;
+  }
+
+  .whatmakes_box {
+    width: 33px;
+    height: 33px;
+  }
+
+  .whatmakes_content {
+    font-size: 12px;
+    padding-top: 5px;
+  }
+
+  .contentDiv {
+    border: 1px solid #ffffff;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+    -moz-column-gap: 1rem;
+    column-gap: 1rem;
+    row-gap: 1.5rem;
+  }
+
+  .whatmakes_container {
+    width: 47%;
+    height: 160px;
+  }
+}
+
+@media (max-width: 380px) {
+  .contentDiv {
+    border: 1px solid #ffffff;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+    -moz-column-gap: 1rem;
+    column-gap: 1rem;
+    row-gap: 1.5rem;
+  }
+
+  .whatmakes_core {
+    font-size: 14px;
+    font-weight: 600;
+    padding-top: 10px;
+  }
+}

@@ -1,0 +1,55 @@
+ 
+.memberForm{
+    max-width: 718px;
+    width: 90%;
+    padding: 2rem;
+    background-color: #FBFBFB;
+   
+    min-height: 21rem;
+    margin: 3rem auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow-y: scroll; 
+}
+
+.memberDetail{
+    line-height: 3rem;
+    margin-bottom: 1rem;
+}
+
+.row{
+    margin-top: 2rem;
+}
+
+.buttonDiv{
+    width: 50%;
+}
+
+
+@media(max-width:780px){
+    .buttonDiv{
+        width: 90%;
+        /* border: 1px solid; */
+        position: static;
+    }
+   
+    .surveyForm{
+        border: 1px solid transparent;
+        height: calc(100vh - 56px);
+        background: #F8F8F8;
+    }
+    .memberForm{
+        max-width: 718px;
+        width: 90%;
+        padding: 0rem;
+        background-color: transparent;
+        min-height: 21rem;
+        margin: 2rem auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        overflow: hidden;
+        border: none;
+    }
+}

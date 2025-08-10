@@ -1,0 +1,53 @@
+.slot {
+  width: 64%;
+  margin: 2rem auto;
+  height: 95%;
+  overflow: scroll;
+}
+
+.slot::-webkit-scrollbar{
+    display: none;
+}
+.slotDates {
+  font-size: 14px;
+  font-weight: 500;
+  padding: 1rem 1.5rem;
+  border-radius: 5px;
+  color: #fff;
+  background: #47cacc;
+  cursor: pointer;
+  border: 1px solid #47cacc;
+}
+.slotDates2 {
+  font-size: 14px;
+  font-weight: 500;
+  padding: 1rem 1.5rem;
+  border: 1px solid #e3e3e3;
+  color: #a2a2a2;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.slotDates {
+  margin-top: 1rem;
+  border-radius: 4px;
+  font-size: 1.7rem;
+  display: flex;
+  justify-content: center;
+  width: max-content;
+}
+.slotDates2 {
+  margin-top: 1rem;
+  border-radius: 4px;
+  font-size: 1.3rem;
+  margin-right: 8px;
+  margin-left: 4px;
+  display: flex;
+  justify-content: center;
+  width: max-content;
+}
+
+@media(max-width:780px){
+  .slot{
+    width: 95%;
+  }
+}

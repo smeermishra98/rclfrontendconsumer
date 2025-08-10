@@ -1,0 +1,468 @@
+.delete_account_container_1,
+.delete_account_container_2 {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 550px;
+  margin: auto auto 100px auto;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.delete_account_container_1 > h2 {
+  text-align: center;
+  color: #0e3f6c;
+
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 30px; /* 150% */
+}
+
+.delete_account_container_1 > div,
+.delete_account_container_2 > div {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+  max-width: 450px;
+}
+
+.delete_account_container_1 > div > p,
+.delete_account_container_2_otp p {
+  width: fit-content;
+  color: red;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: capitalize;
+  margin-top: 5px;
+}
+
+.delete_account_container_1 > div > label {
+  color: #000;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: capitalize;
+}
+
+.delete_account_container_1 > div > div {
+  border-radius: 20.637px;
+  border: 1.376px solid #d9d9d9;
+  width: 100%;
+  height: 66px;
+  margin-top: 5px;
+  padding-left: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.delete_account_container_1 > div > div > input {
+  width: 100%;
+  color: #2f3032;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: capitalize;
+  padding-left: 5px;
+}
+
+.delete_account_container_1 > div > div > input:disabled {
+  background-color: transparent;
+  color: #9d9fa1;
+}
+
+.disabled_number {
+  width: fit-content;
+  color: #9d9fa1 !important;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: capitalize;
+}
+
+.delete_account_container_1 > div > div > span {
+  width: fit-content;
+  color: #2f3032;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: capitalize;
+}
+
+.delete_account_container_1 > button {
+  display: flex;
+  width: 100%;
+  max-width: 450px;
+  height: 60px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+  background: linear-gradient(226deg, #0e3f6c 0%, #235b8e 101.63%);
+  border: none;
+  color: #fff;
+  text-align: center;
+  outline: none;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  cursor: pointer;
+}
+
+.delete_account_container_2_contact > label,
+.delete_account_container_2_otp_label > label {
+  color: #000;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: capitalize;
+}
+
+.delete_account_container_2_otp_label > span {
+  color: #9d9fa1;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.delete_account_container_2_contact > p {
+  width: fit-content;
+  color: red;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: capitalize;
+  margin-top: 5px;
+}
+
+.delete_account_container_2_contact > div > input {
+  width: 100%;
+  color: #2f3032;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: capitalize;
+  padding-left: 5px;
+}
+.delete_account_container_2_contact > div > input:disabled {
+  background-color: transparent;
+  color: #9d9fa1;
+}
+
+.delete_account_container_2_contact > div {
+  border-radius: 20.637px;
+  border: 1.376px solid #d9d9d9;
+  width: 100%;
+  height: 66px;
+  margin-top: 5px;
+  padding-left: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.delete_account_container_2_otp_label {
+  display: flex;
+  align-content: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.delete_account_container_2_otp_input {
+  border-radius: 20.637px;
+  border: 1.376px solid #d9d9d9;
+  width: 100%;
+  height: 66px;
+  margin-top: 5px;
+  padding-left: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.delete_account_container_2_otp_input > span {
+  color: #0e3f6c;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  padding-right: 22px;
+  cursor: pointer;
+}
+
+.delete_account_container_2_otp_button {
+  display: flex;
+  width: 100%;
+  max-width: 450px;
+  height: 60px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+  border: none;
+
+  text-align: center;
+  outline: none;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  cursor: pointer;
+}
+
+.delete_account_container_2_otp_button_outline {
+  display: flex;
+  width: 100%;
+  max-width: 450px;
+  height: 60px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+  border: 1.947px solid #9d9fa1;
+  color: #2f3032;
+  text-align: center;
+  outline: none;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  cursor: pointer;
+  background: #fff;
+}
+
+.deleteSuccessMsg {
+  max-width: 700px;
+  margin: auto;
+  margin-bottom: 40px;
+}
+
+.deleteSuccessMsg p {
+  color: #0E3F6C;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 40px;
+  text-align: center;
+}
+
+@media screen and (max-width: 600px) {
+  .delete_account_container_1,
+  .delete_account_container_2 {
+    padding: 24px 15px;
+    margin: auto auto 50px auto;
+  }
+
+  .delete_account_container_1 > h2 {
+    text-align: center;
+    color: #0e3f6c;
+
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 24px; /* 150% */
+  }
+
+  .delete_account_container_1 > div,
+  .delete_account_container_2 > div {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    max-width: 330px;
+  }
+
+  .delete_account_container_1 > div > label {
+    color: #000;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: capitalize;
+  }
+
+  .delete_account_container_2_contact > label,
+  .delete_account_container_2_otp_label > label {
+    color: #000;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: capitalize;
+  }
+
+  .delete_account_container_1 > div > div {
+    border-radius: 15px;
+    border: 1.376px solid #d9d9d9;
+    width: 100%;
+    height: 48px;
+    margin-top: 5px;
+    padding-left: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  .delete_account_container_1 > div > div > span {
+    width: fit-content;
+    color: #2f3032;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: capitalize;
+  }
+
+  .delete_account_container_1 > button {
+    display: flex;
+    width: 100%;
+    max-width: 450px;
+    height: 48px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    background: linear-gradient(226deg, #0e3f6c 0%, #235b8e 101.63%);
+    border: none;
+    color: #fff;
+    text-align: center;
+    outline: none;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    cursor: pointer;
+  }
+
+  .delete_account_container_1 > div > div > input {
+    width: 100%;
+    color: #2f3032;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: capitalize;
+    padding-left: 5px;
+  }
+
+  .delete_account_container_2_contact > div {
+    border-radius: 15px;
+    border: 1.376px solid #d9d9d9;
+    width: 100%;
+    height: 48px;
+    margin-top: 5px;
+    padding-left: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  .disabled_number {
+    width: fit-content;
+    color: #9d9fa1 !important;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: capitalize;
+  }
+  .delete_account_container_2_contact > div > input:disabled {
+    background-color: transparent;
+    color: #9d9fa1;
+  }
+
+  .delete_account_container_2_contact > div > input {
+    width: 100%;
+    color: #2f3032;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: capitalize;
+    padding-left: 5px;
+  }
+  .delete_account_container_2_otp_input {
+    border-radius: 20.637px;
+    border: 1.376px solid #d9d9d9;
+    width: 100%;
+    height: 48px;
+    margin-top: 5px;
+    padding-left: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .delete_account_container_2_otp_input > span {
+    color: #0e3f6c;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+  }
+
+  .delete_account_container_2_otp_button {
+    display: flex;
+    width: 100%;
+    max-width: 328px;
+    height: 48px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    border: none;
+  
+    text-align: center;
+    outline: none;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    cursor: pointer;
+  }
+  
+  .delete_account_container_2_otp_button_outline {
+    display: flex;
+    width: 100%;
+    max-width: 328px;
+    height: 48px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    border: 1.947px solid #9d9fa1;
+    color: #2f3032;
+    text-align: center;
+    outline: none;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    cursor: pointer;
+    background: #fff;
+  }
+
+  .deleteSuccessMsg {
+    margin-top: 24px;
+  }
+
+  .deleteSuccessMsg p {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 24px;
+  }
+}

@@ -1,0 +1,99 @@
+.health_and_heart_container {
+  display: flex;
+  width: 100%;
+  background-color: #fafafa;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  height: 100%;
+}
+
+.health_and_heart_container_inner {
+  padding: 48px 0 72px 0;
+  display: flex;
+  width: 100%;
+  max-width: 1250px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin: auto;
+}
+.health_and_heart_container_inner > h2 {
+  font-family: Poppins;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  background: linear-gradient(226deg, #0e3f6c 0%, #235b8e 101.63%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 24px;
+}
+
+.health_and_heart_container_inner > h3 {
+  color: #e00646;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  padding: 10px 0px;
+}
+
+.health_and_heart_container_inner > p {
+  color: #707070;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+@media screen and (max-width: 500px) {
+  .health_and_heart_container_inner {
+    padding: 32px 27px;
+    display: flex;
+    width: 100%;
+
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: auto;
+  }
+  .health_and_heart_container_inner > h2 {
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    background: linear-gradient(226deg, #0e3f6c 0%, #235b8e 101.63%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 12px;
+  }
+
+  .health_and_heart_container_inner > h3 {
+    color: #e00646;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    padding: 10px 0px;
+  }
+
+  .health_and_heart_container_inner > p {
+    color: #707070;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+  }
+}

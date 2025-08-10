@@ -1,0 +1,135 @@
+.personalize__card__wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 90%;
+  margin: 0 auto 3rem auto;
+}
+
+.personaliseProductCard {
+  background: linear-gradient(
+    259.41deg,
+    #0e3f6c 42.12%,
+    rgba(22, 69, 112, 0.85) 95.74%
+  );
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 16px;
+  column-gap: 2rem;
+}
+
+.personaliseProductCard__userName {
+  display: inline-block;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #ffffff;
+  margin-bottom: 5px;
+  text-transform: capitalize;
+  width: 150px;
+  white-space: nowrap;
+  overflow: hidden !important;
+  text-overflow: ellipsis;
+}
+
+.personaliseProductCard__commonText {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+  color: #ffffff;
+  width: auto;
+}
+
+.personaliseProductCard__btn {
+  background: #ffffff;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 9px;
+  column-gap: 1rem;
+  flex-basis: 140px;
+  flex-grow: 0;
+  flex-shrink: 0;
+}
+
+.personaliseProductCard__btnText {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #0e3f6c;
+}
+
+.personaliseProductCard__waiting {
+  width: 27px;
+  height: 41px;
+}
+
+.chooseFrom__highlight {
+  animation: highlight-border 2s linear 0ms backwards;
+  border: 2px solid #f6f6f6;
+}
+
+@keyframes highlight-border {
+  50% {
+    border-color: #ffb452;
+  }
+
+  100% {
+    border-color: #f6f6f6;
+  }
+}
+
+/* Screen Above 720px */
+
+@media (min-width: 720px) {
+  .personaliseProductCard {
+    padding: 18px 30px;
+  }
+
+  .personaliseProductCard__userName {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 29px;
+  }
+
+  .personaliseProductCard__commonText {
+    font-size: 18px;
+    line-height: 26px;
+    width: 253px;
+  }
+
+  .personaliseProductCard__btn {
+    width: auto;
+    cursor: pointer;
+    flex-basis: unset;
+    height: 48px;
+  }
+
+  .personaliseProductCard__btnText {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .personaliseProductCard__waiting {
+    width: 42px;
+    height: 64px;
+  }
+}
+
+@media (max-width: 388px) {
+  .personaliseProductCard__btn {
+    flex-basis: 130px;
+  }
+
+  .personaliseProductCard__btnText {
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  .personaliseProductCard {
+    gap: 1rem;
+  }
+}

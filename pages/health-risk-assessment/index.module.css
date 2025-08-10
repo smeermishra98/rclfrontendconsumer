@@ -1,0 +1,128 @@
+.memberBox {
+  max-width: 718px;
+  width: 100%;
+  padding: 2rem;
+  background-color: #fbfbfb;
+  max-height: 31.5rem;
+  min-height: 21rem;
+  margin: 2rem 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow-y: scroll;
+}
+.nextButton {
+  width: 212px;
+  height: 50px;
+  background: #e5184e 0% 0% no-repeat padding-box;
+  border-radius: 5px;
+  opacity: 1;
+  font-size: 2rem;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-family: "jost";
+  margin: 1rem 0;
+}
+.memberForm {
+  max-width: 718px;
+  width: 90%;
+  padding: 2rem;
+  background-color: #fbfbfb;
+
+  min-height: 21rem;
+  margin: 3rem auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow-y: scroll;
+}
+
+.memberDetail {
+  line-height: 3rem;
+  margin-bottom: 1rem;
+  /* border: 1px solid red; */
+  width: 47%;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 6px #00000014;
+  border-radius: 5px;
+  opacity: 1;
+}
+
+.row {
+  margin-top: 2rem;
+}
+
+.buttonDiv {
+  width: 50%;
+}
+
+.addButton {
+  width: 700px;
+}
+
+.btlContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 40px;
+}
+
+.btlPara {
+  font-size: 16px;
+  color: #2e2e2e;
+  font-weight: 500;
+  padding: 40px 0 18px 0;
+}
+
+.btlBtn {
+  background: #e5184e;
+  font-size: 22px;
+  height: 60px;
+  width: 350px;
+  color: #fff;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+@media (max-width: 780px) {
+  .buttonDiv {
+    width: 90%;
+  }
+
+  .btlContainer {
+    height: 80vh;
+  }
+
+  .addButton {
+    width: 90%;
+    /* margin: 2rem 0; */
+
+    bottom: 4%;
+  }
+
+  .main {
+    height: calc(100vh - 57px);
+    background: #f8f8f8;
+  }
+
+  .memberDetail {
+    line-height: 3rem;
+    margin-bottom: 1rem;
+    /* border: 1px solid red; */
+    width: 100%;
+    background: #ffffff 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 6px #00000014;
+    border-radius: 5px;
+    opacity: 1;
+  }
+  .memberBox {
+    margin: 0;
+    background-color: inherit;
+    max-height: fit-content;
+    border: none;
+  }
+}

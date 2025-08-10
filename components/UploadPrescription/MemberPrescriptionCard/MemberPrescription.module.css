@@ -1,0 +1,185 @@
+.memberPrescription__card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #d9d9d9;
+  border-radius: 15px;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 5%;
+  margin: 20px 0 10px 0;
+}
+
+.top > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.top > div:first-child > p {
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 15px;
+  color: #2f3032;
+}
+
+.top > div:first-child > span {
+  background: linear-gradient(223.23deg, #ffffff -39.74%, #dbf5f9 94.44%);
+  border-radius: 5px;
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 15px;
+  text-align: center;
+  color: #000000;
+}
+
+.pages p {
+  color: #9D9FA1;
+}
+
+.pages span {
+  background-color: #F5F5F5;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  color: #000000;
+  display: inline-block;
+  padding: 2px;
+  border-radius: 5px;
+}
+
+.middle {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  display: flex;
+  align-items: center;
+  color: #000000;
+  padding: 0 5%;
+  margin: 0 0 10px 0;
+}
+
+.bottom {
+  background: linear-gradient(
+    223.23deg,
+    rgba(255, 255, 255, 0.5) -39.74%,
+    rgba(249, 224, 219, 0.5) 94.44%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 5%;
+}
+
+.help {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border-radius: 15px;
+  background-color: #fff;
+  text-decoration: none;
+  width: 115px;
+  height: 40px;
+  border: 0.5px solid #235b8e;
+}
+
+.help > p {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 18px;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(225.9deg, #0e3f6c 0%, #235b8e 101.63%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.icon {
+  height: 20px;
+  width: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.del_icon {
+  height: 40px;
+  width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.right > button {
+  background: linear-gradient(225.9deg, #0e3f6c 0%, #235b8e 101.63%);
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 21px;
+  cursor: pointer;
+  width: 118px;
+  height: 40px;
+}
+
+.progress__card__container {
+  display: flex;
+  flex-direction: column;
+  padding: 5%;
+  background: linear-gradient(
+    223.23deg,
+    rgba(255, 255, 255, 0.5) -39.74%,
+    rgba(219, 245, 249, 0.5) 94.44%
+  );
+}
+
+.progress__card__container > h4 {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  background: linear-gradient(225.9deg, #0e3f6c 0%, #235b8e 101.63%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0 0 10px 0;
+}
+
+.progress__card__container > p {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  display: flex;
+  align-items: center;
+  color: #9d9fa1;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 15px;
+}

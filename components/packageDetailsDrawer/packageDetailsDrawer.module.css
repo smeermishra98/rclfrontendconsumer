@@ -1,0 +1,107 @@
+.packageDetails {
+  height: auto;
+}
+
+.paper::-webkit-scrollbar {
+  display: none;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.packageDetails__head {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 16px;
+  align-items: center;
+  border-bottom: 1px solid #d9d9d9;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #fff;
+}
+
+.packageDetails__heading {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  color: #000;
+  text-transform: capitalize;
+}
+
+.packageDetails__crossContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 30px;
+  width: 30px;
+}
+
+.pdpDrawer__addToCartBtn {
+  background: #e00646;
+  border-radius: 15px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 21px;
+  color: #ffffff;
+  height: 48px;
+  width: 100%;
+  cursor: pointer;
+  margin: 20px auto 0 auto;
+  width: 90%;
+}
+
+.packageDetails__body {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 0px;
+}
+
+.packageDetails__parameterCount {
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  color: #2f3032;
+  margin-top: 12px;
+  padding: 0 5%;
+}
+
+/* .packageDetails__body > div:first-child {
+  margin-bottom: 20px;
+} */
+
+@media screen and (min-width: 601px) and (max-width: 1100px) {
+  .packageDetails {
+    width: 50rem;
+  }
+
+  .pdpDrawer__addToCartBtn {
+    margin-top: 28px;
+  }
+}
+
+/* Screen Above 1100px */
+
+@media screen and (min-width: 1100px) {
+  .packageDetails {
+    height: auto;
+    width: 45rem;
+  }
+
+  .packageDetails__heading {
+    font-size: 18px;
+  }
+
+  .pdpDrawer__addToCartBtn {
+    /* margin-top: 28px; */
+    font-size: 18px;
+    width: 90%;
+    margin: 28px auto 0 auto;
+  }
+
+  .packageDetails__parameterCount {
+    font-size: 18px;
+    font-weight: 600;
+  }
+}
+
+/* Old CSS Has to be erase -------------------*/

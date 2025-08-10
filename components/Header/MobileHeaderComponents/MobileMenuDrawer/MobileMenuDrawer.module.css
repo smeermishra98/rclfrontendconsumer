@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+@keyframes slideInLeft {
+  from {
+    transform: translate3d(100%, 0, 0);
+    visibility: visible;
+  }
+
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.slideInLeft {
+  animation-name: slideInLeft;
+  animation-duration: 0.25s;
+}
+
+@keyframes slideOutLeft {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    visibility: hidden;
+    transform: translate3d(100%, 0, 0);
+  }
+}
+
+.slideOutLeft {
+  animation-name: slideOutLeft;
+  animation-duration: 0.25s;
+}
+
+.mobileMenu {
+  background: #fefefe;
+  width: 100vw;
+  /* height: 100vh; */
+}
+
+/* .mobileMenu>div {
+  overflow: hidden !important;
+} */
+
+
+
+
+.topHeaderToggle {
+  /* background: #f5f5f5;   */
+  display: flex;
+  padding: 1.7rem;
+  font-size: 2rem;
+  align-items: center;
+  height: 56px;
+}
+.iconContainer {
+  /* border: 1px solid gainsboro; */
+  width: 41px;
+  overflow: hidden;
+  height: 40px;
+  position: relative;
+  /* background: #bab6b61c 0% 0% no-repeat padding-box; */
+  opacity: 1;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.menuIcon {
+  font-size: 3rem !important;
+  color: black;
+  cursor: pointer;
+}
+.toggleHeadingMoble {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-size: 16px;
+  width: 73px;
+  height: 24px;
+  font-weight: 500;
+  text-align: center;
+  /* padding: 4px; */
+}
+.bottomHeaderToggle {
+  background-color: #E5E5E5;
+  height: 100%;
+  padding: 18px 16px 0px 16px;
+}
+
+.bottomHeaderToggleUl > ul{
+  background-color: white;
+  border-radius: 12px;
+  /* height: 492px; */
+  /* width: 328px; */
+}
+.bottomHeaderToggle > li{
+  height: 52px;
+  /* margin: 10px 0px 10px 0px; */
+  padding-right: 0px;
+  margin: 6px 0px 6px 0px;
+
+}
+
+
+.listItem {
+  /* padding-top: 8px !important; */
+  padding-bottom: 4px !important;
+}
+.listButton {
+  padding: 0 !important;
+}
+.forwardIcon {
+  font-size: 1.5rem !important;
+
+}
+.textIconHorizontalLine{
+  display: flex;
+  flex: 1;
+  /* border-bottom: 0.5px solid rgb(217, 217, 217); */
+  margin-left: 9px;
+ 
+  /* style="border-bottom: 0.5px solid rgb(217, 217, 217);" */
+}
+
+@media (min-width:601px) {
+  .mobileMenu {
+    background: #fefefe;
+    width: 450px;
+    /* height: 100vh; */
+  }
+}

@@ -1,0 +1,704 @@
+.backgroundColor {
+  background-color: #fafafa;
+}
+.AllNewPackages {
+  max-width: 1250px;
+  margin: auto;
+  padding: 0 3rem 0 3rem;
+}
+.packageListofOurPacakages {
+  justify-content: center;
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.allpackagesheading {
+  width: 100%;
+  font-size: 2rem;
+  color: #e5184e;
+  padding: 4rem 0 1rem 3rem;
+}
+.fontColoR {
+  color: #e5184e !important;
+  border-bottom: 2px solid;
+}
+.scrollBtn {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 2rem;
+  align-items: flex-end;
+
+}
+.scrollRightDiv,.scrollLeftDiv{
+  background-color: transparent;
+  border: 0;
+}
+/* .scrollRightDiv {
+  position: absolute;
+  margin-left: 116rem;
+  font-size: 12px;
+  display: flex;
+  margin-top: 3.6rem;
+  z-index: 99;
+  cursor: pointer;
+}
+.scrollLeftDiv {
+  position: absolute;
+  font-size: 12px;
+  display: flex;
+  margin-top: 3.6rem;
+  z-index: 99;
+  cursor: pointer;
+} */
+.rightIcon {
+  color: #0a406b;
+  font-size: 3rem;
+  opacity: 1;
+}
+.packageSpan {
+  margin-right: 9px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+.packagesName {
+  /* width: 200px; */
+  display: flex;
+  height: 60px;
+  text-align: center;
+  align-items: center;
+  font-size: 17px;
+  justify-content: center;
+  color: #a7a7a7;
+  cursor: pointer;
+
+
+}
+
+.packagesName + .packagesName {
+
+  margin-left: 3rem;
+}
+.allpackagesheading > h1 {
+  font-weight: 500;
+}
+
+.AllpackagesDiv {
+  scrollbar-width: none;
+  position: relative;
+  width: 90%;
+  display: flex;
+  margin-top: -5rem;
+  overflow-x: scroll;
+  align-items: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.AllpackagesDiv::-webkit-scrollbar {
+  visibility: hidden;
+  transition: all 0.5s ease-in-out;
+}
+.AllpackagesBlock {
+  width: 120px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  font-size: 17px;
+  font-weight: 500;
+  color: #a7a7a7;
+  cursor: pointer;
+}
+.packageListofOurPacakages {
+  justify-content: center;
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.AllpackagesName {
+  /* width: 100%; */
+  height: 100%;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #d4d4d4;
+  width: 3000px;
+}
+.pkg {
+  margin-top: 0rem!important;
+}
+@media (min-width: 780px) {
+  .pkg {
+    margin-top: 6rem;
+  }
+}
+.PackageList {
+  width: 103%;
+  overflow: hidden;
+  padding-top: 4rem;
+  align-items: center;
+  justify-content: center;
+}
+.PackageList .Package_card {
+  transition: transform 0.2s;
+  outline: 1px solid #c5c5c5;
+  border-radius: 10px;
+  margin-bottom: 4rem;
+  margin-right: 2.5rem;
+  margin-left: 4rem;
+}
+.bgPremium {
+  background: #0e3f6c;
+  color: #fff!important;
+}
+.Package_cardNew2 {
+  height: 50rem;
+}
+.bgPremium:hover {
+  outline: 0;
+  box-shadow: 5px 5px 15px #00000029;
+  transform: scale(1.03);
+}
+.Package_cardNew {
+  /* height: 46rem; */
+  min-width: 34rem;
+  /* margin-right: 5rem; */
+  outline: 0!important;
+  /* transition: all .2s ease-in-out; */
+  transform-style: preserve-3d;
+}
+.Package_card {
+  overflow: hidden;
+  width: 32.8rem;
+  height: 48.5rem;
+  opacity: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+}
+.Package_card:hover {
+  outline: 0;
+}
+.packageTopHeight {
+  height: 13rem;
+  display: flex;
+  align-items: center;
+}
+.packageTopP {
+  background: #145188;
+  width: 100%;
+  /* height: 16rem; */
+}
+.Package_cardPadding {
+  padding-left: 2.5rem;
+  padding-top: 3rem;
+}
+
+.Package_cardTitle > span {
+  text-align: left;
+  /* font: normal normal medium 40px/51px Futura PT; */
+  letter-spacing: 0;
+  opacity: 1;
+  font-family: Jost,sans-serif;
+  font-size: 2.5rem;
+}
+
+.textWhite {
+  color: #fff;
+  font-weight: 600;
+}
+.packageBottomNew {
+  /* flex: 0; */
+  justify-content: flex-start;
+}
+
+.packageBottom {
+  flex: 4;
+  display: flex;
+  /* align-items: 100%; */
+  align-items: center;
+  flex-direction: column;
+  /* justify-content: space-between; */
+  width: 100%;
+}
+.Package_cardListNewImg2 {
+  white-space: normal;
+  padding-left: 0rem;
+}
+.Package_cardListNew {
+  margin-bottom: 3.5rem;
+}
+.Package_cardListNewImg ul {
+  margin-right: 1.4rem;
+}
+
+.Package_cardPriceNew {
+  width: 100%;
+  flex-direction: row;
+  justify-content: flex-start;
+  margin-left: 5rem;
+}
+.Package_cardPrice {
+  display: flex;
+  align-items: center;
+  /* justify-content: space-between; */
+  /* flex-direction: column; */
+}
+.textSizeSmall {
+  font-size: 14px!important;
+  padding-top: 1rem;
+}
+.card_offerPrice {
+  /* font-size: 2.5rem; */
+  font-weight: 500;
+  color: #31ccb0;
+  font-family: Jost,sans-serif;
+}
+
+.premOfferColor {
+  color: #31ccb0;
+}
+.overlinedPricePrem {
+  color: #fff;
+}
+
+.overlinedPriceNew {
+  /* color: #707070; */
+  font-size: 15px;
+  text-decoration: line-through;
+  font-weight: 500;
+}
+
+.newOfferPriceValue {
+  font-size: 26px;
+  /* color: #000; */
+  font-weight: 700;
+}
+
+.Package_cardList ul {
+  margin: auto;
+  width: 100%;
+  margin-top: 3rem;
+  list-style: none;
+}
+.Package_cardListNew {
+  margin-bottom: 3.5rem;
+}
+.Package_cardListNew > ul > li {
+  font-size: 1.8rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+.Package_cardList ul > li {
+  list-style: none;
+  /* text-align: center; */
+  letter-spacing: 0;
+  opacity: 1;
+  /* font-size: 1.5rem; */
+  text-align: left;
+  /* display: flex; */
+  margin: 9px 0;
+}
+.checkIconProductListing {
+  width: 22px;
+  align-self: baseline;
+  margin-right: 1rem;
+}
+.newCardBottom {
+  display: flex;
+  width: 100%;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.Package_BookButtonNew {
+  margin: 0 0 1rem;
+  margin-left: 2rem;
+}
+.Package_BookButton {
+  padding: 2rem 0;
+  /* margin: 0 0 2rem; */
+}
+.Package_BookButtonNew > span {
+  font-size: 2rem;
+  padding: 1.2rem 6rem;
+}
+.Package_BookButton > span {
+  background: #e5184e 0 0 no-repeat padding-box;
+  box-shadow: 0 20px 20px #00000003;
+  opacity: 1;
+  font-family: Jost,sans-serif;
+  color: #fff;
+  width: 133px;
+  height: 37px;
+  font-size: 1.7rem;
+  margin: 2rem 0;
+  padding: 1rem 5rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cart_textHeight {
+  height: 36px;
+  padding: 0 1.5rem 0 0;
+}
+.cart_div {
+  display: flex;
+  justify-content: flex-end;
+  /* padding: 1.5rem 1.5rem 0 0; */
+  cursor: pointer;
+  /* height: 30px; */
+}
+.hover_blue {
+  padding: 5px;
+}
+.cartImageWidth {
+  width: 54px;
+}
+
+
+.See_more_Div {
+  width: 100%;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+}
+.See_more_Div > button {
+  width: 17%;
+  background-color: #fff;
+  color: #e5184e;
+  font-size: 18px;
+  height: 35%;
+  font-family: "jost";
+  border: 1px solid;
+  font-weight: 600;
+  cursor: pointer;
+}
+.See_more_Div > button:hover {
+  background-color: #e5184e;
+  color: #fff;
+}
+/* @media (max-width: 1024px) {
+  .scrollRightDiv {
+    margin-top: 4.4rem;
+    margin-left: 118rem;
+    z-index: 0;
+  }
+} */
+.premOfferColor {
+  color: #31ccb0;
+}
+.overlinedPricePrem {
+  color: white;
+}
+/* -----model code----- */
+.AddressDiv {
+  display: flex;
+  background-color: #fff;
+}
+.AddressDiv .header{
+  display: flex;
+  color: #707070;
+  width: 100%;
+  font-size: 2rem;
+  flex-direction: column;
+  padding: 2rem 0 0 2rem;
+  font-weight: 600;
+  margin-bottom: 0;
+  margin-left: 0;
+}
+.AddressDiv .header .pinDiv {
+  display: flex;
+  margin-bottom: 0.6rem;
+  font-size: 2rem!important;
+  font-weight: 600;
+  color: #707070;
+}
+.AddressDiv .cityDiv {
+  width: 100%;
+}
+.citySelect {
+  display: flex;
+  border: 1px solid #ccc;
+  flex-direction: revert;
+  width: 100%;
+  justify-content: space-between;
+  overflow: hidden;
+  align-items: center;
+  height: 53px;
+}
+.locIcon {
+  font-size: 2.2rem;
+  color: gray;
+  display: flex;
+  margin-left: 10px;
+  width: 45px;
+}
+.AddressDiv .cityDiv > input {
+  height: 37px;
+}
+
+.citySelect > input {
+  width: 100%;
+  font-size: 2rem;
+  padding: 0;
+  height: 30px;
+  background: #fff 0 0 no-repeat padding-box;
+  border: none;
+  opacity: 1;
+  font-family: Jost;
+}
+
+.line {
+  height: 1px;
+  background: #707070;
+  width: 100%;
+  margin: 1rem 0;
+}
+.availableCentre {
+  display: flex;
+  color: #707070;
+  width: 100%;
+  font-size: 2rem;
+  flex-direction: column;
+  padding: 2rem 0 0 2rem;
+  font-weight: 600;
+  margin-bottom: 0;
+  margin-left: 0;
+}
+.availableCentre {
+  margin-left: 1rem;
+  padding-left: 0;
+}
+.selectCentre {
+  color: #a7a7a7;
+  font-size: 2rem;
+  margin: 0.3rem 2rem;
+  font-weight: 400;
+}
+.selectCentre {
+  margin-left: 1rem;
+  padding-left: 0;
+}
+.imagingAddressDiv .Package_card {
+  margin-top: 0.6rem;
+  height: auto;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+.bgOrdinary {
+  border-radius: 8px;
+  background: #fff;
+  color: rgba(126,109,109,.904)!important;
+  transition: all .1s cubic-bezier(.175,.885,.32,1.275);
+  outline: 1px solid #c5c5c5!important;
+  margin-bottom: 2rem;
+}
+
+.imagingAddressDiv .packageBottom {
+  display: flex;
+  /* align-items: 100%; */
+  /* align-items: center; */
+  flex-direction: column;
+  justify-content: space-between;
+  width: 75%!important;
+  align-items: flex-start;
+  margin-left: 2rem;
+}
+.imagingAddressDiv .Package_cardTitle {
+  width: 100%;
+  text-align: left;
+  padding-left: 0;
+}
+.imagingAddressDiv .Package_cardList {
+  font-size: 1.6rem;
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+}
+.Package_cardList > span {
+  font-weight: 400;
+}
+.imagingAddressDiv .priceDiv {
+  font-weight: 500;
+  font-size: 1.7rem;
+  margin-top: 1.3rem;
+  line-height: 1.5rem;
+}
+.Package_cardPrice {
+  display: flex;
+  align-items:flex-start;
+  justify-content: space-between;
+  flex-direction: column;
+}
+.imagingAddressDiv .price {
+  color: #31ccb0;
+  font-size: 1.5rem;
+  font-weight: 500;
+  font-family: Jost,sans-serif;
+}
+.price {
+  display: flex;
+  padding: 1rem 0;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.textGrey {
+  color: #707070;
+  font-weight: 500;
+  font-size: 1.6rem;
+}
+.imagingAddressDiv .radio {
+  width: 25%;
+  align-self: baseline;
+}
+.cart_div {
+  display: flex;
+  justify-content: flex-end;
+  /* padding: 1.5rem 1.5rem 0 0; */
+  cursor: pointer;
+  height: 30px;
+}
+.radio input {
+  height: 2rem;
+  width: 2.7rem;
+  background-color: rgb(49 204 176);
+  color: rgb(49 204 176);
+}
+.btn {
+  font-size: 18px;
+  color: #fff;
+  font-family: Jost,sans-serif;
+  text-align: center;
+}
+
+.btn .disBtn {
+  background-color: #db406a;
+  opacity: 1;
+  height: 50px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: 400;
+  font-size: 3rem;
+  width: 60%;
+  margin-bottom: 2rem;
+}
+
+
+
+
+
+
+@media (max-width: 1300px) {
+  .AllpackagesDiv {
+    margin-top: -5.7rem;
+  }
+}
+@media (max-width: 780px) {
+  .AllNewPackages {
+    max-width: 1250px;
+    margin-top: 4rem;
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+  .allpackagesheading {
+    padding: 4rem 0 1rem 0rem;
+  }
+
+  .PackageList {
+    width: 90%;
+    padding-top: 4rem;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+  }
+  /* .Package__cardList {
+    /* width: 80%; 
+  } */
+  .AllpackagesDiv {
+    margin-left: 0rem;
+    width: 100%;
+    margin-top: 1rem;
+  }
+  .AllpackagesBlock {
+    font-size: 19px;
+  }
+  .AllNewPackages .packagesName {
+    font-size: 17px;
+    margin-left: 1rem;
+  }
+  .AllNewPackages .packageListofOurPacakages {
+    justify-content: space-evenly;
+  }
+  .AllNewPackages .Package_card {
+    width: 100%;
+  }
+  .See_more_Div {
+    width: 100%;
+  }
+  .See_more_Div > button {
+    width: 100%;
+    font-size: 20px;
+    height: 100%;
+  }
+  /* .scrollRightDiv {
+    display: none;
+  } */
+  .scrollBtn {
+    display: none;
+  }
+  .PackageList .Package_card {
+    margin-bottom: 4rem;
+    /* margin-right: 0rem;
+    margin-left: 0rem; */
+    /* margin-inline: 2.5rem; */
+  }
+  .cartImageWidth {
+    width: 43px;
+  }
+  
+}
+.cityList {
+  background: #fff 0 0 no-repeat padding-box;
+  color: #666;
+  cursor: pointer;
+  font-family: Jost;
+  font-size: 16px;
+  height: 50px;
+  height: auto;
+  opacity: 1;
+  padding: 0px;
+  width: 100%;
+  margin: auto;
+  margin-top: -5px;
+}
+.displayNone {
+  display: none;
+}
+.cityListVal {
+  border: 1px solid gainsboro;
+  padding: 1rem;
+  text-align: start;
+}
+.cityListVal:hover {
+  background: #f1eeee;
+}
+.citySelect > input {
+  font-size: 18px;
+  padding: 0px;
+  height: 50px;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border: none;
+  opacity: 1;
+  /* margin-bottom: 0.2rem; */
+  font-family: "Jost";
+  border: 1px solid;
+  width: 90%;
+  margin-right: 1rem;
+}

@@ -1,0 +1,100 @@
+@import "../../../styles/_responsive.scss";
+
+.product__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3%;
+  padding: 0 5%;
+
+  &__name,
+  &__name > a {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    color: #e00646;
+  }
+
+  &__price {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    width: 20%;
+
+    &__offerPrice {
+      font-weight: 600;
+      font-size: 18px;
+      color: #2f3032;
+      line-height: 1;
+    }
+
+    &__mainPrice {
+      font-weight: 400;
+      font-size: 14px;
+      text-decoration-line: line-through;
+      color: #c7c7c7;
+      line-height: 1;
+    }
+  }
+}
+
+@include respond(tablet) {
+  .product__head {
+    &__name,
+    &__name > a {
+      font-weight: 600;
+      font-size: 24px;
+      line-height: 36px;
+      color: #e00646;
+    }
+
+    &__price {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-end;
+      width: 20%;
+
+      &__offerPrice {
+        font-size: 22px;
+        line-height: 33px;
+      }
+
+      &__mainPrice {
+        font-size: 18px;
+        line-height: 27px;
+      }
+    }
+  }
+}
+
+@include respond(desktop) {
+  .product__head {
+    &__name,
+    &__name > a {
+      font-weight: 600;
+      font-size: 24px;
+      line-height: 36px;
+      color: #e00646;
+    }
+
+    &__price {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-end;
+      width: 20%;
+
+      &__offerPrice {
+        font-size: 22px;
+        line-height: 33px;
+      }
+
+      &__mainPrice {
+        font-size: 18px;
+        line-height: 27px;
+      }
+    }
+  }
+}

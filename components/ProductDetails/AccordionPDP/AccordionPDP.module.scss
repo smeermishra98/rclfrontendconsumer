@@ -1,0 +1,125 @@
+@import "../../../styles/_responsive.scss";
+
+.accordion {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 16px;
+  border-bottom: 1px solid #d9d9d9;
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    &__text {
+      display: flex;
+      flex-direction: column;
+      row-gap: 2px;
+
+      h2 {
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 24px;
+        color: #2e2e2e;
+      }
+
+      p {
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 18px;
+        color: rgba(0, 0, 0, 0.6);
+      }
+    }
+
+    svg {
+      flex-shrink: 0;
+    }
+
+    &__openIcon {
+      transform: rotate(180deg);
+      transition: transform 0.3s ease;
+    }
+
+    &__closedIcon {
+      transition: transform 0.3s ease;
+    }
+  }
+
+  &__header__inDrawer {
+
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    row-gap: 22px;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+
+  &__open {
+    max-height: 5000px;
+    transition: max-height 0.3s ease;
+  }
+}
+
+@include respond(tablet) {
+  .accordion {
+    padding: 40px 0px;
+
+    &__header {
+      cursor: pointer;
+
+      &__text {
+        h2 {
+          font-size: 24px;
+          line-height: 36px;
+        }
+
+        p {
+          font-size: 16px;
+          line-height: 28px;
+        }
+      }
+    }
+
+    &__header__inDrawer {
+      padding: 0 16px;
+    }
+
+    &__content {
+      row-gap: 30px;
+    }
+  }
+}
+
+@include respond(desktop) {
+  .accordion {
+    padding: 40px 0px;
+
+    &__header {
+      cursor: pointer;
+
+      &__text {
+        h2 {
+          font-size: 24px;
+          line-height: 36px;
+        }
+
+        p {
+          font-size: 16px;
+          line-height: 28px;
+        }
+      }
+    }
+
+    &__header__inDrawer {
+      padding: 0 16px;
+    }
+
+    &__content {
+      row-gap: 30px;
+    }
+  }
+}

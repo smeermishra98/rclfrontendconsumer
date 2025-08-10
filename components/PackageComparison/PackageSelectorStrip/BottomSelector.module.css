@@ -1,0 +1,50 @@
+.bottom__div__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px 10%;
+  background: linear-gradient(223.23deg, #ffffff -39.74%, #dbf5f9 94.44%);
+  /* max-width: 1250px; */
+  margin: 0 auto;
+}
+
+.left__div > h4 {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 36px;
+  letter-spacing: 0em;
+  text-align: left;
+}
+
+.right__div > button {
+  background: linear-gradient(225.9deg, #0e3f6c 0%, #235b8e 101.63%);
+  color: #fff;
+  width: 180px;
+  height: 48px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .bottom__div__wrapper {
+    padding: 20px 5%;
+  }
+
+  .left__div {
+    width: 50%;
+  }
+
+  .left__div > h4 {
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .right__div > button {
+    font-size: 10px;
+    height: 26px;
+    width: 136px;
+  }
+}

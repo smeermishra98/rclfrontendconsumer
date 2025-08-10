@@ -1,0 +1,132 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: white;
+  margin-inline: auto;
+  padding-top: 2rem;
+  border-radius: 10px;
+  width: 45rem;
+}
+
+.timelineCont {
+  width: auto;
+}
+
+.timelineTime {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.timelineDate {
+  color: #a7a7a7;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.timelineImg {
+  background-color: #659ac9;
+  width: 30px;
+  height: 30px;
+  padding: 4px;
+  border-radius: 14px;
+}
+
+.timelineImgGray {
+  background-color: #A7A7A7;
+  width: 30px;
+  height: 30px;
+  padding: 4px;
+  border-radius: 14px;
+}
+
+.timelineTitleActive {
+  color: #659ac9;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.timelineTitleNotActive {
+  color: #707070;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.head {
+  width: 320px;
+  align-self: center;
+  /* margin-left: 12rem; */
+  margin-bottom: 3rem;
+}
+
+.head>h1 {
+  font-size: 1.6rem;
+}
+
+.head>p {
+  font-size: 1.2rem;
+  color: #707070;
+  text-align: left;
+}
+
+.phleboName {
+  font-size: 1.2rem;
+  color: #707070;
+  font-weight: 500;
+}
+
+.phleboNameDot {
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 140px;
+}
+
+.crossBtn {
+  width: 100%;
+  display: flex;
+  flex-direction: row-reverse;
+  /* margin-bottom: 1rem; */
+}
+
+.crossBtn>svg {
+  font-size: 2.5rem;
+  margin-right: 3rem;
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .phleboNameDot {
+    width: 120px;
+  }
+}
+
+@media (max-width: 780px) {
+  .container {
+    width: 38rem;
+  }
+
+  .head {
+    margin-left: 0px;
+    width: 260px;
+    align-items: center;
+  }
+
+  .timelineTitleActive {
+    font-size: 1.4rem;
+  }
+
+  .timelineTitleNotActive {
+    font-size: 1.4rem
+  }
+
+  .phleboNameDot {
+    width: 100px;
+  }
+}
+
+@media (max-width: 340px) {
+  .phleboNameDot {
+    width: 90px;
+  }
+}

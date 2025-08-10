@@ -1,0 +1,85 @@
+.why__choose__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  background-color: #fafafa;
+  padding: 4rem 0;
+}
+
+.why__choose__container > h2 {
+  color: #2b2b2b;
+  font-size: 29px;
+  font-family: 'Poppins';
+  margin: 0 0 30px 0;
+}
+
+.why__choose__card__container {
+  display: flex;
+  gap: 10rem;
+  align-items: center;
+  justify-content: center;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.why__choose__mono__card {
+  width: 23rem;
+  height: 23rem;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 6px #00000014;
+  border-radius: 10px;
+  opacity: 1;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3.3rem;
+}
+
+.why__choose__mono__card > p {
+  text-align: center;
+  color: #2b2b2b;
+  font-size: 16px;
+  font-family: 'Poppins';
+  font-weight: 600;
+}
+
+@media screen and (max-width: 768px) {
+  .why__choose__container {
+    align-items: unset;
+    background:#f0f0f0;
+  }
+
+  .why__choose__container > h2 {
+    font-size: 20px;
+    margin: 0 0 35px 0;
+    text-align: center;
+  }
+
+  .why__choose__card__container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 32px;
+  }
+
+  .why__choose__mono__card {
+    width: 155px;
+    height: 145px;
+    padding: 16px;
+  }
+
+  .why__choose__mon__card__image {
+    height: 45px;
+    width: 45px;
+    padding-top: 8px;
+  }
+
+  .why__choose__mono__card > p {
+    font-size: 14px;
+  }
+}

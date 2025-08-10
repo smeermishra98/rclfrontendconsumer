@@ -1,0 +1,49 @@
+.checkOrderDiv {
+  margin: 2rem 1.5rem;
+}
+.checkOrderBtn {
+  height: 42px;
+  width: 100%;
+  border: 1px solid #A7A7A7;
+  border-radius: 10px;
+  font-weight: 500;
+  font-size: 14px;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.callAndShareBtn {
+  display: grid;
+  justify-content: space-between;
+  margin-top: 2rem;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: 1rem;
+}
+.callAndShareBtn > button {
+  display: flex;
+  align-items: center;
+  height: 42px;
+  justify-content: center;
+  border: none;
+  background: #f6f6f6;
+  cursor: pointer;
+}
+.callAndShareBtn > button > svg {
+  margin-right: 1rem;
+}
+
+.callAndShareBtn > button > a {
+  display: flex;
+  align-items: center;
+}
+.whatsappIcon {
+  margin-right: 1rem;
+}
+
+
+@media (min-width: 801px) {
+  .mainOrderConfirmed {
+    margin: auto;
+    width: 642px;
+  }
+}

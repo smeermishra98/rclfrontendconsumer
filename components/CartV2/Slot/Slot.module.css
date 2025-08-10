@@ -1,0 +1,309 @@
+.cart__slot__container {
+  width: 100%;
+  margin: 0 auto 25px auto;
+  background-color: #fff;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  padding: 21px;
+}
+
+.cart__slot__container>h4 {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 2.1rem;
+  line-height: 3rem;
+
+  color: #2e2e2e;
+}
+
+.cart__slot__container>p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 2.2rem;
+  color: #707070;
+}
+
+.cart__slot__date__cont {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 21px 0 0 0;
+  /* gap: 26px; */
+}
+
+.slots__date__slots__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+
+  height: 127px;
+  width: 100px;
+
+  border-radius: 10px;
+  background-color: white;
+  color: #2F3032;
+  cursor: pointer;
+  transition: background-color 300ms ease-in;
+  /* border: 1px solid #a7a7a7; */
+  border: 1px solid #D9D9D9;
+}
+
+.slots__date__slots__card__active {
+  background: linear-gradient(223.23deg, rgba(255, 255, 255, 0.5) -39.74%, rgba(219, 245, 249, 0.5) 94.44%) !important;
+  border: 1px solid #659AC9 !important;
+}
+
+.slots__date__slots__card__active>* {
+  color: black !important;
+}
+
+.slots__date__slots__card>p {
+  font-family: "Jost";
+  font-style: normal;
+  font-size: 1.6rem;
+  line-height: 2.2rem;
+
+  /* color: #a7a7a7; */
+  color: #2F3032;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.slots__date__slots__card>h4 {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 2.1rem;
+  line-height: 3rem;
+
+  /* color: #a7a7a7; */
+  color: #2F3032;
+}
+
+.cart__slot__time__wrapper {
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  column-gap: 21px;
+  row-gap: 15px;
+  align-items: center;
+  margin: 21px 0 0 0;
+}
+
+.timeslot__slot__mono__chip {
+  width: 145px;
+  height: 62px;
+  background-color: white;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #2F3032;
+  border: 1px solid #D9D9D9;
+  transition: background-color 400ms ease-in;
+  cursor: pointer;
+}
+
+.timeslot__slot__mono__chip__active {
+  background: linear-gradient(223.23deg, rgba(255, 255, 255, 0.5) -39.74%, rgba(219, 245, 249, 0.5) 94.44%) !important;
+  border: 1px solid #659AC9 !important;
+}
+
+.timeslot__slot__mono__chip>p:first-child {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 1.6rem;
+  line-height: 2.2rem;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  column-gap: 5px;
+}
+
+.timeslot__slot__mono__chip>p:nth-child(2n) {
+  font-family: "Jost";
+  font-style: normal;
+  font-size: 1.2rem;
+  line-height: 1.7rem;
+  font-weight: 500;
+  color: #9D9FA1;
+  text-align: center;
+}
+
+/* .timeslot__slot__mono__chip>p:nth-child(2n)>span {
+  font-weight: 600;
+} */
+
+.timeslot__slot__shimmerCont {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  align-content: center;
+  margin-top: 2rem;
+  row-gap: 15px;
+  column-gap: 21px;
+}
+
+.timeslot__slot__shimmerCont>div {
+  margin: 0 !important;
+}
+
+.timeslot__slot__not__available {
+  display: block;
+  margin: auto;
+  font-size: 14px;
+  font-weight: 500;
+  color: #e5184e;
+  margin-top: 3rem;
+}
+
+@media screen and (max-width: 600px) {
+  .cart__slot__container {
+    width: 90%;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 18px;
+  }
+
+  .cart__slot__container>h4 {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 23px;
+
+    color: #2e2e2e;
+  }
+
+  .cart__slot__container>p {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 17px;
+    color: #707070;
+  }
+
+  .cart__slot__date__cont {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 18px 0 0 0;
+    /* gap: 11px; */
+  }
+
+  .slots__date__slots__card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+
+    height: 81px;
+    width: 65px;
+
+    border-radius: 10px;
+    background-color: white;
+    color: #a7a7a7;
+    cursor: none;
+    border: 1px solid #D9D9D9;
+  }
+
+  .slots__date__slots__card>p {
+    font-family: "Jost";
+    font-style: normal;
+    font-size: 14px;
+    line-height: 20px;
+
+    /* color: #a7a7a7; */
+    color: #2F3032;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  .slots__date__slots__card>h4 {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 23px;
+
+    /* color: #a7a7a7; */
+    color: #2F3032;
+  }
+
+  .cart__slot__time__wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto;
+    align-items: center;
+    grid-row-gap: 8px;
+    grid-column-gap: 8px;
+    margin: 18px 0 0 0;
+  }
+
+  .timeslot__slot__mono__chip {
+    width: unset;
+    height: 48px;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #2F3032;
+    border: 1px solid #D9D9D9;
+    cursor: none;
+  }
+
+  .timeslot__slot__mono__chip>p:first-child {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    column-gap: 5px;
+  }
+
+  .timeslot__slot__mono__chip>p:nth-child(2n) {
+    font-family: "Jost";
+    font-style: normal;
+    font-size: 8px;
+    line-height: 12px;
+    font-weight: 500;
+    color: #9D9FA1;
+    text-align: center;
+  }
+
+  /* .timeslot__slot__mono__chip>p:nth-child(2n)>span {
+    font-weight: 600;
+  } */
+
+  .timeslot__slot__shimmerCont {
+    row-gap: 8px;
+    column-gap: 8px;
+  }
+}
+
+@media screen and (max-width: 385px) {
+  .timeslot__slot__mono__chip>p:first-child {
+    font-size: 11px;
+    column-gap: 2px;
+  }
+}

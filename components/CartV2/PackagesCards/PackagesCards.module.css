@@ -1,0 +1,259 @@
+.cart__package__card__wrapper {
+  display: flex;
+  flex-direction: column;
+  margin: 0px 0 25px 0;
+  gap: 20px;
+}
+
+.package__card__parent__div {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 0 auto;
+  padding: 21px;
+  background-color: #fff;
+  border-radius: 10px;
+  /* height: 150px; */
+}
+
+.cart__package__mono__card {
+  display: flex;
+  justify-content: space-between;
+}
+
+.cart__package__left__div {
+  display: flex;
+  flex-direction: column;
+}
+
+.cart__package__left__div>h6 {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 2.1rem;
+  line-height: 3rem;
+  color: #2e2e2e;
+  display: block;
+  cursor: pointer;
+}
+
+.cart__package__left__div>h6>span {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 5px;
+  vertical-align: sub;
+}
+
+.cart__package__left__div>h6>span>svg {
+  height: 26px;
+  width: 26px;
+  fill: black;
+}
+
+.cart__package__left__div>p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 2.2rem;
+  margin: 3px 0 0 0;
+  color: #707070;
+}
+
+.cart__package__right__div {
+  width: 20px;
+}
+
+.cart__package__right__div>svg {
+  cursor: pointer;
+  width: 20px;
+  height: 20px;
+  margin-top: 4px;
+}
+
+
+.package__card__price__div {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 9px;
+  margin: 7px 0 16px 0;
+}
+
+.package__card__price__div>p {
+  font-family: "Bebas Neue";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 2.1rem;
+  line-height: 3rem;
+  color: #2b2b2b;
+}
+
+.package__card__price__div>span {
+  font-family: "Bebas Neue";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 2.2rem;
+
+  text-decoration: line-through;
+
+  color: #d6d6d6;
+}
+
+.package__card__divider {
+  width: calc(100% + 42px);
+  position: relative;
+  left: -21px;
+  /* margin-top: 2rem; */
+
+  border: 1px solid #E1EBED;
+  border-bottom: none;
+  margin-top: 0.6rem;
+
+}
+
+.package__card__add__member {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 1.6rem;
+  line-height: 2.2rem;
+
+  color: #659ac9;
+  margin: 14px 350px 0 0;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 600px) {
+  .cart__package__card__wrapper {
+    display: flex;
+    flex-direction: column;
+    margin: 20px 0 20px 0;
+    gap: 20px;
+  }
+
+  .package__card__parent__div {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    margin: 0 auto;
+    padding: 16px 25px;
+    background-color: #fff;
+    border-radius: 10px;
+    /* height: 150px; */
+  }
+
+  .cart__package__mono__card {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .cart__package__left__div>h6 {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 23px;
+
+    color: #2e2e2e;
+    display: block;
+    cursor: none;
+  }
+
+  .cart__package__left__div {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .cart__package__left__div>h6>span {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: #f6f6f6;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 5px;
+    vertical-align: text-top;
+  }
+
+  .cart__package__left__div>h6>span>svg {
+    height: 18px;
+    width: 18px;
+    fill: black;
+  }
+
+  .cart__package__left__div>p {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 17px;
+
+    color: #707070;
+    margin: 0;
+  }
+
+  .cart__package__right__div {
+    width: 20px;
+  }
+
+  .cart__package__right__div>svg {
+    margin-top: 2px;
+  }
+
+  .package__card__price__div {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 9px;
+    margin: 7px 0 16px 0;
+  }
+
+  .package__card__price__div>p {
+    font-family: 'Bebas Neue';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 18px;
+
+    color: #2b2b2b;
+  }
+
+  .package__card__price__div>span {
+    font-family: 'Bebas Neue';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 14px;
+
+    text-decoration-line: line-through;
+
+    color: #d6d6d6;
+  }
+
+  .package__card__divider {
+    width: 90vw;
+    left: -25px;
+    /* margin-top: 2rem; */
+    margin-top: 0;
+  }
+
+  .package__card__add__member {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 23px;
+
+    color: #659ac9;
+    margin: 14px 120px 0 0;
+    cursor: none;
+  }
+}

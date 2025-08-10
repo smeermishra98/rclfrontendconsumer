@@ -1,0 +1,1399 @@
+.selectNav {
+  display: flex;
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #a7a7a7;
+  border-bottom: 1px solid #e2d8d8;
+  /* margin: 1rem; */
+  /* height: 34px; */
+  background: #ffffff;
+  z-index: 1;
+  padding: 0;
+  padding-left: 0rem;
+  /* border: 1px solid; */
+  position: sticky;
+  top: 11rem;
+}
+
+.citySelectHome {
+  height: 100%;
+}
+
+.packageDrop {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.packageDrop input {
+  width: 90% !important;
+  margin: 2rem;
+}
+
+.packageDrop .divCity {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  position: absolute;
+  flex-direction: column;
+  top: 12.7rem;
+  width: 90%;
+  background: #fff;
+  left: 0;
+  max-height: 60%;
+  margin-left: 2rem;
+  height: auto;
+}
+
+.packageDrop .divCity > span {
+  font-size: 1.5rem !important;
+}
+.packageDrop .divCityInCart > span {
+  font-size: 16px !important;
+}
+.packageDrop .divCityInCart {
+  top: 117px;
+  max-height: 330px;
+  left: 20px;
+  margin-left: 0px;
+}
+.cityDrop_model {
+  border: 1px solid #47cacc;
+  width: 100%;
+  padding: 1.4rem 1rem;
+  border-radius: 5px;
+  margin: 1rem 0;
+  text-transform: capitalize;
+  font-size: 1.6rem;
+}
+.NewCenterCSSForSelectCity {
+  margin-bottom: 1rem;
+}
+.NewCenterCSSForSelectCity .cityDrop_model {
+  border: 0.5px solid #e3e3e3;
+  width: 100%;
+  padding: 5px 2rem;
+  border-radius: 5px;
+  margin: 0;
+  text-transform: capitalize;
+  font-size: 2.2rem;
+}
+.infocards2 {
+  width: 260px;
+  margin: 2rem 2rem 1rem 0;
+}
+.infocards {
+  display: flex;
+  background: #fff 0 0 no-repeat padding-box;
+  box-shadow: 0 3px 6px #00000014;
+  opacity: 1;
+  /* width: 32%;
+  margin: 1rem 0; */
+}
+.card_infoIMG1 {
+  width: 5rem;
+}
+/* .selectNavSticky {
+  display: flex;
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #a7a7a7;
+  border-bottom: 1px solid #e2d8d8;
+  /* margin: 1rem; */
+/* height: 34px; 
+  background: #ffffff;
+  z-index: 1;
+  padding: 0;
+  padding-left: 0rem;
+  /* border: 1px solid; 
+  position: fixed;
+  top: 11rem;
+} */
+
+/* .couponSlider {
+  width: 700px !important;
+} */
+
+ 
+.card_infoIMG {
+  width: 6rem;
+  margin: 1rem;
+  height: auto;
+}
+.sliderBox {
+  width: 355px;
+  margin: auto;
+  margin-top: 3rem;
+}
+
+.couponSliderOverlay {
+  z-index: 1200 !important;
+}
+
+.CouponSearch::placeholder {
+  justify-content: center;
+  align-items: center;
+}
+
+.lowerChild span {
+  color: grey!important;
+}
+
+.coupnDiv,
+.coupnCODE {
+  transition: all 0.3s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+.navListItem {
+  padding: 0.9rem 0rem;
+  margin: 0 1rem;
+  padding-top: 2rem;
+  color: #848484;
+  cursor: pointer;
+}
+
+.firstLiItem {
+  margin-left: 0rem !important;
+}
+
+.firstLiItem > a {
+  margin-left: 0rem !important;
+}
+
+.reverseView {
+  font-size: 1.8rem;
+}
+
+.borderBook {
+  border: 1px solid #eee;
+  margin: 1rem 0;
+}
+
+.plancomponentContent {
+  max-width: 1250px;
+  margin: 4rem auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.warning {
+  font-size: 2rem;
+  margin: 1rem 0;
+  color: #f75010;
+  font-weight: 600;
+  display: flex;
+  background: #ffefe9;
+  border-radius: 5px;
+  padding: 8px;
+  align-items: center;
+}
+
+.noWar {
+  font-size: 2rem;
+  margin: 1rem 0;
+  color: #659ac9;
+  font-weight: 600;
+  display: flex;
+  background: #ecf6ff;
+  padding: 8px;
+  border-radius: 5px;
+  align-items: center;
+}
+
+.warning > svg,
+.noWar > img {
+  margin: 1rem;
+  font-size: 3rem;
+  width: 3rem;
+}
+
+.upperSection {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+
+.currentSelected {
+  color: #2e2e2e !important;
+  border-bottom: 2px solid #e5184e;
+}
+
+.toogleBook {
+  transition: all 0.3s cubic-bezier(0.075, 0.82, 0.165, 1);
+  overflow: hidden;
+}
+
+.coupnDiv > svg {
+  font-size: 3rem;
+  color: #31ccb0;
+  /* border: 1px solid; */
+  width: 46px;
+  cursor: pointer;
+}
+
+.coupnDiv > svg:hover {
+  color: #25ac93;
+}
+
+.coupnDiv {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.height0 {
+  height: 0px;
+  transition: all 0.3s cubic-bezier(0.075, 0.82, 0.165, 1);
+  overflow: hidden;
+}
+
+.price_Break {
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  justify-content: space-between;
+  background: #f8f7f7e7;
+  padding: 6px;
+}
+
+.price_Break > svg {
+  color: rgb(0, 255, 255);
+}
+
+.nav_list {
+  width: 1250px !important;
+  display: flex;
+  margin: auto;
+}
+
+.nav_list > li {
+  list-style: none;
+}
+
+.headingPink {
+  color: #e5184e;
+  font-size: 3.5rem;
+  padding-bottom: 2.2rem;
+  font-weight: 500;
+  border-bottom: 1px solid #dedede;
+}
+
+.headingBlack {
+  color: #2e2e2e !important;
+  font-weight: bold;
+  border-bottom: none;
+}
+
+.subHeading_planDetail {
+  color: #e5184e;
+  font-size: 2.3rem;
+}
+
+.subHeading_planDetail2 {
+  color: #2e2e2e;
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+.leftside_section {
+  width: 65%;
+}
+
+.lowerChild {
+  width: 100%;
+  font-size: 1.8rem;
+  margin: 4rem 0;
+}
+
+.Newinfo_card {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.newinfo_card2 {
+  justify-content: flex-start !important;
+}
+
+.infocards {
+  display: flex;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 6px #00000014;
+  opacity: 1;
+  width: 32%;
+  margin: 1rem 0;
+}
+
+.infocards2 {
+  width: 260px;
+  margin: 2rem 2rem 1rem 0;
+}
+
+.parentWarDiv {
+  display: flex;
+  flex-direction: column;
+}
+
+.card_infoIMG {
+  width: 6rem;
+  /* border: 1px solid; */
+  margin: 1rem;
+  height: auto;
+}
+
+.card_infoIMG > img {
+  width: 100%;
+}
+
+.card_infoIMG1 {
+  width: 5rem;
+}
+
+.card_infoIMG1 > img {
+  width: 5rem;
+  /* background: #f3f3f3; */
+  padding: 5px;
+  border-radius: 5px;
+  display: flex;
+  /* margin: 1rem; */
+  align-items: center;
+  justify-content: center;
+}
+
+.Newinfo_cardContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.cardInfo_mainHeading {
+  color: gray;
+  font-weight: 700;
+}
+
+.cardInfo_mainHeading2 {
+  color: #a7a7a7;
+  font-weight: normal;
+}
+
+.cardInfo_redHeading {
+  color: #e91e63;
+}
+
+.cardInfo_redHeading2 {
+  color: #707070;
+  font-weight: 400;
+}
+
+.rightside_section .lpForm {
+  position: sticky;
+  top: 7rem;
+}
+
+.rightside_section {
+  width: 35%;
+  position: sticky;
+  align-self: flex-start;
+  top: 12rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.question_content {
+  font-size: 1.8rem;
+  border: 1px solid;
+  border: 0.5px solid #e6e7e8;
+  padding: 3rem 4rem;
+  width: 49%;
+  border-radius: 10px;
+  position: relative;
+  margin: 1rem 0;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.2rem;
+}
+
+.testQuestionAnswers_row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.textContent {
+  font-size: 1.7rem;
+  color: #707070;
+}
+
+.lowerSection {
+  width: 100%;
+}
+
+.floatingBooking {
+  display: none;
+}
+
+.booking_Razordiv {
+  width: 90%;
+  padding: 17px;
+  margin: 1rem auto;
+  background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+  border: 0.5px solid var(--unnamed-color-a7a7a7);
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border: 0.5px solid #e6e7e8;
+  opacity: 1;
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  border-radius: 5px;
+  flex-direction: column;
+}
+
+.booking_RazordivM {
+  width: 90%;
+  padding: 17px;
+  margin: 1rem auto;
+  background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+  border: 0.5px solid var(--unnamed-color-a7a7a7);
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border: 0.5px solid #e6e7e8;
+  opacity: 1;
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  border-radius: 5px;
+  flex-direction: column;
+}
+
+.priceBreakParent {
+  color: #707070;
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.priceBreakParent2 {
+  font-weight: 400 !important;
+}
+
+.pbpMargin {
+  margin: 10px 0;
+}
+
+.rightSidediv_booking {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  justify-content: flex-end;
+  font-weight: 500;
+}
+
+.topRazor {
+  display: flex;
+  justify-content: space-between;
+  font-size: 2rem;
+  align-items: center;
+}
+
+.offerprice {
+  font-size: 3.5rem;
+  font-weight: 600;
+}
+
+.textblueBold {
+  color: #0e3f6c;
+  font-weight: 600;
+}
+
+.textblackBold {
+  color: #2e2e2e;
+}
+
+.textSecondary {
+  color: #31ccb0;
+}
+
+.sellingPrice {
+  text-decoration: line-through;
+  color: #a7a7a7;
+}
+
+.guidelines {
+  font-size: 1.3rem;
+  color: #827878;
+}
+
+.note {
+  text-align: left;
+  /* font: normal normal normal 20px/29px Jost; */
+  letter-spacing: 0px;
+  color: #31ccb0;
+  opacity: 1;
+
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.btn_neon {
+  background: #47cacc;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 1rem;
+  border-radius: 5px;
+}
+
+.btn_neon2 {
+  border-radius: 0 !important;
+}
+
+.applyCoupon {
+  /* left: 1307px; */
+  width: 100%;
+  /* height: 46px; */
+  font-size: 2rem;
+  background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border: 1px solid #e3e3e3;
+  opacity: 1;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: space-between;
+  margin: 1rem 0;
+  border-radius: 5px;
+  color: #31ccb0;
+  padding: 1rem;
+}
+
+.applyCouponText {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.applyCouponExpand {
+  color: #8a8484;
+  font-size: 22px;
+  font-weight: 700;
+  /* width: 100%; */
+  display: flex;
+  justify-content: flex-end;
+  cursor: pointer;
+}
+
+.modalBox {
+  border: 1px solid #e3e3e3;
+  border-radius: 5px;
+  font-size: 20px;
+  margin: 5rem;
+  margin-inline: 7rem;
+  border-top: none;
+}
+
+.modalInput {
+  display: flex;
+  border: 1px solid #707070;
+  border-radius: 5px;
+  padding: 0.6rem;
+  width: 100%;
+  border-radius: 4px;
+}
+
+.modalTextInput {
+  border: none;
+  font-size: 18px;
+}
+
+.modalApplyButton {
+  color: #2e2e2e;
+  width: 100%;
+  font-size: 16px;
+  margin-right: 1rem;
+  font-weight: 700;
+  display: flex;
+  justify-content: flex-end;
+  cursor: pointer;
+}
+
+.modalCouponsList {
+  border: 1px solid #e3e3e3;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  border-bottom: none;
+  padding: 1rem;
+  border-left: none;
+  border-right: none;
+}
+.modalCouponsList > img {
+  width: 30px;
+  margin-right: 10px;
+}
+
+.customModal1 > .react-responsive-modal-closeButton {
+  display: none;
+}
+
+.customModal2 > .react-responsive-modal-closeButton {
+  display: none;
+}
+
+.react-responsive-modal-container {
+  overflow-y: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modalCrossButton {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+  margin-bottom: -2rem;
+  cursor: pointer;
+}
+
+.crossImage {
+  border: 0.2px solid #e6e0e0;
+  padding: 1rem;
+  border-radius: 50px;
+}
+
+.applyCouponInnerBlock {
+  padding: 1.4rem;
+  font-size: 16px;
+}
+
+.couponNameText {
+  display: flex;
+  color: #47cacc;
+  font-weight: 500;
+}
+
+.offerAppliedText {
+  font-size: 14px;
+  padding-left: 48px;
+  white-space: nowrap;
+  color: #a2a2a2;
+}
+
+.couponDiscountImg {
+  width: 30px;
+}
+
+.applyCouponText {
+  color: #47cacc;
+  font-weight: 600;
+  padding-bottom: 1rem;
+}
+
+.modalSelectCoupon {
+  color: #a2a2a2;
+  margin-bottom: 10px;
+}
+
+.modalCouponName {
+  width: 100%;
+  color: #2e2e2e;
+  font-size: 16px;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5px;
+}
+
+.modalCouponDiscount {
+  padding: 1rem;
+  padding-block: 0;
+  font-size: 14px;
+  color: #31ccb0;
+  font-weight: 500;
+}
+.bookFormCouponBox {
+  margin-bottom: 2rem;
+}
+.modalCouponDesc {
+  padding: 1rem;
+  color: #a2a2a2;
+  font-size: 15px;
+}
+
+.coupnCODE {
+  left: 1307px;
+  width: 100%;
+  /* height: 46px; */
+  font-size: 2rem;
+  background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border: 1px solid #e3e3e3;
+  opacity: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 1rem 0;
+  border-radius: 5px;
+}
+
+.activeCoupn {
+  background-color: #f5f5f5 !important;
+}
+
+.applyButton:hover {
+  cursor: pointer;
+  color: #eb427a;
+}
+
+.coupnName {
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  flex: 1;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.coupnSpan {
+  color: #31ccb0;
+}
+
+.coupnCodeDiv {
+  height: auto;
+  overflow-y: auto;
+  max-height: 220px;
+}
+
+.coupnCodeDiv::-webkit-scrollbar {
+  display: none;
+  transition: all 0.5s ease-in-out;
+}
+
+.coupnCODE > input {
+  padding: 1rem;
+  font-size: 1.8rem;
+  width: 90%;
+  font-family: "Jost";
+  border: none;
+}
+
+.textpink {
+  color: #e5184e;
+  margin: 1rem;
+  font-weight: 600;
+}
+
+.add_tocart {
+  border: 1px solid;
+  font-size: 2rem;
+  padding: 1rem 5rem;
+  color: #ffff;
+  cursor: pointer;
+  border-radius: 5px;
+  text-align: center;
+  background: #e5184e;
+}
+
+.couponCodeError {
+  font-size: 14px;
+  color: red;
+}
+
+.customModal1 {
+  display: block;
+  margin-right: auto;
+  margin-left: auto;
+  width: 500px !important;
+  max-width: 500px !important;
+
+  /* scroll-behavior: none; */
+}
+
+.customModal2 {
+  width: 320px !important;
+}
+
+.modal2 {
+  padding-block: 3rem;
+  padding-inline: 5rem;
+}
+
+.discountImgModal2 {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 1rem;
+}
+
+.coupnAppliedModal2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 1.5rem;
+}
+
+.coupnNameModal2 {
+  font-size: 20px;
+  color: #e5184e;
+  font-weight: 600;
+}
+
+.modal2appliedText {
+  font-size: 18px;
+  color: #918e8e;
+  font-weight: 600;
+}
+
+.modal2Discount {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  color: #817d7d;
+  padding-bottom: 1.4rem;
+}
+
+.modal2savings {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  color: #817d7d;
+  padding-bottom: 1.2rem;
+}
+
+.modal2filler {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 500;
+  color: #817d7d;
+}
+
+.react-responsive-modal-root {
+  z-index: 1250;
+}
+
+.redcashText {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  white-space: nowrap;
+  color: #707070;
+}
+
+.redcashBalanceText {
+  font-size: 14px;
+  padding-left: 60px;
+  white-space: nowrap;
+  color: #ff9100;
+}
+.giftcardInput {
+  display: flex;
+  align-items: center;
+}
+.giftcardInput > input {
+  padding-left: 0px;
+  margin-top: 5px;
+  border: 1px solid #707070;
+  border-left: 0;
+  border-right: 0;
+  border-top: 0;
+  font-size: 14px !important;
+  width: 25rem;
+}
+.giftcardApply {
+  margin-left: -34px;
+  font-weight: 600;
+  color: black;
+  cursor: pointer;
+}
+.giftCardImg {
+  width: 36px;
+}
+.redcashImg {
+  margin-bottom: -2rem;
+}
+
+.redcashCheckbox {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  margin-right: -40px;
+  margin-top: 13px;
+}
+
+.applyCouponDis {
+  width: 100%;
+  font-size: 2rem;
+  background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border: 1px solid #e3e3e3;
+  opacity: 0.6;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: space-between;
+  margin: 1rem 0;
+  border-radius: 5px;
+  color: #31ccb0;
+  padding: 1rem;
+  pointer-events: none;
+}
+.cityDrop_modelInCart {
+  border: 1px solid #7b7b7b;
+  padding: 1rem 1rem;
+}
+
+@media (max-width: 1500px) and (min-width: 1300px) {
+  /* .couponSlider {
+    width: 500px !important;
+  } */
+
+  /* .sliderBox {
+    border: 1px solid #e3e3e3;
+    border-radius: 5px;
+    font-size: 20px;
+    margin: 5rem;
+    border-top: none;
+  } */
+}
+
+@media (max-width: 1200px) {
+  /* .couponSlider {
+    width: 500px !important;
+  } */
+
+  .selectNav {
+    display: flex;
+    font-size: 1.8rem;
+    font-weight: 500;
+    color: #a7a7a7;
+    border-bottom: 1px solid #e2d8d8;
+    /* margin: 1rem; */
+    /* height: 34px; */
+    background: #ffffff;
+    z-index: 1;
+    padding: 0;
+    padding-left: 0rem;
+    /* border: 1px solid; */
+    position: sticky;
+    top: 14rem !important;
+  }
+
+  /* .sliderBox {
+    margin: 5rem;
+    margin-inline: 6rem;
+    margin-right: 6rem;
+  } */
+}
+
+@media (min-width: 920px) {
+  .plancomponentContent {
+    padding-left: 2.5rem;
+  }
+}
+
+@media (max-width: 780px) {
+  .packageDrop .divCity {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    position: absolute;
+    flex-direction: column;
+    top: 14.5rem;
+    width: 90%;
+    background: #fff;
+    left: 0;
+    max-height: 60%;
+    margin-left: 2rem;
+    height: auto;
+  }
+
+  .packageDrop input {
+    width: 90% !important;
+    margin: 2rem;
+    border: 1px solid #ccc;
+    padding: 1.5rem;
+  }
+  .cityDrop_model {
+    border: none;
+    width: 100%;
+    padding: 0.4rem 1rem;
+    border-radius: 5px;
+    margin: 0rem 0;
+    text-transform: capitalize;
+    font-size: 1.6rem;
+  }
+  .NewCenterCSSForSelectCity .cityDrop_model {
+    border: none;
+    width: 100%;
+    padding: 5px 3rem;
+    border-radius: 5px;
+    margin: 0rem 0;
+    text-transform: capitalize;
+    font-size: 2.2rem;
+    border: 0.5px solid #e3e3e3;
+    z-index: 1;
+  }
+  .main_plancomponent {
+    margin-bottom: 5rem;
+    margin-top: 0rem;
+  }
+
+  .nav_list {
+    width: 1250px;
+    display: flex;
+    margin: auto;
+    justify-content: flex-start;
+    justify-content: space-between;
+  }
+
+  .nav_list2 {
+    justify-content: flex-start;
+  }
+
+  .nav_list2 > li {
+    padding-right: 1rem;
+  }
+
+  .cardInfo_redHeading {
+    color: #e91e63;
+    /* margin: 0 1rem; */
+    margin-left: 1rem;
+  }
+
+  .navListItem {
+    padding: 1rem 0rem;
+    margin: 0px 0rem;
+    padding-top: 2rem;
+    cursor: pointer;
+    margin-right: 0;
+    align-self: flex-start;
+    font-weight: normal;
+  }
+
+  .navListItem > a {
+    margin-right: 1rem;
+  }
+
+  .Newinfo_card {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+  }
+
+  .newinfo_card2 {
+    justify-content: flex-start;
+  }
+
+  .selectNav {
+    display: flex;
+    font-size: 1.8rem;
+    font-weight: 500;
+    color: #a7a7a7;
+    border-bottom: 1px solid #e2d8d8;
+    margin: 0rem;
+    /* height: 34px; */
+    z-index: 1;
+    justify-content: space-between;
+    padding-left: 0rem;
+    padding: 0 1rem;
+    top: 8rem !important;
+  }
+
+  .rightside_section {
+    display: none;
+  }
+
+  .leftside_section {
+    width: 100%;
+    padding: 0 2rem;
+  }
+
+  .breadcrumbList {
+    margin-left: 24px;
+  }
+
+  .headingPink {
+    color: #e5184e;
+    font-size: 4rem;
+    padding-bottom: 2.2rem;
+    font-weight: 600;
+    /* border-bottom: 1px solid #dedede; */
+  }
+
+  .comp1 {
+    margin: -5rem auto;
+  }
+
+  .headingBlack {
+    font-size: 2.5rem;
+    margin: 0 1rem;
+  }
+
+  .headtop {
+    margin-top: 8rem;
+  }
+
+  .lowerChild {
+    width: 100%;
+  }
+
+  .infocards {
+    border-radius: 7px;
+    display: flex;
+    background: #ffffff 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 6px #00000014;
+    opacity: 1;
+    width: auto;
+    margin: 1rem;
+    border: 1px solid #9e9e9e;
+    padding: 1rem;
+  }
+
+  .card_infoIMG {
+    display: none;
+  }
+
+  .Newinfo_cardContent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-direction: row;
+  }
+
+  .AccordionHeading {
+    font-weight: 500;
+    font-size: 2.2rem;
+    color: gray;
+    flex: 1;
+    padding-left: 0rem;
+    cursor: pointer;
+  }
+
+  .lowerSection {
+    width: 100%;
+    display: block !important;
+  }
+
+  .question_content {
+    font-size: 1.8rem;
+
+    padding: 3rem 4rem;
+    width: 100%;
+    margin: 1rem 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .floatingBooking {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    display: block;
+    width: 100%;
+    background: #fff;
+    background: #ffffff 0% 0% no-repeat padding-box;
+    box-shadow: 0px -4px 6px #0000000d;
+    border-radius: 20px 20px 0px 0px;
+    opacity: 1;
+    padding: 1rem;
+    z-index: 1;
+  }
+
+  .border-book {
+    justify-content: space-around;
+    display: flex;
+    font-size: 1.8rem;
+    /* border-radius: 1rem; */
+    align-items: center;
+  }
+
+  .discount {
+    background: #47cacc;
+    padding: 1.5rem 1.3rem;
+    border-radius: 6px;
+    color: #fff;
+  }
+
+  .New_bookNow {
+    background: #e5184e 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 2px #00000014;
+    border-radius: 5px;
+    opacity: 1;
+    font-weight: 600;
+    color: #fff;
+    padding: 1.5rem 3rem;
+  }
+
+  .PriceColor {
+    color: #205072;
+    font-weight: 600;
+    font-size: 2rem;
+  }
+
+  .parentWarDiv {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  /* .warning {
+    font-size: 1.9rem;
+    margin: 1rem 0;
+    color: #f75010;
+    font-weight: 600;
+    display: flex;
+    background: #ffefe9;
+    padding: 8px;
+    align-items: center;
+  } */
+
+  .noWar {
+    font-size: 1.6rem;
+    margin: 1rem 0;
+    color: #659ac9;
+    font-weight: 600;
+    display: flex;
+    background: #ecf6ff;
+    padding: 8px;
+    align-items: center;
+  }
+
+  .booking_Razordiv {
+    width: 100%;
+    padding: 17px;
+    margin: 1rem auto;
+    background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+    border: 0.5px solid var(--unnamed-color-a7a7a7);
+    background: #ffffff 0% 0% no-repeat padding-box;
+    border: 1px solid gainsboro;
+    opacity: 1;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    flex-direction: column;
+  }
+
+  .border-book .price {
+    display: flex;
+    padding: 1rem 0px;
+    /* align-items: center; */
+    align-items: flex-start;
+    flex-direction: column-reverse;
+    justify-content: flex-start;
+  }
+
+  .add_tocart {
+    padding: 1rem 3rem;
+  }
+
+  .booking_RazordivM {
+    display: none;
+  }
+
+  .customModal1 {
+    display: block !important;
+    margin-right: auto !important;
+    margin-left: auto !important;
+    width: 500px !important;
+    max-width: 500px !important;
+
+    /* scroll-behavior: none; */
+  }
+  .packageDrop .divCityInCart {
+    max-height: 69% !important;
+  }
+}
+
+@media (min-width: 780px) {
+  .customModal1 {
+    display: block !important;
+    margin-right: auto !important;
+    margin-left: auto !important;
+    width: 500px !important;
+    max-width: 500px !important;
+
+    /* scroll-behavior: none; */
+  }
+  .cardInfo_redHeading2 {
+    color: #e5184e!important;
+    font-weight: 700!important;
+}
+.cardInfo_redHeading {
+  /* color: #e91e63; */
+  margin-left: 1rem;
+}
+.cardInfo_redHeading2 #abc{color:red!important;}
+}
+
+@media (max-width: 540px) {
+  
+  .modalBox {
+    margin-inline: 6vw;
+  }
+  .sliderBox {
+    width: 305px;
+  }
+
+  .customModal1 {
+    display: block;
+    margin: auto;
+    width: auto !important;
+  }
+
+  .couponSlider {
+    width: 100% !important;
+  }
+
+  /* .sliderBox {
+    margin-top: 5rem;
+    margin-inline: 0%;
+  } */
+}
+
+@media (min-width: 398px) {
+  .lowerChild {
+    font-size: 1.7rem !important;
+  }
+}
+
+@media (max-width: 398px) {
+  .lowerChild {
+    font-size: 1.5rem !important;
+  }
+
+  .reverseView > p {
+    margin-left: 1rem;
+  }
+
+  .infocards2 {
+    margin-right: 10px;
+  }
+
+  .new_s {
+    color: #e5184e!important;
+    font-weight: normal;
+  }
+
+  
+  .warning2 {
+    margin: 1rem 0;
+  }
+
+  .noWar2 {
+    margin: 1rem 0;
+  }
+
+  .accordionDiv_pacakgeDetail2 {
+    margin: 1rem 0;
+  }
+
+  .subHeading_planDetail2 {
+    font-size: 2rem;
+  }
+  .packageDrop .divCityInCart {
+    top: 14.1rem;
+    max-height: 64%;
+  }
+}

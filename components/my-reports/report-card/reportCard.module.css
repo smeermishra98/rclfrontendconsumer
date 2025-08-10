@@ -1,0 +1,147 @@
+.reportCard {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #f5f5f5;
+  box-shadow: 2px 2px 0px #ebebeb;
+  border-radius: 10px;
+  padding: 18px 16px;
+  width: 100%;
+  row-gap: 6.5px;
+}
+
+.reportCard__userDetails {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.reportCard__userName {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 23px;
+  color: #2b2b2b;
+  text-transform: capitalize;
+}
+
+.reportCard__userId {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #a7a7a7;
+}
+
+.reportCard__bookedTests > span {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #2b2b2b;
+}
+
+.reportCard__bookedOn {
+  color: #7b7b7b !important;
+}
+
+.reportCard__status {
+  background: #e8fffb;
+  padding: 4px 10px;
+  width: fit-content;
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+  color: #2b2b2b;
+}
+
+.reportCard__actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 5px;
+}
+
+.reportCard__actionsIcons {
+  display: flex;
+  column-gap: 8px;
+}
+
+.reportCard__loader {
+  width: 34px;
+  height: 34px;
+}
+
+.reportCard__actions__downloadIcon,
+.reportCard__actions__shareIcon {
+  cursor: pointer;
+  width: 34px;
+  height: 34px;
+}
+
+.reportCard__actions__view {
+  background: linear-gradient(225.9deg, #0e3f6c 0%, #235b8e 101.63%);
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #ffffff;
+  padding: 7px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.reportCard__actions__viewDisabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (min-width: 768px) {
+  .reportCard {
+    row-gap: 10px;
+    padding: 22px 20px;
+  }
+
+  .reportCard__userName {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 29px;
+  }
+
+  .reportCard__userId {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  .reportCard__bookedTests > span {
+    font-size: 16px;
+    line-height: 23px;
+  }
+
+  .reportCard__status {
+    font-size: 16px;
+    line-height: 23px;
+  }
+
+  .reportCard__actionsIcons {
+    column-gap: 11px;
+  }
+
+  .reportCard__actions__view {
+    font-size: 16px;
+    line-height: 23px;
+    padding: 10.5px 53px;
+  }
+
+  .reportCard__actions__downloadIcon,
+  .reportCard__actions__shareIcon {
+    width: 48px;
+    height: 48px;
+  }
+}

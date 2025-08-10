@@ -1,0 +1,148 @@
+.popularPackages_sec {
+  background-color: #f6f6f6;
+}
+.recentlyViewed{
+  position: absolute;
+  width: 100vw;
+  left: 0;
+}
+
+/* .show{
+  animation: show-scale 2s linear 0ms forwards;
+  max-height: 0;
+}
+
+@keyframes show-scale {
+  to{
+    max-height: 380px;
+  }
+} */
+
+.popularPackages_sec > div {
+  padding-bottom: 10px;
+}
+
+.popularPackages_head,
+.popularPackages_headRight {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.popularPackages_head {
+  padding-bottom: 15px;
+  padding-right: 16px;
+}
+
+.popularPackages_heading {
+  font-size: 16px;
+  color: #2b2b2b;
+}
+
+.popularPackages_subHeading,
+.popularPackages_headRight > span {
+  font-size: 12px;
+  color: #2b2b2b;
+}
+
+.popularPackages_headRight > span {
+  cursor: pointer;
+  font-weight: 500;
+  user-select: none;
+}
+
+.arrowIcon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.popularPackages_body {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.popularPackages_MainCarousel {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  column-gap: 1rem;
+  overflow-y: scroll;
+  padding: 0 2rem 10px 0;
+  scroll-behavior: smooth;
+}
+
+.popularPackages_carouselLeft,
+.popularPackages_carouselRight {
+  display: none;
+}
+
+/* Screen above 480px */
+
+@media screen and (min-width: 480px) {
+  .popularPackages_head {
+    padding-bottom: 20px;
+  }
+
+  .popularPackages_heading {
+    font-size: 24px;
+  }
+
+  .popularPackages_subHeading,
+  .popularPackages_headRight > span {
+    font-size: 18px;
+  }
+
+  .arrowIcon {
+    background-color: #fff;
+    border-radius: 10px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .popularPackages_headRight > span {
+    font-weight: 700;
+    text-transform: capitalize;
+    margin-right: 1rem;
+  }
+
+  .popularPackages_body {
+    position: relative;
+  }
+
+  .popularPackages_MainCarousel {
+    padding-bottom: 0rem;
+    justify-content: center;
+    column-gap: 2rem;
+    padding: 20px 0px;
+  }
+
+  .popularPackages_MainCarousel::-webkit-scrollbar {
+    width: 0px !important;
+  }
+
+  .popularPackages_carouselLeft,
+  .popularPackages_carouselRight {
+    display: block;
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    z-index: 1;
+    transform: matrix(-1, 0, 0, -1, 0, 0);
+    background: transparent 0% 0% no-repeat padding-box;
+    border-radius: 7px;
+    cursor: pointer;
+  }
+
+  .popularPackages_carouselLeft {
+    left: -20px;
+  }
+
+  .popularPackages_carouselRight {
+    right: -20px;
+  }
+}

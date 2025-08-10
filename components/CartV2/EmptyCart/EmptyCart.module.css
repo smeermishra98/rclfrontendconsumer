@@ -1,0 +1,61 @@
+.emptyCart {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  /* gap: 24px; */
+}
+
+.emptyCart>div {
+  height: 220px;
+  width: 220px;
+}
+
+.emptyCartImg {
+  height: 220px !important;
+  width: 220px !important;
+}
+
+.emptyCart>h6 {
+  font-family: 'Jost';
+  font-weight: 600;
+  font-size: 21px;
+  color: #2E2E2E;
+  margin-top: 24px;
+}
+
+.emptyCart>span {
+  font-family: 'Jost';
+  font-weight: 400;
+  font-size: 16px;
+  color: #2E2E2E;
+  text-transform: lowercase;
+  margin-top: 2px;
+}
+
+.emptyCart>a>button {
+  background: #E00646;
+  border-radius: 10px;
+  font-family: 'Jost';
+  font-weight: 500;
+  font-size: 18px;
+  color: #FFFFFF;
+  padding: 10px 95px;
+  border: none;
+  margin-top: 24px;
+  cursor: pointer;
+}
+
+@media screen and (max-width:575px) {
+  .emptyCart>div {
+    height: 140px;
+    width: 140px;
+  }
+
+  .emptyCart>a>button {
+    width: 85vw;
+    padding: 10px 0;
+    cursor: none;
+  }
+}

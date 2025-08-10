@@ -1,0 +1,9 @@
+{
+    "terminal.integrated.autoReplies": {},
+    "emmet.includeLanguages": {
+        "javascript": "javascriptreact"
+    },
+    "cSpell.words": [
+        "redcliffelabs"
+    ],
+}

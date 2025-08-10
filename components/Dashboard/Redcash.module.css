@@ -1,0 +1,250 @@
+.redcash__new {
+  display: block;
+  width: 100%;
+}
+
+.redcash__current {
+  width: 100%;
+  height: 104px;
+  background: linear-gradient(223.23deg, #ffffff -39.74%, #dbf5f9 94.44%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.redcash__balance {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.redcash__img {
+  width: 40px;
+  height: 40px;
+  position: relative;
+}
+
+.redcash__img--svg {
+  width: 100%;
+  height: 100%;
+}
+
+.redcash__amount,
+.redcash__text {
+  color: #2f3032;
+}
+
+.redcash__amount {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 35px;
+}
+
+.redcash__text {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+}
+
+.redcash__totalAndSpent {
+  background-color: #f5f5f5;
+  margin: 19px 16px;
+  border-radius: 15px;
+  padding: 12px 14px;
+}
+
+.redcash__totalAndSpent--container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.redcash__totalAndSpent--line {
+  width: 31px;
+  height: 100%;
+  border: 1px solid #9d9fa1;
+  transform: rotate(90deg);
+}
+
+.redcash__totalAndSpent--amount {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 20px;
+  color: #2f3032;
+}
+
+.redcash__totalAndSpent--text {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+  color: #2f3032;
+}
+
+.redcash__summary p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 23px;
+  color: #2b2b2b;
+  padding: 0 16px;
+  margin-bottom: 16px;
+}
+
+.redcash__tableContainer {
+  border-top: 1px solid #e1ebed;
+  border-bottom: 0;
+  height: auto;
+  overflow: auto;
+  margin-bottom: 11px;
+}
+
+.redcash__tableCell {
+  padding: 0;
+  border-bottom: 0 !important;
+  padding: 10px 16px;
+  font-family: "Jost";
+}
+
+.redcash__tableHead .redcash__tableCell {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 17px;
+  color: #2b2b2b;
+  border-bottom: 0 !important;
+}
+
+.redcash__tableBody .redcash__tableCell {
+  background-color: #f5f5f5;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 17px;
+  border-bottom: 0 !important;
+}
+
+.redcash__tableBody .redcash__tableRow:not(:last-child) {
+  border-bottom: 11px solid #fff;
+}
+
+.redcash__tableBody .redcash__tableCell span:first-child {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+  color: #000;
+}
+
+.redcash__tableBody .redcash__tableCell span:last-child {
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 16px;
+  color: #2e2e2e;
+}
+
+.redcash__empty {
+  width: 166px;
+  height: 166px;
+  margin: auto;
+  margin-top: 40px;
+  position: relative;
+}
+
+.redcash__empty--text {
+  text-align: center;
+  margin-top: 24px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 29px;
+  color: #000;
+}
+
+@media screen and (min-width: 768px) {
+  .redcash__current {
+    height: 120px;
+  }
+
+  .redcash__img {
+    width: 52px;
+    height: 52px;
+  }
+
+  .redcash__balance {
+    gap: 4px;
+  }
+
+  .redcash__amount {
+    font-size: 28px;
+    line-height: 40px;
+  }
+
+  .redcash__text {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .redcash__totalAndSpent {
+    width: 60%;
+    margin: 24px auto 40px auto;
+  }
+
+  .redcash__totalAndSpent--container {
+   justify-content: center;
+   gap: 10px;
+  }
+
+  .redcash__totalAndSpent--amount {
+    font-size: 24px;
+    line-height: 35px;
+  }
+
+  .redcash__totalAndSpent--text {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .redcash__totalAndSpent--line {
+    width: 44px;
+  }
+
+  .redcash__summary p {
+    padding: 0 24px;
+    font-size: 24px;
+    line-height: 35px;
+  }
+
+  .redcash__tableContainer {
+    height: auto;
+  }
+
+  .redcash__tableHead .redcash__tableCell {
+    padding: 20px 24px;
+    font-size: 16px;
+    line-height: 23px;
+    padding-bottom: 4px;
+  }
+
+  .redcash__tableBody .redcash__tableCell {
+    padding: 20px 24px;
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .redcash__tableBody .redcash__tableCell span:first-child {
+    font-size: 16px;
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .redcash__tableBody .redcash__tableCell span:last-child {
+    font-size: 16px;
+    line-height: 23px;
+  }
+
+  .redcash__empty {
+    width: 254px;
+    height: 254px;
+  }
+
+  .redcash__empty--text {
+    font-size: 24px;
+    line-height: 35px;
+  }
+}

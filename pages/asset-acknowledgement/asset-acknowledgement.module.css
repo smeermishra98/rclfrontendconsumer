@@ -1,0 +1,9 @@
+.centerIt {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tableBodyCell {
+  font-size: 12;
+}

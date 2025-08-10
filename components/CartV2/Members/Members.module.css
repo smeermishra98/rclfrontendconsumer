@@ -1,0 +1,26 @@
+.membersCont {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1.3rem;
+  /* padding: 0px 2rem; */
+  margin-bottom: 1.2rem;
+}
+
+.membersViewMore {
+  background: white;
+  outline: none;
+  border: none;
+  border: 1px solid #E1EBED;
+  border-radius: 10px;
+  text-decoration: underline;
+  padding: 4px;
+  color: #A7A7A7;
+  font-size: 15px;
+  margin-bottom: 1.2rem;
+}
+
+@media screen and (min-width:991px) {
+  .membersViewMore {
+    cursor: pointer;
+  }
+}

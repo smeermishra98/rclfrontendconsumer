@@ -1,0 +1,116 @@
+@import "../../../../styles/responsive.scss";
+
+.doctorReviewCard {
+  background: linear-gradient(223.23deg, rgba(255, 255, 255, 0.5) -39.74%, rgba(219, 245, 249, 0.5) 94.44%);
+  border-radius: 15px;
+  padding: 23px 15px 23px 15px;
+  display: flex;
+  // justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  row-gap: 15px;
+  width: 298px;
+  min-width: 298px;
+  height: 235px;
+  background: linear-gradient(223.23deg, rgba(255, 255, 255, 0.5) -39.74%, rgba(219, 245, 249, 0.5) 94.44%);
+
+  .doctorReviewCard__about {
+    display: flex;
+    justify-content: flex-start;
+    // align-items: center;
+    column-gap: 15px;
+    height: max-content;
+
+    .doctorReviewCard_image{
+      width: 80px;
+      height: 80px;
+    }
+
+    .doctorReviewCard__aboutDetails {
+      display: flex;
+      // justify-content: center;
+      align-items: flex-start;
+      row-gap: 4px;
+      flex-direction: column;
+      height: 100%;
+
+      .doctorReviewCard__aboutName {
+        font-style: normal;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        color: #2a2a2a;
+      }
+
+      .doctorReviewCard__aboutEdu {
+        font-style: normal;
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 18px;
+        color: #2a2a2a;
+      }
+
+      .doctorReviewCard__aboutWork {
+        font-style: normal;
+        font-weight: 500;
+        font-size: 12px;
+        line-height: 18px;
+        color: #2a2a2a;
+
+        span {
+          color: #659ac9;
+        }
+      }
+    }
+  }
+
+  .doctorReviewCard__review {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+    color: #2b2b2b;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: initial;
+    display: -webkit-box;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+  }
+}
+
+@include respond(desktop) {
+  .doctorReviewCard {
+    row-gap: 20px;
+    width: 360px;
+    min-width: 360px;
+    height: 240px;
+    padding: 17px 16px 16px 16px;
+
+    .doctorReviewCard__about {
+      column-gap: 17px;
+
+      .doctorReviewCard__aboutDetails {
+        .doctorReviewCard__aboutName {
+          font-size: 18px;
+          line-height: 27px;
+        }
+
+        .doctorReviewCard__aboutEdu {
+          font-size: 14px;
+          line-height: 21px;
+        }
+
+        .doctorReviewCard__aboutWork {
+          font-size: 14px;
+          line-height: 21px;
+        }
+      }
+    }
+
+    .doctorReviewCard__review {
+      font-size: 14px;
+      line-height: 21px;
+    }
+  }
+}

@@ -1,0 +1,86 @@
+.memberCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px 8px;
+  border-radius: 10px;
+  height: 132px;
+  width: 75px;
+  flex-shrink: 0;
+  position: relative;
+  /* overflow: visible !important; */
+  z-index: 1;
+}
+
+.memberCard__avatar {
+  background: #ffefe9;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.memberCard__name {
+  font-weight: 500;
+  font-size: 14px;
+  color: #000000;
+  display: inline-block;
+  width: 55px;
+  white-space: nowrap;
+  overflow: hidden !important;
+  text-overflow: ellipsis;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.memberCard__relation {
+  font-weight: 400;
+  font-size: 12px;
+  color: #707070;
+  display: inline-block;
+  width: 55px;
+  white-space: nowrap;
+  overflow: hidden !important;
+  text-overflow: ellipsis;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.memberCard__activeDownArrow {
+  position: absolute;
+  background: #659ac9;
+  bottom: 0;
+  left: 50%;
+  width: 22px;
+  height: 22px;
+  transform: translate(-50%, 30%) rotate(45deg);
+}
+
+@media (min-width: 720px) {
+  .memberCard {
+    height: 174px;
+    width: 99px;
+    padding: 15px 10px;
+    cursor: pointer;
+  }
+
+  .memberCard__avatar {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 12px;
+  }
+
+  .memberCard__name,
+  .memberCard__relation {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .memberCard__name{
+    width: 80px;
+  }
+}

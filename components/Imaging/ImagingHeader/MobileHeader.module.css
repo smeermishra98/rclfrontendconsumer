@@ -1,0 +1,73 @@
+.mobileheader {
+  display: contents;
+  width: 100%;
+  height: auto;
+  background: #fff;
+}
+
+.topheader {
+  padding: 1.8rem;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background: #fff;
+  /* outline: 1px solid; */
+  z-index: 1001;
+  border-bottom: 1px solid #ccc;
+  display: flex;
+  justify-content: space-between;
+}
+.leftSideHeader {
+  flex: 2;
+  display: flex;
+  /* border: 1px solid; */
+  align-items: center;
+}
+.iconContainer {
+  border: 1px solid gainsboro;
+  width: 41px;
+  overflow: hidden;
+  height: 40px;
+  position: relative;
+  background: #bab6b61c 0% 0% no-repeat padding-box;
+  opacity: 1;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.menuIcon {
+  font-size: 2.5rem !important;
+  color: gray;
+}
+.logoAnchor {
+  display: flex;
+  margin-left: 10px !important;
+}
+.logo {
+  width: 93px;
+  height: 36px;
+  margin-left: 10px;
+}
+.rightSideHeader {
+  display: flex;
+  font-size: 5rem;
+  justify-content: space-between;
+  align-items: center;
+  width: 26%;
+}
+.profileIcon {
+  font-size: 2.2rem;
+  color: gray;
+}
+.bottomHeader {
+  padding: 1.8rem;
+  font-size: 1.8rem;
+  flex-direction: column;
+  display: flex;
+  justify-content: space-between;
+  /* height: 93px; */
+  height: auto;
+  /* border: 1px solid; */
+  background: #fff;
+}

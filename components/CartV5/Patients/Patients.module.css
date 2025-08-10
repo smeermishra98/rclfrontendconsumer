@@ -1,0 +1,175 @@
+.head {
+  padding: 0 16px;
+  margin-bottom: 30px;
+}
+
+.head>h6 {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: #2F3032;
+}
+
+.head>p {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #2F3032;
+}
+
+.patientsCont {
+  display: flex;
+  flex-direction: column;
+  /* gap: 10px; */
+}
+
+.patientCard {
+  padding: 10px 0;
+  /* border-bottom: 1px solid #D9D9D9; */
+}
+
+/* .patientCard:last-child {
+  border-bottom: none;
+} */
+
+.patientDetailsCont {
+  display: flex;
+  align-items: center;
+  padding-left: 6px;
+  padding-right: 16px;
+  cursor: none;
+}
+
+.patientProgess {
+  flex-shrink: 0 !important;
+  color: #0E3F6C !important;
+  margin: 12px !important;
+}
+
+.patientDetailsCont>p {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  width: 100%;
+  text-transform: capitalize;
+  word-break: break-word;
+}
+
+.patientDetailsCont>em {
+  font-weight: 500;
+  font-size: 14px;
+  font-style: normal;
+  line-height: 21px;
+  flex-shrink: 0;
+  margin: 0 8px 0 40px;
+}
+
+.patientExpand {
+  flex-shrink: 0 !important;
+  /* margin-left: 40px !important; */
+  font-size: 3rem !important;
+  transition: transform var(--cart-patient-test-max-height-transition-duration) linear;
+}
+
+.testsCont {
+  padding: 0 7px 0 50px;
+  overflow: hidden;
+  transition: max-height var(--cart-patient-test-max-height-transition-duration) linear;
+  max-height: var(--cart-patient-test-max-height);
+}
+
+.test {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* border-bottom: 1px solid #D9D9D9; */
+  cursor: none;
+}
+
+.test:last-child {
+  /* border-bottom: none; */
+}
+
+.test>p {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #E00646;
+  word-break: break-word;
+}
+
+.divider {
+  height: 1px;
+  background: #d9d9d9;
+  width: calc(100% - 12px);
+  margin: 5px 0;
+}
+
+.addPatient {
+  height: 48px;
+  width: calc(100vw - 32px);
+  border: 1px solid #235B8E;
+  border-radius: 15px;
+  background: white;
+  margin: 0 16px;
+  color: #235B8E;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.shimmerCont {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+@media screen and (min-width:601px) {
+  .head {
+    padding: 0;
+  }
+
+  .head>h6 {
+    font-size: 21px;
+    line-height: 31px;
+  }
+
+  .head>p {
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .patientDetailsCont {
+    padding: 0;
+    cursor: pointer;
+  }
+
+  .patientDetailsCont>p {
+    font-size: 16px;
+    line-height: 23px;
+  }
+
+  .patientExpand {
+    font-size: 2.5rem !important;
+  }
+
+  .testsCont {
+    padding: 0 0 0 35px;
+  }
+
+  .test {
+    cursor: pointer;
+  }
+
+  .test>p {
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .testCheckbox {
+    padding-right: 5px !important;
+  }
+
+  .divider {
+    width: calc(100% - 5px);
+  }
+}

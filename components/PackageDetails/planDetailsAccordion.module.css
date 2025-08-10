@@ -1,0 +1,132 @@
+.accordionDiv {
+  transition: all 0.4s linear, ease-in-out;
+  width: 100%;
+  padding: 24px 20px;
+  background: #f5f5f5;
+  border-radius: 10px;
+}
+
+.topAccordion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.toolIMg {
+  width: 2.5rem;
+  margin-right: 2rem;
+}
+
+.AccordionHeading {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  color: #000000;
+  flex: 1;
+  padding-left: 0rem;
+  cursor: pointer;
+}
+
+.topAccordion > svg {
+  font-size: 3rem;
+  color: gray;
+  cursor: pointer;
+}
+
+.bottomAccrodion {
+  display: flex;
+  transition: all 0.3s ease-in-out;
+  align-items: center;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  color: #2b2b2b;
+  width: 75%;
+}
+
+.AccordionUL > li {
+  list-style-type: disc;
+  line-height: 3.5rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.AccordionUL {
+  transition: all 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+}
+
+.paramDetailName {
+  display: flex;
+  animation-name: paramDetailNamesOpen;
+  animation-timing-function: linear;
+  animation-duration: 0.25s;
+  will-change: auto;
+  color: #2b2b2b;
+}
+@keyframes paramDetailNamesOpen {
+  from {
+    max-height: 0;
+    overflow: hidden;
+  }
+  to {
+    max-height: 70vh;
+    overflow: unset;
+  }
+}
+
+@media (max-width: 780px) {
+  .AccordionUL > li {
+    transition: all 0.3s ease-in-out;
+    list-style-type: disc;
+    margin-left: 3rem;
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18px;
+    color: #2b2b2b;
+  }
+
+  .bottomAccrodion {
+    width: 100%;
+    margin: 1rem auto;
+    font-size: 14px;
+    line-height: 18px;
+  }
+
+  .accordionDiv {
+    background: #f6f6f6;
+    border-radius: 10px;
+    padding: 20px 17px;
+  }
+
+  .topAccordion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin: auto;
+  }
+
+  .AccordionHeading {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    color: #000000;
+  }
+}
+
+@media (max-width: 398px) {
+  .AccordionHeading2 {
+    font-size: 1.8rem !important;
+  }
+
+  .AccordionUL2 > li {
+    padding: 0 1.5rem;
+    font-size: 1.8rem;
+  }
+}

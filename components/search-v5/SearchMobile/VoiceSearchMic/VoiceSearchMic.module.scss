@@ -1,0 +1,67 @@
+.centre {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  outline: none;
+}
+.voiceSearchMic {
+  font-family: "fontello";
+  border-radius: 50%;
+  background: linear-gradient(225.9deg, #0e3f6c 0%, #235b8e 101.63%);
+  color: white;
+  height: 163px;
+  width: 163px;
+  box-shadow: 0px 10px 15px -3px rgba(0,0,0,0.1);
+
+  left: 50%;
+  top: 50%;
+  position: absolute;
+  margin: -81.5px 0 0 -81.5px;
+}
+.voiceSearchMic::before {
+  content: " ";
+  position: absolute;
+  left: -3px;
+  top: 0px;
+  border: 1px solid #ccc;
+  box-shadow: 0 0 1px #ccc;
+  border-radius: 50%;
+  height: 163px;
+  width: 163px;
+  opacity: 0;
+  z-index: -1;
+  animation: ping 1s ease-out; /* weird number to appear more random */
+  animation-iteration-count: infinite;
+}
+
+@keyframes ping {
+  0% {
+    transform: scale(0.1, 0.1);
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: scale(2.5, 2.5);
+    opacity: 0;
+  }
+}
+
+.voiceSearchMic::after {
+  display: block;
+  content: " ";
+  background: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/fa364ca0-629d-40ff-8f8d-794fc3219a7a.png")
+    no-repeat center;
+  background-size: 90%;
+  height: 1.5em;
+  width: 1em;
+  font-size: 73px;
+  line-height: 1em;
+  position: relative;
+  text-align: center;
+  left: 50%;
+  top: 50%;
+  margin: -52.75px 0 0 -35.5px;
+}

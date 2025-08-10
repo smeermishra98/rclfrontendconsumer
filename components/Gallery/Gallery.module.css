@@ -1,0 +1,42 @@
+.container {
+  width: 100%;
+  background: #fafafa;
+  height: auto;
+}
+.galleryHeading{
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-left: 2rem;
+  margin-top: 2rem;
+}
+.videoContainer {
+  margin: auto;
+  width: 1024px;
+  margin-top: 3rem;
+}
+.carouselContainer{
+  position: relative !important;
+}
+.iframeContainer {
+  padding: 0rem;
+  height: 24rem;
+  width: 90%;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.iframe {
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-width: 720px) {
+  .videoContainer {
+    margin: 1rem;
+    width: 96%;
+    margin-top: 0;
+  }
+  /* .videoContainer button {
+    display: none;
+  } */
+}

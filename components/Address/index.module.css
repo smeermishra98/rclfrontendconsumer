@@ -1,0 +1,140 @@
+.map > img {
+    width: 100%;
+  }
+  
+  .mapDress {
+    width: 100%;
+  }
+  
+  .addressForm {
+    width: 90%;
+    margin: auto;
+  }
+  .cityListAddress {
+    outline: 1px solid #e3e3e3;
+    display: flex;
+    flex-direction: column;
+    width: 733px;
+    height: 162px;
+    background: #fefefe;
+    margin: 1rem 0;
+    position: absolute;
+    top: 115px;
+    overflow-y: scroll;
+    margin-left: 2px;
+  }
+  .submitBtnAddress {
+    padding: 6px;
+    font-size: 20px;
+    font-weight: 500;
+    padding-inline: 3rem;
+    border: 1px solid rgb(220, 220, 220);
+    border-radius: 5px;
+    margin-top: 1rem;
+    background-color: #e71950;
+    color: white;
+  }
+ 
+  .addressModal {
+    overflow: hidden;
+    height: 330px;
+    width: 80% !important;
+  }
+  .addressModalCrossBtn {
+    width: 97.6% !important;
+    margin-top: -5px;
+  }
+  .pac-container {
+    background-color: #fff;
+    position: absolute !important;
+    z-index: 8889998;
+    border-radius: 2px;
+    border-top: 1px solid #d9d9d9;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 2px 6px rgb(0 0 0 / 30%);
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+  .uppperDiv {
+    background: #f5f5f5;
+    padding: 2rem;
+  }
+  .location__map {
+    font-size: 2.2rem;
+    color: #3f51b5;
+    margin: 1rem 0px;
+  }
+  
+  .location__map input {
+    background: #ffffff 0% 0% no-repeat padding-box;
+    border: 1px solid #e3e3e3;
+    opacity: 1;
+    width: 100%;
+    font-size: 2rem;
+    font-family: "Jost";
+    padding: 12px;
+  }
+  
+  .addressForm > button {
+    width: 100%;
+    /* height: 80px; */
+    background: var(--unnamed-color-e5184e) 0% 0% no-repeat padding-box;
+    background: #e5184e 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 6px #00000029;
+    opacity: 1;
+    width: 100%;
+    color: #fff;
+    border: none;
+    font-size: 2.1rem;
+    margin: 2rem 0;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: "Jost";
+    padding: 2rem;
+  }
+  
+  .addressForm > button:hover {
+    background: #c41644 0% 0% no-repeat padding-box;
+  }
+  
+  .float__icon {
+    position: absolute;
+    font-size: 3.5rem;
+    display: flex;
+    /* border: 1px solid; */
+    justify-content: flex-end;
+    width: 100%;
+    z-index: 72;
+  }
+  .float__icon > svg {
+    background: #e91e63;
+    border-radius: 28px;
+    margin: 12px;
+  }
+  
+  .Map__form {
+    margin-top: 3rem;
+  }
+  @media (max-width: 1025px) {
+    .cityListAddress {
+      top: 100px;
+      width: 744px;
+    }
+    .addressModal {
+      overflow: hidden;
+      height: 284px;
+    }
+  }
+  @media (max-width: 720px) {
+    .cityListLPAddress {
+      height: 100%;
+      margin-bottom: 0.2rem;
+    }
+    .cityListAddress {
+      width: 80vw;
+    }
+    .location__map input {
+      width: 81vw;
+    }
+  }
+  

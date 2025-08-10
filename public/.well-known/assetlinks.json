@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.redcliffelabs",
+      "sha256_cert_fingerprints": [
+        "0C:15:68:2C:8F:02:D6:1B:7E:03:6B:4C:AD:1F:78:C1:EA:0D:C3:27:4F:F9:A0:DA:2A:A3:F6:A2:55:52:D6:BB"
+      ]
+    }
+  }
+]

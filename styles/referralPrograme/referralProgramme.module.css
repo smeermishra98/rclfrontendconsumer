@@ -1,0 +1,420 @@
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap");
+
+.referral__programme__container {
+  /* display: flex;
+  flex-direction: column;
+  height: 100%; */
+
+  background-color: #fff;
+  min-height: 100vh;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.referral__programme__header {
+  height: 58px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  flex: 1;
+  padding: 0 0 0 20px;
+  box-shadow: 0 3px 6px #00000029;
+}
+
+.referral__programme__header > p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 29px;
+
+  color: #030303;
+}
+
+.referral__programme__header > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.points__earned__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  border-bottom: 1px solid #c7c7c7;
+}
+
+.points__earned__mono__div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 0 18px 0;
+  gap: 8px;
+}
+
+.points__earned__mono__div__details {
+  display: flex;
+  flex-direction: column;
+}
+
+.points__earned__mono__div__details > h4 {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 20px;
+
+  color: #2b2b2b;
+}
+
+.points__earned__mono__div__details > a {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+
+  color: #2b2b2b;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.referral__gif__wrapper {
+  width: 90%;
+  height: 200px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  margin: 20px auto 0 auto;
+  overflow: hidden;
+}
+
+.referral__coupons__container {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  margin: 20px auto;
+}
+
+.referral__coupons__container > h4 {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 23px;
+
+  color: #2b2b2b;
+}
+
+.referral__coupons__container > p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+
+  color: #2b2b2b;
+  margin: 0 0 25px 0;
+}
+
+.referral__coupons__mono__booking__wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 0 20px 0;
+}
+
+.referral__coupon__card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.referral__coupon__card__head__mono__block {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.referral__coupon__card__head__mono__block > span {
+  color: #707070;
+  font-size: 14px;
+}
+
+.referral__coupon__card__head__mono__block > p {
+  color: #2b2b2b;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.referral__expiry__date {
+  font-size: 12px;
+  color: #e00646;
+  font-weight: 500;
+}
+
+.referral__coupons__scroll__div {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: scroll;
+  gap: 12px;
+  height: 100%;
+  overflow-y: hidden;
+}
+
+.referral__coupons__scroll__div::-webkit-scrollbar {
+  display: none;
+}
+
+.referral__coupon__card {
+  width: 298px;
+  height: 130px;
+  background: linear-gradient(224.97deg, #0e3f6c 2.25%, #266096 99.4%);
+  margin: 0px 0 0 0;
+  border-radius: 10px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 23px;
+
+  position: relative;
+  z-index: 1;
+  border: 0.5px solid #fff;
+}
+
+.card__side__dot__one {
+  position: absolute;
+  left: -10px;
+  /* top: 50%; */
+  height: 20px;
+  width: 20px;
+  background-color: #fff;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+.card__side__dot__two {
+  position: absolute;
+  right: -10px;
+  /* top: 50%; */
+  height: 20px;
+  width: 20px;
+  background-color: #fff;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+.referral__coupon__card > h3 {
+  font-family: "Dancing Script", cursive;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 29px;
+  color: #ffffff;
+  font-weight: 300;
+  margin: 0 0 10px 0;
+}
+
+.referral__coupon__share__details {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  margin: 0 0 12px 0;
+}
+
+.referral__coupon__number {
+  border: 2px solid #fff;
+  border-style: dashed;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 210px;
+  height: 37px;
+  background: rgba(217, 217, 217, 0.2);
+  gap: 12px;
+}
+
+.referral__coupon__number > p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 29px;
+  /* identical to box height */
+
+  color: #ffffff;
+}
+
+.referral__share__wa {
+  height: 36px;
+  width: 36px;
+  background-color: #fff;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.referral__coupon__card > span {
+  text-align: right;
+  width: 100%;
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 8px;
+  line-height: 12px;
+  /* identical to box height */
+
+  color: #a7a7a7 !important;
+  width: 50px;
+  align-self: flex-end;
+}
+
+.referral__used__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 10px;
+  z-index: 5;
+  background-color: rgba(255, 255, 255, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.referral__instructions {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin: 10px 0 40px 0;
+}
+
+.mono_instruction {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  width: 90%;
+  margin: 0 auto;
+  height: 100%;
+}
+
+.instruction__image {
+  background-color: #f6f6f6;
+  height: 32px;
+  width: 32px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.instruction__text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.instruction__text > h4 {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #2b2b2b;
+}
+
+.instruction__text > p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+  color: #2b2b2b;
+}
+
+.clipboard__copy__toast {
+  max-width: 480px;
+  height: 48px;
+  width: 90%;
+  margin: 0 auto;
+  background-color: #31ccb0;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  z-index: 10;
+  position: fixed;
+  bottom: 10px;
+  right: 5%;
+  left: 5%;
+  animation: shake linear 0.5s;
+}
+
+@keyframes shake {
+  0% {
+    transform: rotate(5deg);
+  }
+
+  20% {
+    transform: rotate(0deg);
+  }
+  40% {
+    transform: rotate(5deg);
+  }
+  60% {
+    transform: rotate(0deg);
+  }
+  80% {
+    transform: rotate(5deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.referral__login__button__wrapper {
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.referral__login__button__wrapper > p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #2b2b2b;
+}
+
+.referral__login__button__wrapper > button {
+  background-color: #e00646;
+  border-radius: 4px;
+  padding: 1rem 2rem;
+  border: none;
+  font: normal normal 600 14px/20px Jost;
+  color: #fff;
+  min-width: 8rem;
+}

@@ -1,0 +1,37 @@
+.qualityAssure {
+  border: 1px solid #f5f5f5;
+  border-radius: 10px;
+  padding: 9px 13px;
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  column-gap: 14px;
+}
+
+.qualityAssure__logo {
+  min-width: 64px;
+  height: 64px;
+}
+
+.qualityAssure__desp {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #2b2b2b;
+  width: auto;
+}
+
+.qualityAssure__desp__bold {
+  font-weight: 600;
+}
+
+/* Screen Above 768px */
+@media (min-width: 768px) {
+  .qualityAssure {
+    display: none;
+  }
+}

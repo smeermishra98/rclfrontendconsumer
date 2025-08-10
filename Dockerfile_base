@@ -1,0 +1,7 @@
+# docker build --platform linux/amd64  -t rcl_revamp:2.0 . -f Dockerfile_base
+# docker tag rcl_revamp:2.0 rclbipul/rcl_revamp:2.0
+# docker push rcl_revamp:2.0
+FROM node:18.16.0 as dependencies
+WORKDIR /my-project
+COPY package.json yarn.lock ./
+RUN yarn install --frozen-lockfilegit pul

@@ -1,0 +1,64 @@
+.cancel{
+    display: flex;
+    position: absolute;
+    align-items: center;
+    top: 0.4rem;
+    right: 0.4rem;
+    cursor: pointer;
+}
+.alertBox{
+    
+    width: 100%;
+    margin: auto;
+    height: 100%;
+}
+.cancel > svg{
+    font-size: 3rem;
+}
+.nextButton {
+    width: 9rem;
+    height: 50px;
+    background: #E5184E 0% 0% no-repeat padding-box;
+    border-radius: 5px;
+    opacity: 1;
+    font-size: 2rem;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    font-family: "jost";
+    margin: 1rem 0;
+}
+
+.primaryButton {
+    width: 9rem;
+    height: 50px;
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    border: 0.5px solid #E5184E;
+    border-radius: 5px;
+    opacity: 1;
+    cursor: pointer;
+    color: #E5184E;
+    font-size: 2rem;
+    font-family: "jost";
+    margin: 1rem 0;
+}
+.para1{
+    font-size: 2.5rem;
+    color: #000;
+    font-family: "jost";
+    font-weight: 600;
+}
+
+.para2{
+    font-size: 1.8rem;
+    color: #707070;
+    font-family: "jost";
+    font-weight: 400;  
+}
+
+.btnDiv{
+    width: 62%;
+    
+    display: flex;
+    justify-content: space-around;
+}

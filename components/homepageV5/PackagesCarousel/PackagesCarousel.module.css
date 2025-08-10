@@ -1,0 +1,356 @@
+.head {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: #0e3f6c;
+  margin-left: 16px;
+}
+
+.carouselContainer {
+  margin-top: 20px;
+  display: flex;
+  width: 100vw;
+  overflow: scroll;
+  gap: 10px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.carouselContainer::-webkit-scrollbar {
+  display: none;
+}
+
+.packageCard {
+  font-family: "Poppins";
+  border: 1px solid #d9d9d9;
+  border-radius: 15px;
+  padding: 0;
+  width: 90vw;
+  flex-shrink: 0;
+  scroll-snap-align: center;
+  background: white;
+  height: 187px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.carouselContainer > .packageCard:first-child {
+  margin-left: 16px;
+}
+
+.carouselContainer > .packageCard:nth-last-child(2) {
+  margin-right: 16px;
+}
+
+/* div.packageCard:nth-last-of-type(2) {
+  margin-right: 16px;
+} */
+
+/* div.packageCard:last-of-type {
+  margin-right: 16px;
+} */
+
+.packageCardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  /* gap: 30px; */
+  gap: 10px;
+  padding: 16px 16px 10px 16px;
+  border-radius: 15px 15px 0px 0px;
+  border: 1px solid #f5f5f5;
+  height: 70px;
+}
+
+.packageNameWrapper {
+  display: flex;
+  gap: 2px;
+  max-width: 180px;
+}
+
+.packageName {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 21px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  word-wrap: break-word;
+  color: var(--font-secondary-color);
+}
+
+.packageNameWrapper > svg {
+  font-size: 2.5rem;
+  /* align-self: flex-end; */
+  /* margin-bottom: 2px; */
+  flex-shrink: 0;
+}
+
+.packageCardTopLeft {
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 15px;
+  color: #9d9fa1;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.packageCardTopLeft > p:first-child > span {
+  background: linear-gradient(223.23deg, #ffffff -39.74%, #dbf5f9 94.44%);
+  border-radius: 5px;
+  padding: 3px;
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 15px;
+  color: #000000;
+}
+
+.packageCardTopLeft > p:last-child {
+  margin-top: 10px;
+}
+
+.packageCardTopLeft > p:last-child > span {
+  background: #f5f5f5;
+  border-radius: 5px;
+  padding: 3px;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 15px;
+  color: #000000;
+}
+
+.packageCardMid {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #2f3032;
+  padding: 10px 16px 0 16px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  word-wrap: break-word;
+  height: 45px;
+}
+
+.packageCardBottom {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  background: linear-gradient(
+    223.23deg,
+    rgba(255, 255, 255, 0.5) -39.74%,
+    rgba(249, 224, 219, 0.5) 94.44%
+  );
+  border-radius: 0px 0px 15px 15px;
+  justify-content: space-between;
+}
+
+.packageCardBottom > div {
+  display: flex;
+  align-items: center;
+}
+
+.packagePrice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.packagePrice__offerPrice {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 20px;
+  color: #2f3032;
+}
+
+.packagePrice__mainPrice {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 16px;
+  text-decoration: line-through;
+  color: #c7c7c7;
+}
+
+.horizontalLine {
+  border: none;
+  border-left: 1px solid #9d9fa1;
+  margin: 0 12px;
+  height: 30px;
+}
+
+.packageRedcash {
+  font-size: 10px;
+  line-height: 14px;
+  color: #2f3032;
+  display: flex;
+  flex-direction: column;
+}
+
+.packageRedcash > span:first-child {
+  font-weight: 700;
+}
+
+.packageRedcash > span:last-child {
+  font-weight: 500;
+}
+
+.bookButton {
+  background: #e00646;
+  border-radius: 15px;
+  font-family: "Poppins";
+  font-weight: 600;
+  font-size: 14px;
+  color: white;
+  border: none;
+  width: 110px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carouselDotsContainer {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+}
+
+.carouselDots {
+  height: 6px;
+  width: 6px;
+  border-radius: 50%;
+  background: #d9d9d9;
+}
+
+@media screen and (min-width: 601px) {
+  .head {
+    font-size: 24px;
+    line-height: 36px;
+    color: #0e3f6c;
+    margin-left: 0px;
+    margin-bottom: 24px;
+  }
+
+  .carouselContainer {
+    width: 100%;
+    display: block;
+    overflow: auto;
+  }
+
+  .carouselContainer .packageCard:first-of-type {
+    margin-left: unset !important;
+    background: white;
+  }
+
+  .carouselContainer .packageCard:nth-last-child(2) {
+    margin-right: unset !important;
+  }
+
+  .carouselContainer > div > ul > li {
+    /* min-width: 410px; */
+  }
+
+  .carouselContainer > div > ul > li :last-child {
+    min-width: unset;
+  }
+
+  .packageCard {
+    /* width: 386px; */
+    width: 368px;
+    height: 240px;
+  }
+
+  .packageCardTop {
+    height: 90px;
+    padding: 16px 20px;
+  }
+
+  .packageCardMid {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    height: 60px;
+    cursor: pointer;
+  }
+
+  .packageCardBottom {
+    padding: 14px 20px;
+  }
+
+  .packageNameWrapper {
+    cursor: pointer;
+    max-width: 220px;
+  }
+
+  .packageName {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .packageNameWrapper > svg {
+    font-size: 2rem;
+    margin-top: 2px;
+  }
+
+  .packageCardTopLeft {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 21px;
+    margin-top: 2px;
+  }
+
+  .packageCardTopLeft > p:first-child > span {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 21px;
+    padding: 4px;
+  }
+
+  .packageCardTopLeft > p:last-child > span {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 21px;
+    padding: 4px;
+  }
+
+  .packagePrice__offerPrice {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  .packagePrice__mainPrice {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .horizontalLine {
+    height: 50px;
+  }
+
+  .packageRedcash {
+    font-size: 14px;
+    line-height: 14px;
+  }
+
+  .packageRedcash > span:last-child {
+    margin-top: 5px;
+  }
+
+  .bookButton {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 27px;
+    cursor: pointer;
+    width: 122px;
+    height: 40px;
+  }
+}

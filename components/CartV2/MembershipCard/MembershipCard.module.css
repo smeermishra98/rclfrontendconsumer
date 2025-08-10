@@ -1,0 +1,415 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+.membership__card__container {
+  border: 1px solid #fde6bc;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  width: 100%;
+  margin: 0 auto 25px auto;
+  margin-bottom: 25px;
+  padding-top: 16px;
+}
+
+.membership__card__offerDetails {
+  padding: 16px;
+}
+
+.membership__card__priceHead {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  column-gap: 10px;
+  padding-bottom: 12px;
+  border-bottom: 0.5px dashed rgba(167, 167, 167, 0.3);
+}
+
+.membership__card__priceHeadText {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 21px;
+  color: #2b2b2b;
+}
+
+.membership__card__priceHeadText__aqua {
+  color: #31ccb0;
+}
+
+.membership__card__offerDetails__body {
+  margin: 12px 0 0 0;
+  display: flex;
+  flex-direction: column;
+  row-gap: 12px;
+}
+
+.membership__card__offerDetails__heading {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 18px;
+  color: #2f3032;
+}
+
+.membership__card__offerDetails__para {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #9d9fa1;
+}
+
+.membership__card__upper__deck {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  border-bottom: 1px dashed #a7a7a7;
+  padding: 0 0 0 14px;
+}
+
+.membership__right__section {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 12px;
+}
+
+.membership__right__section > h5 {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+  color: #2b2b2b;
+}
+
+.membership__right__section > p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 14px;
+  color: #000000;
+}
+
+.membership__card__lower__deck {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 5px;
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 10px 0;
+  color: #659ac9;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.membership__purchase__container {
+  border: 1px solid #fde6bc;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  width: 100%;
+  margin: 0 auto;
+  padding: 16px 0;
+  margin-bottom: 25px;
+}
+
+.membership__purchase__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px 14px;
+  border-bottom: 1px #a7a7a7 dashed;
+}
+
+.membership__purchase__icon__savings {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.membership__purchase__icon {
+  font-size: 4.6rem;
+}
+
+.membership__purchase__savings {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  color: #2b2b2b;
+}
+
+.membership__purchase__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 26px 0;
+}
+
+.membership__purchase__plan {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.membership__purchase__period {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  color: #2b2b2b;
+}
+
+.membership__purchase__benifits {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 17px;
+  color: #659ac9;
+
+  display: flex;
+  gap: 2px;
+  cursor: pointer;
+}
+
+.membership__purchase__forward_icon {
+  font-size: 1.8rem;
+}
+
+.membership__purchase__amounts {
+  display: flex;
+  flex-direction: column;
+}
+
+.membership__purchase__actual__amount {
+  font-family: "Bebas Neue";
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 16px;
+  text-decoration-line: line-through;
+  color: #a2a2a2;
+  text-align: end;
+}
+
+.membership__purchase__offer__amount {
+  font-family: "Bebas Neue";
+  font-weight: 400;
+  font-size: 18px;
+  color: #2e2e2e;
+  text-align: end;
+}
+
+
+.membership__card__footer {
+  background: linear-gradient(
+    137.13deg,
+    #ffffff 33.15%,
+    #fde6bc 84.52%,
+    #fde6bc 111.47%
+  );
+  border-top: 1px solid #fde6bc;
+  border-radius: 0px 0px 5px 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 13px 16px;
+}
+
+.membership__card__footer__text {
+  display: flex;
+  column-gap: 5px;
+  align-items: center;
+}
+
+.membership__card__footer__duration {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 18px;
+  color: #2b2b2b;
+}
+
+.membership__card__footer__offerPrice {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 21px;
+  color: #2b2b2b;
+}
+
+.membership__card__footer__mainPrice {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 18px;
+  text-decoration-line: line-through;
+  color: #9d9fa1;
+}
+
+.membership__card__footer__button {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 21px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #e00646;
+  border: 1px solid #E00646;
+  border-radius: 15px;
+  height: 42px;
+  padding: 0 23px;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .membership__card__container {
+    padding-top: 0;
+    border: 1px solid #fde6bc;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    width: 90%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+  }
+
+  .membership__card__offerDetails {
+    padding: 16px;
+  }
+
+  .membership__card__priceHead {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    column-gap: 10px;
+    padding-bottom: 12px;
+    border-bottom: 0.5px dashed rgba(167, 167, 167, 0.3);
+  }
+
+  .membership__card__priceHeadText {
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 21px;
+    color: #2b2b2b;
+  }
+
+  .membership__card__priceHeadText__aqua {
+    color: #31ccb0;
+  }
+
+  .membership__card__offerDetails__body {
+    margin: 12px 0 0 0;
+    display: flex;
+    flex-direction: column;
+    row-gap: 12px;
+  }
+
+  .membership__card__offerDetails__heading {
+    font-size: 12px;
+  }
+
+  .membership__card__offerDetails__para {
+    font-size: 10px;
+  }
+
+  .membership__card__upper__deck {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+    border-bottom: 1px dashed #a7a7a7;
+    padding: 0 0 0 14px;
+  }
+
+  .membership__right__section {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 12px;
+  }
+
+  .membership__right__section > h5 {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 23px;
+    color: #2b2b2b;
+  }
+
+  .membership__right__section > p {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 110%;
+    color: #000000;
+  }
+
+  .membership__card__lower__deck {
+    gap: 9px;
+    color: #659ac9;
+    font-size: 12px;
+    line-height: 18px;
+    cursor: none;
+    padding: 0;
+    border-radius: 7px;
+  }
+
+  .membership__card__lower__deck__icon {
+    font-size: 18px;
+  }
+
+  .membership__purchase__container {
+    border-radius: 10px;
+    width: 90vw;
+    margin-bottom: 20px;
+  }
+
+  .membership__purchase__benifits {
+    cursor: none;
+  }
+
+  .membership__card__footer {
+    border-radius: 0px 0px 10px 10px;
+  }
+
+  .membership__card__footer__text {
+    column-gap: 3px;
+  }
+
+  .membership__card__footer__duration {
+    font-size: 12px;
+  }
+
+  .membership__card__footer__offerPrice {
+    font-size: 14px;
+  }
+
+  .membership__card__footer__mainPrice {
+    font-size: 12px;
+  }
+
+  .membership__card__footer__button {
+    font-size: 14px;
+    height: 36px;
+  }
+}

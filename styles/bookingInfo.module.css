@@ -1,0 +1,32 @@
+.successView{
+   display: flex;
+   /* margin-top: 10rem; */
+   /* margin: 15rem 2rem; */
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+ min-height: 80vh;
+    
+    
+ }
+ 
+  .successView  .successViewText > h1{ 
+    padding: 2rem;
+     color: green;
+     font-family: 'Poppins';
+     font-weight: 500;
+     text-align: left;
+     font-size: 4rem;
+     justify-content:center;
+  }
+ 
+  .successView > button{
+    padding: 2rem;
+    display: flex;
+  }
+ 
+  @media (max-width :780px) {
+     .success > h1{ 
+         font-size: 3rem;
+     }
+  }

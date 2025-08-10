@@ -1,0 +1,115 @@
+.member__section__container {
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  /* gap: 26px; */
+  margin-bottom: 20px;
+  min-height: calc(100vh - 56px);
+}
+
+.member__section__member__card__wrap {
+  border: 1px solid #d9d9d9;
+  padding: 24px;
+  border-radius: 15px;
+}
+
+.member__section__container > h4 {
+  font-style: normal;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 36px;
+  color: #2b2b2b;
+  margin: 0 0 20px 0;
+}
+
+.member__section__member__card__wrap > button {
+  width: 100%;
+  margin: 23px auto;
+  /* background: #ffffff; */
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  color: #fff;
+
+  /* Blue Gradient */
+
+  background: linear-gradient(225.9deg, #0e3f6c 0%, #235b8e 101.63%);
+  border: none;
+
+  height: 48px;
+}
+
+.merge__linking {
+  text-align: center;
+}
+
+.merge__linking > p {
+  font-size: 14px;
+  color: #2f3032;
+  margin: 24px 0 0 0;
+}
+
+.merge__linking > p > span {
+  color: #0e3f6c;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.empty__wrapper {
+  min-height: 40vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.empty__wrapper > p {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  color: #2e2e2e;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  min-height: 500px;
+}
+
+@media screen and (max-width: 768px) {
+  .member__section__container {
+    margin-top: 60px;
+  }
+
+  .member__section__container > h4 {
+    display: none;
+  }
+
+  .member__section__member__card__wrap {
+    padding: unset;
+    border: 0px;
+  }
+
+  .merge__linking > p {
+    font-size: 12px;
+    color: #2f3032;
+    margin: 0px 0 0 0;
+  }
+
+  .loading {
+    min-height: 80vh;
+  }
+}

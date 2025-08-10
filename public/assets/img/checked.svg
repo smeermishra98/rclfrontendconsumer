@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+  <g id="checked_2_" data-name="checked (2)" transform="translate(-0.086 -0.236)">
+    <circle id="Ellipse_536" data-name="Ellipse 536" cx="11" cy="11" r="11" transform="translate(0.086 0.236)" fill="#32ba7c"/>
+    <path id="Path_19337" data-name="Path 19337" d="M188.8,161.333l5.634,5.634a10.95,10.95,0,0,0,8.123-10.577v-.311L198.133,152Z" transform="translate(-180.642 -145.432)" fill="#0aa06e"/>
+    <g id="Group_10047" data-name="Group 10047" transform="translate(3.681 5.41)">
+      <path id="Path_19338" data-name="Path 19338" d="M92.753,204.387a1.294,1.294,0,0,1,0,1.8l-1,1a1.294,1.294,0,0,1-1.8,0l-4.39-4.424a1.294,1.294,0,0,1,0-1.8l1-1a1.294,1.294,0,0,1,1.8,0Z" transform="translate(-85.2 -196.385)" fill="#fff"/>
+      <path id="Path_19339" data-name="Path 19339" d="M172.367,125.563a1.294,1.294,0,0,1,1.8,0l1,1a1.294,1.294,0,0,1,0,1.8l-7.6,7.57a1.294,1.294,0,0,1-1.8,0l-1-1a1.294,1.294,0,0,1,0-1.8Z" transform="translate(-160.978 -125.2)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

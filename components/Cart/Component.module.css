@@ -1,0 +1,70 @@
+.Download_div {
+  border: 1px solid #d9edff;
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  border-radius: 5px;
+  background: #ecf6ff;
+  color: #659ac9;
+}
+
+.Download_div > h2,
+.addMoreDiv > h3 {
+  color: #659ac9 !important;
+}
+
+.addMoreDiv {
+  border: 1px solid gainsboro;
+  display: flex;
+  padding: rem;
+  align-items: center;
+  justify-content: space-between;
+  height: 5rem;
+  font-size: 3rem;
+  border-radius: 5px;
+  color: #659ac9;
+  padding-right: 1rem;
+}
+
+.card_table {
+  width: 100%;
+  font-size: 1.8rem;
+  background: var(--unnamed-color-ffffff) 0 0 no-repeat padding-box;
+  background: #fff 0 0 no-repeat padding-box;
+  border: 0.5px solid #e6e7e8;
+  opacity: 1;
+  display: flex;
+  border-radius: 5px;
+  flex-direction: column;
+  margin: 1rem 0;
+}
+
+.card_top {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  justify-content: space-between;
+}
+
+.card_content {
+  border: 1px solid gainsboro;
+  border-left: 0;
+  border-right: 0;
+  padding: 1rem 2rem;
+}
+
+
+.card_footer{
+    display: flex;
+    /* border: 1px solid; */
+    width: 36rem;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+@media (max-width:780px){
+  .card_footer{
+    width: 100%;
+}
+}

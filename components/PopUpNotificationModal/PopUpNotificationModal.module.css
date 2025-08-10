@@ -1,0 +1,346 @@
+.popUpModal {
+  padding: 0 !important;
+  width: auto !important;
+  border-radius: 10px;
+  width: 32rem !important;
+  height: 30rem;
+}
+
+.popUpContainer {
+  
+  background: #ffffff;
+    /* height: auto; */
+    height: auto;
+    border-radius: 10px;
+   
+}
+
+.upperDiv {
+  width: 100%;
+  height: auto;
+  border-radius: 10px 10px 0 0;
+}
+
+.logoImg {
+  height: auto;
+    width: 7rem;
+    padding: 1rem;
+}
+
+.divImg{
+  position: absolute;
+  top: 0;
+  width: 100%;
+   
+}
+.para {
+  text-align: center;
+  font-size: 1.4rem;
+  line-height: 1.6rem;
+  color: white;
+  font-weight: 500;
+}
+
+.closeIcon {
+  font-size: 1.4rem;
+    cursor: pointer;
+    position: absolute;
+    right: 1.1rem;
+    top: 1rem;
+}
+
+.lowerDiv {
+  width: 90%;
+  margin-top: 1rem;
+  margin: 1rem auto;
+
+}
+
+.lowerDivCards {
+  display: flex;
+    justify-content: center;
+    align-items: center;
+    -moz-column-gap: 5.5rem;
+    column-gap: 1.5rem;
+}
+
+.lowerDivCard {
+  width: 11rem;
+  height: 9rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  border: 1px solid #2e2e2e;
+  border-radius: 10px;
+  row-gap: 0.4rem;
+
+}
+
+.lowerDivCardIcon {
+  font-size: 2rem;
+  /* border: 1px solid; */
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lowerDivCardHeading {
+  font-weight: 600;
+  font-size: .9rem;
+  line-height: 2rem;
+  color: #0e3f6c;
+}
+
+.lowerDivCardPara {
+  font-size: 1rem;
+  color: #0e3f6c;
+  text-align: center;
+  font-weight: 500;
+  padding: 0 1rem;
+}
+
+.lowerDivBookTests {
+  margin-top: 2rem;
+  margin-bottom: 0;
+  font-weight: 600;
+  font-size: 1.6rem;
+  color: #0e3f6c;
+  text-align: center;
+}
+
+.lowerDivCall {
+  color: #ffffff;
+  background: #e5184e;
+  margin: 0.7rem auto 0;
+  display: table;
+  padding: 0.7rem 1.8rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 500;
+  outline: none;
+}
+.lowerDiv>.popup_call{
+  color: white;
+}
+
+@media (max-width: 480px) {
+  .popUpModal {
+     
+    width: 90% !important;
+    
+  }
+.para{
+  line-height: 2rem;
+  font-size: 1.7rem;
+}
+  .lowerDivCardIcon{
+    height: 4rem;
+    width: 2rem;
+  }
+  .lowerDivCardHeading{
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 1rem;
+    color: #0e3f6c;
+  }
+  .popUpContainer {
+    
+    height: 30rem;
+  }
+
+  .lowerDivCardPara{
+    font-size: 12px;
+    color: #0e3f6c;
+    text-align: center;
+    font-weight: 500;
+    /* border: 1px solid; */
+    height: 0 5px;
+    height: 3rem;
+    padding: 0 6px;
+  }
+
+  .upperDivChild{
+    height: 11rem;
+  }
+  .upperDivChild > img {
+   
+    height: 100%;
+  }
+  .lowerDivCards {
+    justify-content: space-around;
+    column-gap: unset;
+  }
+  .lowerDivCard {
+    width: calc(6rem - -6px);
+    height: auto;
+  }
+
+  .logoImg{
+    height: auto;
+    width: 6rem;
+    padding: 1rem;
+  }
+  .divImg{
+    
+    font-size: 1.7rem;
+    line-height: 2.6rem;
+    color: white;
+    /* border: 1px solid; */
+    font-weight: 500;
+  }
+  .closeIcon{
+    font-size: 1.4rem;
+    cursor: pointer;
+    position: absolute;
+    right: 2.1rem;
+    top: 1rem;
+  }
+  .lowerDiv{
+    width: 100%;
+    margin-top: 1rem;
+    margin: 1rem auto;
+  }
+}
+
+/* .popup_container > .popup_sec2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 4rem 6rem;
+}
+
+.popup_sec2 > .popup_sec2Cards {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.popup_sec2Cards > .popup_sec2Card {
+  border: 1px solid #2e2e2e;
+  border-radius: 10px;
+  padding: 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.popup_sec2Card > .sec2card_Heading {
+  color: #0e3f6c;
+  font-size: 2.4rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 0rem;
+}
+
+.popup_sec2Card > .sec2card_Para {
+  color: #0e3f6c;
+  font-size: 1.9rem;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 0rem;
+  line-height: 1.2;
+}
+
+.popup_sec2 > .popup_sec2Btn {
+  margin-top: 2rem;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.popup_sec2 > .popup_sec2Btn > p {
+  font-size: 1.9rem;
+  font-weight: 500;
+  color: #0e3f6c;
+}
+
+.popup_sec2 > .popup_sec2Btn > a {
+  background-color: #e5184e;
+  padding: 8px 22px;
+  border-radius: 10px;
+  font-size: 2.4rem;
+  font-weight: 500;
+  border: none;
+  user-select: none;
+}
+
+@media (max-width: 620px) {
+  .popup_container > .popup_sec2 {
+    padding: 4rem;
+  }
+
+  .popup_sec2Cards > .popup_sec2Card {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 620px) {
+  .popup_container > .popup_sec2 {
+    padding: 4rem 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .popup_sec1 > .popup_sec1Logo > img {
+    width: 60px;
+    height: auto;
+  }
+
+  .popup_sec1 > .popup_sec1Text > p {
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.4;
+  }
+
+  .popup_container > .popup_sec2 {
+    padding: 3rem;
+  }
+
+  .popup_sec2Cards > .popup_sec2Card {
+    padding: 1rem;
+  }
+
+  .popup_sec2Cards > .popup_sec2Card > img {
+    width: 25px;
+    height: auto;
+  }
+
+  .popup_sec2Card > .sec2card_Heading {
+    font-size: 2rem;
+  }
+
+  .popup_sec2Card > .sec2card_Para {
+    font-size: 1.5rem;
+  }
+
+  .popup_sec2 > .popup_sec2Btn > p {
+    font-size: 2.4rem;
+  }
+
+  .popup_sec2 > .popup_sec2Btn > a {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 390px) {
+  .popup_container > .popup_sec2 {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 340px) {
+  .popup_container > .popup_sec2 {
+    padding: 2rem 1rem;
+  }
+
+  .popup_sec2Cards > .popup_sec2Card {
+    padding: 0.5rem;
+  }
+} */

@@ -1,0 +1,247 @@
+.addEditAddressCont {
+  width: 90%;
+  margin: 0 auto 20px;
+  padding: 20px 16px;
+  background: white;
+  border-radius: 10px;
+}
+
+.hr {
+  width: 8rem;
+  border: solid #a7a7a7;
+  margin: auto;
+  border-radius: 10px;
+  border-width: 3px 3px 0;
+  margin-top: -10px;
+  margin-bottom: 20px;
+}
+
+.addEditAddressHead {
+  display: flex;
+  align-items: flex-start;
+}
+
+.addEditAddressHead>svg {
+  font-size: 2.5rem;
+  margin-right: 4px;
+  margin-left: -7px;
+}
+
+.addEditAddressHead>h5 {
+  font-family: 'Jost';
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 23px;
+}
+
+.addEditAddressSubHead {
+  font-family: 'Jost';
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 19px;
+  color: #707070;
+}
+
+.addEditAddressForm {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+  position: relative;
+}
+
+.addEditAddressForm>div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.addEditAddressForm>div>span {
+  font-family: 'Jost';
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 17px;
+}
+
+.addEditAddressForm>div>input {
+  background: #F6F6F6;
+  border-radius: 10px;
+  border: none;
+  height: 48px;
+  padding: 10px 16px;
+  /* color: grey; */
+  color: #2e2e2e;
+  border: 1px solid #F6F6F6;
+}
+
+.addEditAddressForm>div:nth-child(2) {
+  margin-top: 52px;
+}
+
+.addEditAddressForm>button {
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #E00646;
+  font-family: 'Jost';
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 23px;
+  color: #FFFFFF;
+  border: 2px solid #E00646;
+}
+
+.addEditAddressForm input:disabled,
+.addEditAddressForm input:read-only {
+  /* opacity: 0.7; */
+  color: grey;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.addEditAddressLocalityWrapper {
+  position: absolute;
+  background: #F6F6F6;
+  z-index: 1;
+  border-radius: 10px;
+  width: 100%;
+  top: 22px;
+  z-index: 1;
+  transition: height 500ms linear;
+  border: 1px solid #F6F6F6;
+}
+
+.addEditAddressLocalityInputWrapper {
+  display: flex;
+  background: #F6F6F6;
+  border-radius: 10px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.addEditAddressLocalityInputWrapper>input {
+  width: 85%;
+  border: none;
+  background: #F6F6F6;
+  border-radius: 10px;
+  border: none;
+  height: 48px;
+  padding: 10px 0 10px 16px;
+  /* color: grey; */
+  color: #2e2e2e;
+}
+
+.addEditAddressLocalityInputWrapper>svg {
+  margin-right: 12px;
+  margin-bottom: 4px;
+  font-size: 2.8rem;
+  color: #A7A7A7;
+  cursor: none;
+}
+
+.addEditAddressLocalitySuggestions {
+  display: flex;
+  flex-direction: column;
+  padding: 0px 16px;
+  /* max-height: 250px; */
+  max-height: 520px;
+  overflow: auto;
+}
+
+.addEditAddressLocalitySuggestions>span {
+  /* color: grey; */
+  color: #2e2e2e;
+  font-size: 14px;
+  font-weight: 400;
+  border-bottom: 1px solid #ccc;
+  padding: 10px 0;
+  position: relative;
+}
+
+/* .addEditAddressLocalitySuggestions>span:first-child {
+  padding-top: 0;
+} */
+
+.addEditAddressLocalitySuggestions>span:last-child {
+  border: none;
+}
+
+.addEditAddressLocalitySuggestions>span:active::after {
+  content: "";
+  background-color: rgba(0, 0, 0, 0.3);
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: -16px;
+  transform: translate(0, -50%);
+  animation: address-ripple 150ms linear 0ms forwards;
+  height: 0;
+  /* width: calc(90vw - 32px); */
+  right: -16px;
+}
+
+@keyframes address-ripple {
+  from {
+    /* transform: scale(0); */
+    height: 0;
+    /* width: 0; */
+  }
+
+  to {
+    /* transform: scale(1); */
+    height: 100%;
+    /* width: 100%; */
+  }
+
+}
+
+@media screen and (min-width:901px) {
+  .addEditAddressCont {
+    width: 100%;
+    margin: 0 auto 25px;
+    padding: 21px;
+    border-radius: 5px;
+  }
+
+  .addEditAddressHead>h5 {
+    font-weight: 600;
+    font-size: 2.1rem;
+    line-height: 3rem;
+  }
+
+  .addEditAddressHead>svg {
+    margin-top: 2px;
+    cursor: pointer;
+  }
+
+  .addEditAddressSubHead {
+    font-weight: 400;
+    font-size: 1.6rem;
+    line-height: 2.2rem;
+  }
+
+  .addEditAddressForm {
+    gap: 18px;
+    margin-top: 18px;
+  }
+
+  .addEditAddressLocalityInputWrapper>svg {
+    cursor: pointer;
+  }
+
+  .addEditAddressLocalitySuggestions>span {
+    cursor: pointer;
+  }
+
+  .addEditAddressLocalitySuggestions>span:active::after {
+    animation-duration: 50ms;
+  }
+
+  .addEditAddressForm>button {
+    font-size: 1.6rem;
+    line-height: 2.2rem;
+    cursor: pointer;
+    border-radius: 15px;
+  }
+}

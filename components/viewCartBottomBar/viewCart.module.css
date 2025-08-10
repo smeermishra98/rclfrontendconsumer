@@ -1,0 +1,49 @@
+.viewCart {
+  position: fixed;
+  left: 2rem;
+  bottom: 2rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+
+  width: calc(100vw - 4rem);
+  /* margin: 2rem; */
+  padding: 1.8rem 2rem;
+  background-color: #31ccb0;
+  box-shadow: 1px 3px 6px #00000019;
+  border-radius: 4px;
+
+  font: normal normal 500 14px/20px Jost;
+  color: #ffffff;
+  cursor: pointer;
+
+  animation-name: popUp;
+  animation-timing-function: linear;
+  animation-duration: 0.25s;
+}
+
+@keyframes popUp {
+  0% {
+    transform: translateY(100%);
+  }
+  75% {
+    transform: translateY(-25%);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@media screen and (min-width: 481px) {
+  .viewCart{
+    display: none;
+  }
+  .showInDesktop{
+  display : flex;
+  max-width : 360px;
+  left: calc(50vw - 180px);
+  margin : unset;
+  bottom: 2rem;
+  }
+}

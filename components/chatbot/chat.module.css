@@ -1,0 +1,36 @@
+button#widgetIcon .df-chat-icon{
+    height: 90px;
+    left: 10px;
+    opacity: 1;
+    position: absolute;
+    top: 10px;
+    transition: opacity 0.5s;
+    width: 90px;
+}
+.mainofChatIcon{
+    display: none;
+}
+
+.chaticon{
+      height: 70px;
+      width: 70px;
+      right: 30px;
+      bottom: 30px;
+      opacity: 1;
+      position: fixed;
+      transition: opacity 0.5s;
+}
+@media (max-width: 480px){
+    .mainofChatIcon{
+        display: block;
+    }
+    .chaticon{
+        height: 50px;
+        width: 50px;
+        right: 20px;
+        bottom: 60px;
+        opacity: 1;
+        position: fixed;
+        transition: opacity 0.5s;
+  }  
+}

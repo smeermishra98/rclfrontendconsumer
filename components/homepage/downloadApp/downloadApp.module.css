@@ -1,0 +1,244 @@
+.image {
+  /* background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/46a68401-f1a8-47b5-8cd9-7d8aeb6c1b7f.png");
+  background-repeat: no-repeat;
+  border: 1px solid transparent; */
+  border-radius: 10px;  
+  position: relative;
+  border: 1px solid transparent;
+  height: auto;
+}
+
+/* .downlaodappnew_Container {
+  background: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/538b9ad7-387e-4210-93ca-06f9eed316f3.svg");
+  width: 100%;
+  height: auto;
+  padding: 1rem;
+  height: 150px;
+  background-size: cover;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  max-width: 1250px;
+  margin: 0 auto;
+  margin-top: 40px;
+  padding: 0 44px;
+} */
+
+.downloadappnew_Container {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  bottom: 50px;
+  right: 60px;
+}
+
+.downloadappnew_text {
+  display: flex;
+  justify-content: space-between;
+  /* padding-bottom: 1rem;
+  padding-top: 2rem; */
+  align-items: center;
+  position: absolute;
+}
+.downlaodappnew_text2 > h1 {
+  padding-top: 2rem;
+  color: #000;
+  text-transform: capitalize;
+}
+.downlaodappnew_text2 > p {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+/* .downlaodappnew_desktop {
+ position: absolute;
+ bottom: 0;
+} */
+
+.downloadappnew_Container > a {
+  display: flex;
+  margin-left: 3rem;
+}
+
+.downloadappnew_Container img {
+  width: 205px;
+  height: auto;
+}
+.imgLink {
+  cursor: pointer;
+}
+.downloadappnew_Container_mobile {
+  display: flex;
+  align-items: center;
+  margin-left: -2rem;
+}
+
+.downloadappnew_Container_mobile > a {
+  display: flex;
+  margin-left: 3rem;
+}
+
+.downloadappnew_Container_mobile img {
+  width: 205px;
+  height: auto;
+}
+
+.mobInfo {
+  position: absolute;
+  padding: 2rem;
+}
+.mobInfo_mobile > h1 {
+  padding-left: 1rem;
+  padding-top: 2rem;
+}
+.mobInfo_mobile > p {
+  font-size: 15px;
+  font-weight: 500;
+  padding: 1rem;
+}
+.mobileContainer img {
+  width: 380px;
+  margin: 1rem;
+  /* margin-left: -1rem; */
+}
+.imgMobile {
+  margin: 5rem;
+}
+
+.mobInfo > h1 {
+  font-size: 2.8rem;
+}
+.mobInfo > p {
+  font-size: 1.8rem;
+  margin-block: 1rem;
+  font-weight: 400;
+}
+.downlaodappnew_mobile {
+  display: flex;
+  width: 100%;
+  height: auto;
+  justify-content: space-around;
+}
+
+@media (max-width: 1100px) {
+   .downloadappnew_Container {
+     width: 35%;
+  }
+}
+
+@media (max-width: 780px) {
+  .image {
+    background-size: contain;
+    height: 120px;
+  }
+  .downloadappnew_Container {
+    bottom: 40px;
+    right: 60px;
+    width: 35%;
+  }
+}
+
+@media (max-width: 480px) {
+  .downlaodappnew_background {
+    display: flex;
+    justify-content: center;
+  }
+  .image {
+    /* background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/16a0eadd-52a2-418c-9f71-c67ecaa70292.png");
+    background-size: cover;
+    background-repeat: no-repeat; */
+    border: 1px solid transparent;
+    border-radius: 10px;
+    position: relative;
+    height: 190px;
+  }
+  .downloadappnew_Container {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    bottom: 25px;
+    left: 10px;
+    width: 70%;
+  }
+  .downloadappnew_Container > a {
+    display: flex;
+    margin-left: 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  .downloadappnew_Container {
+    bottom: 30px;
+  }
+}
+
+
+@media (max-width: 380px) {
+  .image {
+    background-position: center;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    position: relative;
+    height: 165px;
+  }
+  .downloadappnew_Container {
+    bottom: 15px;
+    left: 5px;
+  }
+  .mobileContainer img {
+    width: 340px;
+  }
+  .downloadappnew_Container_mobile {
+    margin-left: -26px;
+    margin-top: 5px;
+  }
+  .mobInfo_mobile > h1 {
+    font-weight: 600;
+    padding: 0;
+  }
+
+  .mobInfo_mobile > p {
+    font-size: 14px;
+    font-weight: 400;
+    padding: 1rem 0 0 0;
+  }
+
+  .downloadappnew_Container_mobile {
+    margin-left: 0rem;
+    margin-top: 11px;
+  }
+
+  .downloadappnew_Container_mobile > a {
+    margin-left: 0rem;
+  }
+
+  .appStoreImg {
+    padding-left: 2rem;
+  }
+
+  .mobileContainer {
+    width: 100%;
+  }
+
+  .mobInfo {
+    z-index: 1;
+    padding: 0;
+    padding: 20px 16px;
+  }
+}
+
+@media (max-width: 370px) {
+  .downloadappnew_Container {
+    bottom: 25px;
+  }
+}
+
+@media (max-width: 350px) {
+  .downloadappnew_Container {
+    bottom: 30px;
+  }
+}
+@media (max-width: 330px) {
+  .downloadappnew_Container {
+    bottom: 40px;
+  }
+}

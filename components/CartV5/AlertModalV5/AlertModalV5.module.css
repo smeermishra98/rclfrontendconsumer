@@ -1,0 +1,67 @@
+.centre {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  outline: none;
+}
+
+.cont {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 80vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.cont > p {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  color: #000000;
+  text-align: center;
+}
+
+.cont > p > em {
+  font-weight: 700;
+  font-style: normal;
+}
+
+.alertButton {
+  min-width: 30vw;
+  height: 48px;
+  /* margin-top: 20px; */
+  background: white;
+  border: 1px solid #9d9fa1;
+  border-radius: 15px;
+  outline: none;
+}
+
+.selectedAlertButton {
+  min-width: 30vw;
+  height: 48px;
+  width: 100%;
+  /* margin-top: 20px; */
+  background: linear-gradient(226deg, #0e3f6c 0%, #235b8e 101.63%);
+  border: none;
+  outline: none;
+  border-radius: 15px;
+  outline: none;
+  color: #fff;
+}
+
+@media screen and (min-width: 601px) {
+  .cont {
+    width: 350px;
+  }
+
+  .alertButton,
+  .selectedAlertButton {
+    min-width: 0;
+    width: 120px;
+    cursor: pointer;
+  }
+}

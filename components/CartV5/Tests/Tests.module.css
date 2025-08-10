@@ -1,0 +1,139 @@
+.cont {
+  padding: 0 16px;
+}
+
+.cont>h6 {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.packageCardsCont {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.packageCard {
+  border: 1px solid #D9D9D9;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  padding: 16px;
+}
+
+.packageCard>span {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  color: #E00646;
+  width: 60%;
+  align-self: center;
+  position: relative;
+  word-break: break-word;
+  word-wrap: break-word;
+}
+
+.packageCard>span::after {
+  /* content: "\2304";
+  font-size: 24px;
+  line-height: 14px;
+  position: relative;
+  bottom: 2px;
+  color: #2F3032; */
+
+  /* content: url("data:image/webp;base64,UklGRqIAAABXRUJQVlA4WAoAAAAQAAAAEQAACgAAQUxQSFIAAAABN0CQbZscwgyem9zkERFM04NNJFmVlp8AHIADJBARE6GAe/4tUPPqNET0H23btknSctQf+tnupzbLzLRhi7mm70HlaD+oFAEVgasAFQcVx5EEVlA4ICoAAACQAgCdASoSAAsAPpEkoE0loSOiGACwEglpAAB8AAD+8duP66///i9IhAA="); */
+  /* content: url('data:image/webp;base64,UklGRnAAAABXRUJQVlA4WAoAAAAQAAAACQAABQAAQUxQSDIAAAABN0AgQJnMAiaY4pmICJpZh5pItlpF9wk+qHBAn6l/hYAY0f8IgGxHjjq5ntcX6PdAAlZQOCAYAAAAMAEAnQEqCgAGAAIANCWkAANwAP73VIAA'); */
+
+  content: '>';
+  font-size: 20px;
+  position: absolute;
+  font-weight: 400;
+  transform: rotate(90deg);
+  color: #2F3032;
+  /* bottom: -1px; */
+  margin-left: -16px;
+}
+
+.packageCard>div {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  text-align: center;
+  color: #2F3032;
+}
+
+.packageCard>div>span:first-child {
+  text-decoration-line: none !important;
+  color: #2F3032 !important;
+}
+
+.packageCard>div>span:last-child {
+  text-decoration-line: line-through;
+  color: #9D9FA1;
+}
+
+.packageCard>svg {
+  width: 10%;
+  font-size: 24px;
+  /* margin-top: 2px; */
+  margin-top: -4px;
+}
+
+.addMore {
+  background: #FFFFFF;
+  border-radius: 15px;
+  color: #235B8E;
+  border: 1px solid #235B8E;
+  width: 100%;
+  height: 48px;
+  margin-top: 24px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+@media screen and (min-width:601px) {
+  .cont {
+    padding: 0;
+  }
+
+  .cont>h6 {
+    font-size: 21px;
+    line-height: 31px;
+  }
+
+  .packageCardsCont {
+    margin-top: 21px;
+    gap: 17px;
+  }
+
+  .packageCard>span {
+    font-size: 16px;
+    line-height: 24px;
+    cursor: pointer;
+  }
+
+  .packageCard>div {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .packageCard>svg {
+    /* margin-top: 12px; */
+    cursor: pointer;
+  }
+
+  .addMore {
+    margin-top: 35px;
+    height: 53px;
+    font-size: 16px;
+    line-height: 24px;
+    margin-bottom: 40px;
+    cursor: pointer;
+  }
+}

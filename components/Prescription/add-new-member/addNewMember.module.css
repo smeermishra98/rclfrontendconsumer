@@ -1,0 +1,184 @@
+.addNewMember {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 0 16px 20px 16px;
+}
+
+.addNewMember__topDrawerBar {
+  background: #a7a7a7;
+  width: 55px;
+  display: block;
+  border: 2px solid #a7a7a7;
+  margin: 0.5rem auto;
+  border-radius: 10px;
+}
+
+.addNewMember__navi {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  column-gap: 2rem;
+  margin-top: 30px;
+}
+
+.addNewMember__navi_text {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 23px;
+  color: #2e2e2e;
+}
+
+.addNewMember__userForm {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 24px;
+  row-gap: 20px;
+}
+
+.addNewMember__inputRow {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  width: 100%;
+}
+
+.addNewMember__inputRow_columnView {
+  flex-direction: row;
+  justify-content: space-between;
+  column-gap: 2rem;
+}
+
+.addNewMember__inputLabel {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 17px;
+  color: rgba(0, 0, 0, 0.87);
+}
+
+.addNewMember__name {
+  display: flex;
+  column-gap: 2rem;
+}
+
+.addNewMember__nameSalutation,
+.addNewMember__input,
+.addNewMember__relation {
+  border: 0.2px solid #a2a2a2;
+  outline: none;
+  border-radius: 5px;
+  height: 50px;
+  padding: 10px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 23px;
+  background: #fafafa;
+  color: rgba(0, 0, 0, 0.38) !important;
+}
+
+.addNewMember__nameInput > input,
+.addNewMember__genderInput > input,
+.addNewMember__ageInput > input {
+  width: 100%;
+}
+
+.addNewMember__nameInput > input::placeholder,
+.addNewMember__genderInput > input::placeholder,
+.addNewMember__ageInput > input::placeholder {
+  color: rgba(0, 0, 0, 0.38);
+}
+
+.addNewMember__relation {
+  width: 100%;
+}
+
+.addNewMember_submitBtn {
+  border: none;
+  outline: none;
+  border-radius: 7px;
+  background: #0e3f6c;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 23px;
+  color: #ffffff;
+  padding: 14px;
+  width: 100%;
+}
+
+.addNewMember__errorMsg {
+  color: red;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Screen Above 720px */
+@media (min-width: 720px) {
+  .addNewMember {
+    padding: 0 40px 40px 40px;
+    width: 100%;
+  }
+
+  .addNewMember__navi_arrowIcon {
+    cursor: pointer;
+  }
+
+  .addNewMember__navi_text {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 35px;
+  }
+
+  .addNewMember__userForm {
+    margin-top: 15px;
+  }
+
+  .addNewMember__inputLabel {
+    font-size: 16px;
+    line-height: 23px;
+  }
+
+  .addNewMember__nameSalutation {
+    width: 27%;
+    cursor: pointer;
+  }
+
+  .addNewMember__name {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .addNewMember__nameInput {
+    width: 65%;
+  }
+
+  .addNewMember__nameSalutation,
+  .addNewMember__input,
+  .addNewMember__relation {
+    font-weight: 500;
+    height: 56px;
+    padding: 16px 20px;
+  }
+
+  .addNewMember__gender,
+  .addNewMember__age {
+    width: 45%;
+  }
+
+  .addNewMember__errorMsg {
+    font-size: 18px;
+  }
+
+  .addNewMember__relation {
+    cursor: pointer;
+  }
+
+  .addNewMember_submitBtn {
+    font-size: 18px;
+    line-height: 26px;
+  }
+}

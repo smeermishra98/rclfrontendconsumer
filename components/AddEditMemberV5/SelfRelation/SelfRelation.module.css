@@ -1,0 +1,145 @@
+.self__relation__container {
+  display: flex;
+  flex-direction: column;
+  padding: 28px 0px;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px 24px 16px;
+  border-bottom: 1px solid #d9d9d9;
+}
+
+.top > h2 {
+  color: #000;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.top > svg {
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.middle {
+  padding: 24px 16px;
+}
+
+.middle > p {
+  color: #000;
+  font-size: 14px;
+  margin: 0 0 24px 0;
+}
+
+.input__wraper {
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.mono__input {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  padding: 12px 0;
+  border-bottom: 1px solid #d9d9d9;
+}
+
+.mono__input:last-child {
+  border: none;
+}
+
+.mono__input > label {
+  color: #000;
+  font-size: 12px;
+  font-weight: 500;
+  width: 100%;
+  cursor: pointer;
+}
+
+.mono__input > input[type="radio"] {
+  height: 20px;
+  width: 20px;
+  accent-color: #0e3f6c;
+  cursor: pointer;
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 16px;
+}
+
+.bottom > button:first-child {
+  display: flex;
+  height: 48px;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #0e3f6c;
+  border-radius: 15px;
+  color: #0e3f6c;
+  font-size: 14px;
+  font-weight: 600;
+  background-color: #fff;
+  width: 50%;
+  cursor: pointer;
+}
+
+.bottom > button:last-child {
+  border-radius: 15px;
+  background: linear-gradient(226deg, #0e3f6c 0%, #235b8e 100%);
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  height: 48px;
+  width: 50%;
+}
+
+@media screen and (min-width: 768px) {
+  .self__relation__container {
+    max-width: 450px;
+  }
+
+  .top {
+    align-items: unset;
+    gap: 12px;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .top > h2 {
+    font-size: 24px;
+  }
+
+  .top > svg {
+    font-size: 24px;
+    margin: 5px 0;
+  }
+
+  .middle {
+    padding: 24px;
+  }
+
+  .middle > p {
+    font-size: 18px;
+  }
+
+  .mono__input > label {
+    font-size: 16px;
+  }
+
+  .bottom > button {
+    font-size: 18px;
+    height: 60px;
+  }
+}

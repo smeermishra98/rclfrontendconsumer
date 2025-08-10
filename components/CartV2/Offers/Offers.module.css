@@ -1,0 +1,738 @@
+.cart__offers__wrapper {
+  width: 100%;
+  margin: 0px auto 50px auto;
+  border-radius: 5px;
+  padding: 21px 0px;
+  background-color: #fff;
+}
+
+.cart__offers__wrapper>h4 {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 2.1rem;
+  line-height: 3rem;
+  padding: 0 21px;
+  color: #2e2e2e;
+}
+
+.cart__offers__wrapper>p {
+  font-family: "Jost";
+  font-style: normal;
+  font-size: 1.6rem;
+  line-height: 2.2rem;
+  color: #707070;
+  padding: 0 21px;
+}
+
+.offers__section__container {
+  display: flex;
+  flex-direction: column;
+  margin: 18px 0 0 0;
+}
+
+.offers__coupon__section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 21px;
+  border-top: 1px solid #e1ebed;
+  /* border-bottom: 1px solid #e1ebed; */
+  cursor: pointer;
+}
+
+.offers__coupon__section>p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 1.4rem;
+  /* line-height: 2rem; */
+
+  color: #2e2e2e;
+  /* padding: 5px; */
+  cursor: pointer;
+}
+
+.offers__coupon__left__section {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+}
+
+.offers__coupon__left__section>span {
+  /* margin-top: 0.1rem !important; */
+  align-self: flex-start;
+}
+
+.coupon__section__head {
+  display: flex;
+  flex-direction: column;
+}
+
+.coupon__section__head>p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.6rem;
+  /* line-height: 26px; */
+  color: #2e2e2e;
+}
+
+.coupon__section__savings {
+  font-family: 'Jost' !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  font-size: 14px !important;
+  color: #31CCB0 !important;
+}
+
+.coupon__section__savings>em {
+  font-family: 'Bebas Neue';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+/* .offers__section__container>.offers__referral__section:first-child {
+  border-top: 1px solid #e1ebed;
+} */
+
+.offers__referral__section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 18px 21px;
+  column-gap: 16px;
+}
+
+.offers__referral__section>span {
+  align-self: flex-start !important;
+  margin-top: 0.1rem !important;
+}
+
+.offers__referral__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.offers__referral__left__section {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  width: 100%;
+}
+
+.offers__referral__left__section>p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 2.3rem;
+  /* identical to box height */
+
+  color: #2e2e2e;
+}
+
+.offers__referral__redcash__wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 80%;
+  margin: 0px auto;
+}
+
+.offers__referral__redcash__wrapper>hr {
+  width: 100%;
+  color: #e1ebed;
+  background-color: #e1ebed;
+}
+
+.offers__referral__mono__div {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  margin: 0px 0 15px 0;
+  padding: 20px 0 0 0;
+}
+
+.offers__referral__mono__div:last-child {
+  border-top: 1px solid #e1ebed;
+}
+
+.offers__referral__mono__div__text {
+  display: flex;
+  flex-direction: column;
+  width: 79%;
+}
+
+.offers__referral__mono__div__text>p:first-child {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 2.3rem;
+  color: #2e2e2e;
+}
+
+.offers__referral__mono__div__text>p:last-child {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.5rem;
+  line-height: 2.2rem;
+
+  color: #31ccb0;
+}
+
+.offers__gift__card__section {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 18px 21px;
+  border-top: 1px solid #e1ebed;
+}
+
+.offers__gift__input__wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.offers__gift__card__left__section {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+}
+
+.offers__gift__card__section>input {
+  border: 0px;
+  border-bottom: 0.5px solid #a7a7a7 !important;
+  max-width: 150px;
+  margin: 0 0 0 38px;
+  font-family: "Jost";
+  font-size: 15px;
+}
+
+.offers__gift__input__wrap>p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  /* line-height: 26px; */
+  color: #2e2e2e;
+  cursor: pointer;
+}
+
+.offers__gift__card__applied {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 600;
+  font-size: 1.5rem;
+  /* line-height: 17px; */
+  color: #2B2B2B;
+  margin-left: 36px;
+  border-bottom: 1px solid #a7a7a7;
+  width: fit-content;
+}
+
+.offers__gift__card__applied>span {
+  color: #31ccb0;
+}
+
+.offers__disable__offer {
+  filter: grayscale(100%);
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.offers__coupon__drawer__Cont {
+  padding: 0 25px;
+  width: 440px;
+}
+
+.offers__coupon__drawer__sticky {
+  position: sticky;
+  top: 0;
+  background: white;
+  padding-bottom: 20px;
+  padding-top: 12px;
+  z-index: 1;
+}
+
+.offers__coupon__drawer__hr {
+  width: 8rem;
+  border: solid #a7a7a7;
+  border-width: 3px 3px 0;
+  margin: auto;
+  border-radius: 10px;
+}
+
+.offers__coupon__drawer__top {
+  display: flex;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.offers__coupon__drawer__back_icon {
+  font-size: 2.5rem !important;
+  margin-right: 0.5rem !important;
+}
+
+.offers__coupon__drawer__top__head {
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-family: Jost;
+}
+
+.offers__coupon__drawer__input__cont {
+  width: 100%;
+  background: #FAFAFA;
+  border-radius: 10px;
+  padding: 10px 10px 10px 15px;
+  display: flex;
+  flex-direction: row;
+  margin-top: 24px;
+  justify-content: space-between;
+}
+
+.offers__coupon__drawer__input {
+  border: none;
+  background: #FAFAFA;
+  color: grey !important;
+  font-size: 14px !important;
+  font-weight: 400;
+  font-family: 'Jost';
+  /* width: 100%; */
+  width: 75%;
+}
+
+.offers__coupon__drawer__input::placeholder {
+  color: rgba(0, 0, 0, 0.38);
+}
+
+.offers__coupon__drawer__input__button {
+  border: none;
+  font-family: 'Jost';
+  font-weight: 500;
+  font-size: 16px;
+  color: #659AC9;
+  background: #FAFAFA;
+  cursor: pointer;
+}
+
+.offers__coupon__drawer__select__text {
+  font-family: 'Jost';
+  font-weight: 400;
+  font-size: 16px;
+  color: black;
+  margin-top: 20px;
+}
+
+.offers__coupon__cards__cont {
+  display: flex;
+  flex-direction: column;
+  row-gap: 2rem;
+  padding: 2px 0 12px 0;
+}
+
+.offers__coupon__cards__shimmer__cont>div {
+  margin: 0 !important;
+}
+
+.offers__coupon__card__cont {
+  border: 1px solid #D9D9D9;
+  border-radius: 5px;
+  padding: 20px 16px;
+}
+
+.offers__coupon__card__top {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 10px;
+  justify-content: space-between;
+}
+
+.offers__coupon__card__top__left {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+}
+
+.offers__coupon__card__icon {
+  font-size: 3rem;
+}
+
+.offers__coupon__card__code {
+  width: 80%;
+  font-family: 'Jost';
+  font-weight: 500;
+  font-size: 16px;
+  color: #2E2E2E;
+}
+
+.offers__coupon__card__button {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  color: #659AC9;
+  border: none;
+  background: white;
+  padding: 0 5px;
+  cursor: pointer;
+  width: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.offers__coupon__card__off_and_redcash {
+  margin-top: 10px;
+  font-family: 'Jost';
+  font-weight: 500;
+  font-size: 15px;
+  color: #31CCB0;
+}
+
+.offers__coupon__card__off_and_redcash>em {
+  font-size: 17px;
+  font-family: 'Bebas Neue';
+  font-weight: 400;
+  font-style: normal;
+}
+
+.offers__coupon__card__tnC__cont {
+  display: flex;
+  flex-direction: column;
+  margin-top: 16px;
+}
+
+.offers__coupon__card__tnC {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 23px;
+  color: #A2A2A2;
+  margin-left: 16px;
+}
+
+.offers__coupon__not__found {
+  display: block;
+  margin: auto;
+  font-size: 14px;
+  font-weight: 500;
+  color: #e5184e;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.offers__referral__redcash__divider {
+  width: calc(100% - 70px);
+  margin-left: 45px;
+  border: 1px solid #e1ebed;
+  border-bottom: none;
+}
+
+.offers__coupon__card__minimum__value {
+  font-family: 'Jost';
+  font-size: 14px;
+  font-weight: 600;
+  /* color: #e5184e; */
+  color: #707070;
+  margin-bottom: 5px;
+}
+
+.offers__coupon__card__minimum__value>span {
+  font-family: 'Bebas Neue';
+  font-weight: 400;
+  font-size: 16px;
+  margin-left: 5px;
+  color: #e5184e;
+}
+
+@media screen and (max-width: 600px) {
+  .cart__offers__wrapper {
+    width: 90%;
+    margin: 20px auto;
+    border-radius: 10px;
+    padding: 20px 0px;
+    background-color: #fff;
+  }
+
+  .cart__offers__wrapper>h4 {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 23px;
+    padding: 0 16px;
+    color: #2e2e2e;
+  }
+
+  .cart__offers__wrapper>p {
+    font-family: "Jost";
+    font-style: normal;
+    font-size: 16px;
+    line-height: 23px;
+    color: #2e2e2e;
+    padding: 0 16px;
+  }
+
+  .offers__section__container {
+    display: flex;
+    flex-direction: column;
+    margin: 20px 0 0 0;
+  }
+
+  .offers__coupon__section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    border-top: 1px solid #e1ebed;
+    /* border-bottom: 1px solid #e1ebed; */
+    cursor: none;
+  }
+
+  .offers__coupon__section>p {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 17px;
+
+    color: #2e2e2e;
+    padding: 5px;
+    cursor: none;
+  }
+
+  .offers__coupon__left__section {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px;
+  }
+
+  .offers__coupon__left__section>span {
+    margin-top: 0.4rem !important;
+    align-self: flex-start;
+  }
+
+  .coupon__section__head {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .coupon__section__head>p {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 22px;
+    color: #2e2e2e;
+  }
+
+  .coupon__section__savings {
+    font-family: 'Jost' !important;
+    font-style: normal !important;
+    font-weight: 400 !important;
+    font-size: 12px !important;
+    color: #31CCB0 !important;
+  }
+
+  .coupon__section__savings>em {
+    font-family: 'Bebas Neue';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+  }
+
+  .offers__referral__section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 15px;
+    column-gap: 16px;
+  }
+
+  .offers__referral__section>span {
+    align-self: flex-start !important;
+    margin-top: 0.6rem !important;
+  }
+
+  .offers__referral__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .offers__referral__left__section {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px;
+    width: 100%;
+  }
+
+  .offers__referral__left__section>p {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 22px;
+    /* identical to box height */
+
+    color: #2e2e2e;
+  }
+
+  .offers__referral__redcash__wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 80%;
+    margin: 0px auto;
+  }
+
+  .offers__referral__redcash__wrapper>hr {
+    width: 100%;
+    color: #e1ebed;
+    background-color: #e1ebed;
+  }
+
+  .offers__referral__mono__div {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px;
+    margin: 0px 0 15px 0;
+    padding: 20px 0 0 0;
+  }
+
+  .offers__referral__mono__div:last-child {
+    border-top: 1px solid #e1ebed;
+  }
+
+  .offers__referral__mono__div__text {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+  }
+
+  .offers__referral__mono__div__text>p:first-child {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 22px;
+    color: #2e2e2e;
+  }
+
+  .offers__referral__mono__div__text>p:last-child {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 17px;
+
+    color: #31ccb0;
+  }
+
+  .offers__gift__card__section {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 15px;
+    border-top: 1px solid #e1ebed;
+  }
+
+  .offers__gift__input__wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .offers__gift__card__left__section {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px;
+  }
+
+  .offers__gift__card__section>input {
+    border: 0px;
+    border-bottom: 0.5px solid #a7a7a7 !important;
+    max-width: 150px;
+    margin: 0 0 0 31px;
+    font-family: "Jost";
+    font-style: normal;
+  }
+
+  .offers__gift__input__wrap>p {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 17px;
+    color: #2e2e2e;
+    cursor: none;
+  }
+
+  .offers__gift__card__applied {
+    font-family: 'Jost';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 12px;
+    /* line-height: 17px; */
+    color: #2B2B2B;
+    margin-left: 31px;
+    border-bottom: 1px solid #a7a7a7;
+    width: fit-content;
+  }
+
+  .offers__coupon__drawer__Cont {
+    padding: 0 16px;
+    width: 100%;
+  }
+
+  .offers__coupon__drawer__input__button {
+    border: none;
+    font-family: 'Jost';
+    font-weight: 500;
+    font-size: 16px;
+    color: #659AC9;
+    background: #FAFAFA;
+    cursor: none;
+  }
+
+  .offers__coupon__card__button {
+    font-family: 'Jost';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    color: #659AC9;
+    border: none;
+    background: white;
+    padding: 0 5px;
+    cursor: none;
+    width: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

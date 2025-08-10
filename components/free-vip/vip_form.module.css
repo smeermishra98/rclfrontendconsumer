@@ -1,0 +1,72 @@
+.vip_form {
+  margin: 0 15px;
+  max-width: 440px;
+  margin: auto;
+}
+
+.formError {
+  color: red;
+  margin-top: -10px;
+  font-size: 12px;
+}
+
+
+.vip_form_inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.vip_form_input {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.vip_form_label {
+  display: block;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  /* text-transform: capitalize; */
+}
+
+.vip_form_input>input {
+  border: 1px solid #d9d9d9;
+  border-radius: 15px;
+  padding: 15px;
+}
+
+
+.vip_form_btn,
+.vip_form_btn_disabled {
+  width: 100%;
+  padding: 6px 20px;
+  color: #fff;
+  background: #d9d9d9;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  border-radius: 15px;
+  height: 48px;
+  margin: 24px 0;
+  background-color: #0e3f6c;
+  cursor: pointer;
+}
+
+.vip_form_btn_disabled {
+  background-color: #d9d9d9;
+  cursor: not-allowed;
+}
+
+
+
+@media screen and (max-width:600px) {
+  .vip_form {
+    margin: 0 15px;
+    width: 90%;
+    max-width: 440px;
+    margin: auto;
+  }
+}

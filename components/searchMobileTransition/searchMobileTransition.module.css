@@ -1,0 +1,109 @@
+.wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  z-index: 900;
+  background-color: white;
+  opacity: 0;
+  animation: fade-in var(--search-mobile-transition-duration) linear 0ms forwards;
+}
+
+@keyframes fade-in {
+  to {
+    opacity: 1;
+  }
+}
+
+.shimmersCont {
+  margin-top: 70px;
+}
+
+.categoriesShimmerCont {
+  display: flex;
+  justify-content: space-around;
+}
+
+.countShimmer {
+  width: 200px;
+  margin-left: 1rem;
+}
+
+.cardsShimmerCont {
+  display: block;
+}
+
+.fadeOut {
+  opacity: 1;
+  animation: fade-out var(--search-mobile-transition-duration) linear 0ms forwards;
+}
+
+@keyframes fade-out {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+.headerBottomBar {
+  left: 0;
+  position: absolute !important;
+  animation: header-bottom-bar var(--search-mobile-transition-duration) linear 0ms forwards;
+  min-width: 100vw !important;
+  overflow: hidden;
+}
+
+@keyframes header-bottom-bar {
+  from {
+    top: var(--search-mobile-header-bottom-offset);
+  }
+
+  to {
+    top: 5px;
+  }
+}
+
+.searchBar {
+  animation: search-bar var(--search-mobile-transition-duration) linear 0ms forwards;
+}
+
+@keyframes search-bar {
+  from {
+    width: calc(100vw - 11.5rem);
+  }
+
+  to {
+    width: 92vw;
+  }
+}
+
+.uploadPres {
+  animation: upload-pres var(--search-mobile-transition-duration) linear 0ms forwards;
+}
+
+@keyframes upload-pres {
+  from {
+    opacity: 1;
+    width: 4.5rem;
+  }
+
+  to {
+    opacity: 0;
+    width: 0;
+  }
+}
+
+.searchIcon {
+  animation: search-icon var(--search-mobile-transition-duration) linear 0ms forwards;
+}
+
+@keyframes search-icon {
+  to {
+    opacity: 0;
+    transform: rotate(315deg);
+  }
+}

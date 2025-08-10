@@ -1,0 +1,11 @@
+ .dot_box{
+    border: 1px dashed grey;
+    border-radius: 5px;
+    padding: 1rem;
+ }
+ .floating_dinner{
+    position: sticky;
+    /* top: 0; */
+    bottom: 0;
+    background: #fff;
+  }

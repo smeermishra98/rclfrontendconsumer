@@ -1,0 +1,55 @@
+@import "/styles/responsive";
+
+.redBtn {
+  button {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 21px;
+    border: none;
+    color: #fff;
+    background: #e00646;
+    border-radius: 15px;
+    padding: 7px 20px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+  }
+  button::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: 0;
+    width: 25%;
+    height: 200%;
+    background: linear-gradient(to right, rgba(255, 255 ,255, 0.1),rgba(255, 255 ,255, 0.2), rgba(255, 255, 255, 0.3),rgba(255, 255, 255, 0.2),rgba(255, 255 ,255, 0.1)); /* Adjust the gradient colors and opacity */
+    transform: translateX(-100%) rotate(10deg);
+    animation: color-slide 1.8s linear infinite;
+  }
+  
+  @keyframes color-slide {
+    0% {
+      transform: translateX(-100%) rotate(10deg);
+    }
+    100% {
+      transform: translateX(600%) rotate(10deg);
+    }
+  }
+}
+
+@include respond(tablet) {
+  .redBtn {
+    button {
+      font-size: 16px;
+      line-height: 27px;
+    }
+  }
+}
+
+@include respond(desktop) {
+  .redBtn {
+    button {
+      font-size: 18px;
+      line-height: 27px;
+    }
+  }
+}

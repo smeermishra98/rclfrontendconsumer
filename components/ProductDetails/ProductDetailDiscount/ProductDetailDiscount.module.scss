@@ -1,0 +1,145 @@
+@import "../../../styles/_responsive.scss";
+
+.product__discount {
+  border: 1px solid #d9d9d9;
+  border-radius: 15px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 9px;
+  width: 90%;
+  margin: 20px auto 0 auto;
+
+  &__byRedcash {
+    display: flex;
+    column-gap: 9px;
+    align-items: center;
+
+    &__percentageIcon {
+      display: flex;
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+    }
+
+    &__text {
+      color: #2f3032;
+      font-weight: 500;
+      font-size: 12px;
+      line-height: 18px;
+
+      &__blue {
+        color: #659ac9;
+        font-weight: 700;
+      }
+    }
+  }
+
+  &__plusIcon {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 18px;
+    color: #000000;
+  }
+
+  &__byVIP {
+    color: #2f3032;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 18px;
+
+    &__blue {
+      color: #659ac9;
+      font-weight: 700;
+    }
+  }
+
+  &__text {
+    color: #2f3032;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 18px;
+  }
+}
+
+@include respond(tablet) {
+  .product__discount {
+    padding: 16px;
+    margin-top: 28px;
+    display: flex;
+    justify-content: space-around;
+
+    &__byRedcash {
+      column-gap: 12px;
+
+      &__percentageIcon {
+        width: 44px;
+        height: 44px;
+        background: linear-gradient(223.23deg, #ffffff -39.74%, #dbf5f9 94.44%);
+        border-radius: 50%;
+      }
+
+      &__text {
+        font-size: 16px;
+        line-height: 22px;
+      }
+    }
+
+    &__plusIcon {
+      font-size: 24px;
+      line-height: 18px;
+    }
+
+    &__byVIP {
+      font-size: 16px;
+      line-height: 22px;
+    }
+
+    &__text {
+      font-size: 16px;
+      line-height: 22px;
+    }
+  }
+}
+
+@include respond(desktop) {
+  .product__discount {
+    padding: 16px;
+    display: flex;
+    justify-content: space-around;
+    width: 90%;
+    margin: 28px auto 0 auto;
+
+    &__byRedcash {
+      column-gap: 12px;
+
+      &__percentageIcon {
+        width: 44px;
+        height: 44px;
+        background: linear-gradient(223.23deg, #ffffff -39.74%, #dbf5f9 94.44%);
+        border-radius: 50%;
+      }
+
+      &__text {
+        font-size: 16px;
+        line-height: 22px;
+      }
+    }
+
+    &__plusIcon {
+      font-size: 24px;
+      line-height: 18px;
+    }
+
+    &__byVIP {
+      font-size: 16px;
+      line-height: 22px;
+    }
+
+    &__text {
+      font-size: 16px;
+      line-height: 22px;
+    }
+  }
+}

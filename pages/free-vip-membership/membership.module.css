@@ -1,0 +1,108 @@
+.membershipMainDiv {
+  max-width: 650px;
+  margin: auto;
+  background: #0e3f6c;
+  min-height: 100vh;
+  height: auto;
+}
+
+.membershipMainDiv__header__wrapper {
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: 1002;
+}
+
+.successMessageContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+  max-width: 700px;
+  padding-top: 23vh;
+  gap: 32px;
+  margin: auto;
+}
+
+.successMessageContainer>p {
+  color: #000;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 36px;
+}
+
+.freevip_container_vip {
+  width: max-content;
+
+  background: linear-gradient(226deg, #0e3f6c 0%, #235b8e 101.63%);
+  box-shadow: 0px 2px 20px 0px rgba(18, 68, 114, 0.04);
+  border-radius: 12px;
+  border: 1px solid var(--FFFFFF, #fff);
+
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.freevip_container_vip>p {
+  font-size: 11px;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 3.584px;
+  background: var(--ek-aur-gold,
+      linear-gradient(90deg, #e5c58c 0.24%, #ffe9c0 39.14%, #c19c58 99.83%));
+  background-clip: text;
+  color: transparent;
+}
+
+.freevip_container_vip_crown {
+  width: 18.67px;
+  height: 17.75px;
+}
+
+@media screen and (max-width: 600px) {
+  .successMessageContainer {
+    width: 100%;
+    max-width: 217px;
+    gap: 23px;
+    margin: auto;
+  }
+
+
+  .successMessageContainer>p {
+    color: #000;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+  }
+
+  .freevip_container_vip {
+    width: auto;
+    background: linear-gradient(226deg, #0e3f6c 0%, #235b8e 101.63%);
+    box-shadow: 0px 2px 20px 0px rgba(18, 68, 114, 0.04);
+    border-radius: 12px;
+    border: 1px solid var(--FFFFFF, #fff);
+
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .freevip_container_vip>img {
+    width: 75px;
+    height: 35px;
+    aspect-ratio: 16/9 !important;
+  }
+
+}

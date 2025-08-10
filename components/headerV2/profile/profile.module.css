@@ -1,0 +1,30 @@
+.header_profileSection {
+  background: #f6f6f6;
+  border-radius: 5px;
+  font-weight: 400;
+  padding: 0.6rem 0.8rem;
+  cursor: none;
+  position: relative;
+}
+.profileIcon {
+  font-size: 2.5rem;
+}
+.vipMember {
+  font-size: 2rem;
+  position: absolute;
+  top: -4px;
+  left: -7px;
+}
+
+
+@media screen and (min-width: 780px) {
+  .header_profileSection {
+    border-radius: 10px;
+    height: 4rem;
+    cursor: pointer;
+  }
+
+  .profileIcon {
+    font-size: 2.4rem;
+  }
+}

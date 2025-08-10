@@ -1,0 +1,58 @@
+.SubFooterWrapper {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 50px;
+    display: none;
+  }
+  .SubFooterWrapper button:nth-child(1) {
+    background: #ffffff;
+    border-radius: 0;
+    height: 100%;
+    width: 50%;
+    color: #31ccb0 !important;
+    font-weight: 500;
+    font-size: 19px;
+    text-transform: capitalize;
+    padding: 10px;
+    font-family: "PT Sans";
+    border: none;
+    outline: none;
+  }
+  .SubFooterWrapper button:nth-child(2) {
+    background: linear-gradient(90deg, #e71950 0%, #0e416b 100%);
+    border-radius: 0;
+    height: 100%;
+    width: 50%;
+    /* color: rgb(243 243 243); */
+    color: white;
+    font-size: 19px;
+    text-transform: capitalize;
+    padding: 10px;
+    font-family: "PT Sans";
+    border: none;
+    outline: none;
+  }
+  .SubFooterWrapper a {
+    display: flex;
+    width: 100%;
+    /* color: #fff; */
+    font-weight: 500;
+    align-items: center;
+    font-family: "Jost";
+    justify-content: space-evenly;
+  }
+  .SubFooterWrapper a svg {
+    font-size: 3rem;
+  }
+  
+  @media (max-width: 800px) {
+    .SubFooterWrapper {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 0px;
+      z-index: 20;
+    }
+  }
+  

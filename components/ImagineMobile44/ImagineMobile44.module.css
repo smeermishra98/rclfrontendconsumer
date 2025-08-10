@@ -1,0 +1,205 @@
+
+.ImagineMobile4444{
+    display: none;
+}
+.Imagine44Mobile_customerMain_44{
+    display: none;
+}
+.Imagine44Mobile_CustomerMain_44_right_buttom{
+    display: none;
+}
+@media (max-width: 480px) {
+    .ImagineMobile4444{
+        display: block;
+        padding: 1.8rem;
+    }
+    .Imagine44Mobile_CustomerMain_44_right_buttom{
+        display: block;
+    }
+    .Imagine44Mobile_customerMain_44{
+        display: block;
+    }
+
+.ImagineMobile44Main {
+ 
+    margin-top: -6rem;
+    
+}
+.ImagineMobile44MainHeader{
+    border: 1px solid black;
+    width: 63%;
+    height: 9rem;
+    border: none;
+    
+}
+.ImagineMobile44MainR{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.ImagineMobile44MainHeader > svg{
+    font-size: 4.5rem;
+    margin: 2rem;
+    
+   
+}
+
+.ImagineMobile44MainHeader > img{
+    width: 93px;
+    height: 36px;
+    margin-bottom: 2rem;
+    
+
+}
+.ImagineSearchbox44_Image{
+    width: 20px;
+    height: 20px;
+    
+
+}
+/* .Noida44 > img {
+    
+} */
+.Noida44{
+    font-size: 2rem;
+}
+.Noida44  > svg{
+width: 2rem;
+}
+.Noida44{
+    font-size: 3rem;
+    text-decoration: underline;
+    border: 1px solid black;
+    height: 6rem;
+    width: 35%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    border: none;
+    align-items: center;
+}
+.Imagine44Mobie_customerMain{
+    height: 85px;
+    display: flex;
+    margin-top: 2rem;
+    width: 100%;
+    border-bottom: 1px solid black;
+    padding-top: 1.5rem;
+    background-color: #F7F7F7;
+    border: none;
+    justify-content: space-between;
+    padding-inline: 1.8rem;
+}
+.Imagine44Mobile_customerMain_44{
+    width: 50%;
+    font-size: 6px;
+    font-weight: 600;
+    
+}
+.Imagine44Mobile_customerMain_44 > h1{
+    font-size: 18px;
+    color: #2E2E2E;
+}
+.Imagine44Mobile_customerMain_44 >  p{
+    font-size: 12px;
+    
+
+}
+.Imagine44Mobile_customerMain_44 >  p > span{
+    font-size: 12px;
+    color: #31CCB0;
+
+}
+.Imagine44Mobile_customerMain_44_right88{
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Imagine44Mobile_CustomerMain_44_right_buttom{
+    
+    width: 90%;
+    height: 4.5rem;
+    margin-left: 1.5rem;
+    border-radius: 5px;
+    background-color: #31CCB0;
+    border: none;
+    display: flex;
+    align-items: center;
+    margin-top: -1.5rem;
+    justify-content: center;
+    align-items: center;
+    justify-content: center;
+    
+}
+.Imagine44Mobile_CustomerMain_44_right_buttom > a > span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    margin-left: 0.5rem;
+}
+.Imagine44Mobile_CustomerMain_44_right_buttom > img {
+    width: 2rem;
+    /* margin-left: 2px; */
+}
+
+/* .Imagine44_Booktest_Main{
+    display: flex;
+    
+    width: 100%;
+}
+.Imagine44_Booktest_Main_b{
+    display: flex;
+    border: 1px solid black;
+    width: 50%;
+    height: 10.5rem;
+    border-radius: 5px;
+}
+.Imagine44_Booktest_Main_b_img{
+    width: 50%;
+} */
+
+.Imagine44_BookingTest_Main_a{
+    border: 1px solid #D6D6D6;
+    height: 8.5rem;
+    border-radius: 5px;
+    width: 46%;
+    /* width: 100%; */
+    /* width: 20rem; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 1rem;
+}
+.Imagine44_Booktest_Main_b{
+    width: 60%;
+}
+
+.Imagine44_Booktest_Main_b >h1{
+    font-size: 13px;
+    cursor: pointer;
+}
+.Imagine44_Booktest_Main_b > p{
+    color: #A7A7A7;
+    font-size: 11px;
+}
+.Imagine44_Booktest_Main_b_img{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1.7rem;
+    width: 40%;
+    
+}
+.Imagiine44_Booktest_Main{
+    width: 100%;
+    display: flex;
+    /* justify-content: space-evenly; */
+    justify-content: space-between;
+   
+    
+}
+}

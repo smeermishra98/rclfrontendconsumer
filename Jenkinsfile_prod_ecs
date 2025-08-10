@@ -1,0 +1,62 @@
+pipeline {
+    agent {label 'Jenkins_slave'}
+    environment {
+        AWS_ACCOUNT_ID="338520404481"
+        AWS_DEFAULT_REGION="ap-south-1" 
+        CLUSTER_NAME="nextjscluster"
+        SERVICE_NAME="nextjs-frontend-service"
+        TASK_DEFINITION_NAME="nextjs-frontend"
+        DESIRED_COUNT="1"
+        IMAGE_REPO_NAME="lpnextjs"
+        IMAGE_TAG="${env.BUILD_ID}"
+        REPOSITORY_URI = "${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_DEFAULT_REGION}.amazonaws.com/${IMAGE_REPO_NAME}"
+        registryCredential = "awsjenkins"
+    }
+   
+    stages {
+
+    stage('Replace credentials') {
+      steps{
+        script {
+          sh 'sed -i -e "s/devf.redcliffelabs.com/redcliffelabs.com/g" config/Axios.js'
+          sh 'sed -i -e "s/apidev.redcliffelabs.com/api.redcliffelabs.com/g" next.config.js'
+          sh 'sed -i -e "s/a.redcliffelabs.com/redcliffelabs.com/g" next.config.js'
+          sh 'sed -i -e "s/devf.redcliffelabs.com/redcliffelabs.com/g" next.config.js'
+          sh 'sed -i -e "s/NEXT_PUBLIC_MOENGAGE_DEBUG=true/NEXT_PUBLIC_MOENGAGE_DEBUG=false/g" .env.production'
+          sh 'sed -i -e "s/apidev.redcliffelabs.com/api.redcliffelabs.com/g" .env.production'
+        }
+      }
+    }
+        
+    // Building Docker images
+    stage('Building image') {
+      steps{
+        script {
+          dockerImage = docker.build "${IMAGE_REPO_NAME}:${IMAGE_TAG}"
+        }
+      }
+    }
+   
+    // Uploading Docker images into AWS ECR
+    stage('Pushing to ECR') {
+     steps{  
+         script {
+			docker.withRegistry("https://" + REPOSITORY_URI, "ecr:${AWS_DEFAULT_REGION}:" + registryCredential) {
+                    	dockerImage.push()
+                	}
+         }
+        }
+      }
+      
+    stage('Deploy') {
+     steps{
+        withAWS(credentials: registryCredential, region: "${AWS_DEFAULT_REGION}") {
+            script {
+              sh './deploy_app.sh nextjscluster nextjs-frontend-service nextjs-frontend lpnextjs'
+            }
+        } 
+        }
+      }      
+      
+    }
+}

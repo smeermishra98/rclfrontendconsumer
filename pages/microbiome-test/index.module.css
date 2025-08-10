@@ -1,0 +1,679 @@
+.lpGutsContainer {
+    width: 1440px;
+    margin-inline: auto;
+}
+
+.lpGutsHead {
+    height: 240px;
+    display: flex;
+    font-size: 64px;
+    font-weight: 500;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/dbef942b-00c4-4fbc-9f64-9284123fbad1.png");
+}
+
+.lpGutsAbout {
+    padding: 4rem;
+    display: flex;
+    background-color: #fafafa;
+    padding-bottom: 0;
+}
+
+.lpGutsAboutTxt {
+    width: 50%;
+}
+
+.lpGutsAboutTxt>h1 {
+    font-size: 24px;
+    padding-inline-start: 4rem;
+}
+
+.lpGutsAboutTxt>p {
+    font-size: 18px;
+    padding-inline-start: 4rem;
+    padding-top: 3rem;
+    line-height: 32px;
+}
+
+.lpGutsAboutImg {
+    display: flex;
+    width: 50%;
+    justify-content: center;
+    padding-top: 2rem;
+}
+
+.lpGutsSymptoms {
+    padding-top: 8rem;
+    padding-bottom: 0;
+    padding-inline: 8rem;
+}
+
+.lpGutsSymptoms>h1 {
+    font-size: 24px;
+}
+
+.lpGutsCards {
+    display: flex;
+    padding-top: 2.5rem;
+    justify-content: space-between;
+}
+
+.lpGutsCard {
+    display: flex;
+    flex-direction: column;
+    width: 202px;
+    height: 162px;
+    box-shadow: 0px 3px 6px #00000029;
+    border-radius: 10px;
+    padding-inline: 1rem;
+}
+
+.lpGutsCard>img {
+    width: 45px;
+    height: 52px;
+    align-self: center;
+    margin-top: 2.5rem;
+}
+
+.lpGutsCardTxt {
+    font-size: 18px;
+    padding: 2rem;
+    text-align: center;
+    color: #707070;
+    font-weight: 500;
+}
+
+.lpGutsCardTxtFatigue {
+    padding-inline: 5rem;
+}
+
+.lpGutsWhy {
+    padding: 4rem;
+    padding-bottom: 2rem;
+    padding-inline: 8rem;
+    background-color: #fafafa;
+    margin-top: 40px;
+}
+
+.lpGutsWhy>h1 {
+    font-size: 24px;
+    padding-bottom: 1.7rem;
+}
+
+.lpGutsWhy>p {
+    font-size: 18px;
+    padding-block: 10px;
+    padding-bottom: 5px;
+    line-height: 32px;
+}
+
+.lpGutsTesting {
+    padding: 4rem;
+    padding-inline: 8rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.lpGutsTestingTxt {
+    width: 48%;
+}
+
+.lpGutsTestingTxt>h1 {
+    font-size: 24px;
+    padding-bottom: 1.7rem;
+}
+
+.lpGutsTestingTxt>p {
+    line-height: 32px;
+    font-size: 18px;
+    padding-top: 1rem;
+}
+
+.lpGutsDietLife {
+    display: flex;
+}
+
+.lpGutsDiet {
+    width: 50%;
+    padding-inline: 8rem;
+    background-color: #0e3f6c;
+    padding-block: 4rem;
+    color: white;
+}
+
+.lpGutsDiet>h1 {
+    font-size: 24px;
+    padding-bottom: 1.7rem;
+}
+
+.lpGutsLife {
+    width: 50%;
+    padding-block: 4rem;
+    padding-inline: 8rem;
+    background-color: #fafafa;
+}
+
+.lpGutsLife>h1 {
+    font-size: 24px;
+}
+
+.lpGutsLife>p {
+    line-height: 32px;
+    font-size: 18px;
+    padding-top: 1rem;
+}
+
+.lpGutsPhases {
+    display: flex;
+    justify-content: space-between;
+    padding-block: 2rem;
+}
+
+.lpGutsPhasesCard {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 111px;
+    height: 211px;
+}
+
+.lpGutsPhasesCard>p {
+    color: white;
+    font-size: 16px;
+}
+
+.lpGutsPhasesCard>img {
+    position: absolute;
+    width: 97px;
+    height: 108px;
+}
+
+.lpGutCalTxt {
+    color: #0e3f6c;
+    font-size: 18px;
+    font-weight: 700;
+    position: absolute;
+    margin-top: -70px;
+    text-align: center;
+    margin-left: 20px;
+}
+
+.lpGutsMoreInfo {
+    padding-inline: 8rem;
+    display: flex;
+    padding-block: 4rem;
+}
+
+.lpGutsMoreInfoTxt {
+    width: 50%;
+    padding-block: 8rem;
+}
+
+.lpGutsMoreInfoTxt>h1 {
+    font-size: 24px;
+    padding-bottom: 1.7rem;
+}
+
+.lpGutsMoreInfoTxt>p {
+    line-height: 32px;
+    font-size: 18px;
+    padding-top: 1rem;
+    width: 85%;
+}
+
+.lpGutsMoreInfoTxt>p>ul {
+    margin-left: 2rem;
+}
+
+.lpGutsMoreInfoTxt>p>ul>li {
+    list-style: disc;
+}
+
+.lpGutsMoreInfoForm {
+    width: 50%;
+}
+
+.lpGutsMoreInfoForm>form {
+    display: flex;
+    flex-direction: column;
+    width: 640px;
+    height: 625px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    box-shadow: 0px 3px 6px #00000029;
+}
+
+.lpGutsFormInp {
+    width: 560px;
+    height: 70px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    margin-inline: auto;
+    margin-bottom: 1.8rem;
+    border-radius: 5px;
+    padding: 1.7rem;
+}
+
+.lpGutsFormInp>span {
+    font-size: 28px;
+    color: #a7a7a7;
+    margin-top: 3px;
+}
+
+.lpGutsFormInp>input {
+    width: 80%;
+    font-size: 26px;
+    color: #a7a7a7;
+    border: none;
+    margin-right: 20px;
+}
+
+.lpGutsFormInp>select {
+    width: 60%;
+    font-size: 26px;
+    color: #a7a7a7;
+    border: none;
+    background-color: white;
+    width: 80%;
+}
+
+.lpGutsFormInp>select:focus {
+    border: none !important;
+    outline: none !important;
+}
+
+.lpGutsFormInpHalf {
+    display: flex;
+    width: 560px;
+    margin-inline: auto;
+    justify-content: space-between;
+}
+
+.lpGutsFormInpHalf>.lpGutsFormInp {
+    width: 261px;
+    margin-inline: 0;
+}
+
+.lpGutsMoreInfoForm>form>button {
+    width: 560px;
+    height: 83px;
+    background-color: #e5184e;
+    color: white;
+    font-size: 32px;
+    font-weight: 500;
+    border: none;
+    margin-inline: auto;
+    margin-bottom: 5rem;
+    margin-top: 2rem;
+    border-radius: 5px;
+}
+
+.lpGutsDisclaimer {
+    font-size: 18px;
+    margin: 8rem;
+}
+
+.noDisplayWeb {
+    display: none;
+}
+
+.lpGutTestFormError {
+    color: red;
+    margin-left: 5rem;
+    font-size: 13px;
+    margin-top: -15px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.lpGutcityListWeb {
+    position: relative;
+    width: 560px;
+    margin-left: 40px;
+    margin-top: -59px;
+    font-size: 20px;
+}
+
+.lpGutcityListWeb>.cityLIstLP {
+    font-size: 20px;
+}
+
+.notificationPopup_modal {
+    padding: 0 !important;
+    border-radius: 10px;
+    max-height: 95vh;
+    width: 50% !important;
+}
+
+/* Media Queries */
+
+@media (max-width: 1024px) {
+    .notificationPopup_modal {
+        width: 60% !important;
+    }
+}
+
+@media (max-width: 780px) {
+    .notificationPopup_modal {
+        padding: 1.2rem;
+        max-height: 95vh;
+        width: 85% !important;
+    }
+}
+
+@media (max-width: 720px) {
+    .lpGutsContainer {
+        width: auto;
+    }
+
+    .lpGutsHead {
+        width: 100vw;
+        height: 117px;
+        font-size: 24px;
+        font-weight: 500;
+        background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/195f0f50-f470-4a35-bd9e-2a9bcc34ad0c.png");
+    }
+
+    .lpGutsAbout {
+        padding: 10px;
+        flex-direction: column-reverse;
+    }
+
+    .lpGutsAboutTxt {
+        width: 100%;
+    }
+
+    .lpGutsAboutTxt>h1 {
+        font-size: 20px;
+        font-weight: 500;
+        text-align: center;
+        margin-top: 5rem;
+        padding-inline-start: 0rem;
+    }
+
+    .lpGutsAboutTxt>p {
+        padding-inline-start: 10px;
+        padding-inline-end: 3rem;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .lpGutsAboutImg {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        padding-top: 2rem;
+    }
+
+    .lpGutsAboutImg>img {
+        width: 311px;
+        height: 183px;
+    }
+
+    .lpGutsSymptoms {
+        padding-inline: 10px;
+        padding-top: 5rem;
+    }
+
+    .lpGutsSymptoms>h1 {
+        padding-inline: 10px;
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    .lpGutsCards {
+        display: grid;
+        gap: 20px;
+        grid-template-columns: auto auto;
+        justify-content: space-evenly;
+        margin-inline: 2rem;
+    }
+
+    .lpGutsCard {
+        width: 144px;
+        height: 119px;
+    }
+
+    .lpGutsCard>img {
+        width: 23px;
+        height: 27px;
+        align-self: center;
+        margin-top: 2.5rem;
+    }
+
+    .lpGutsCardTxt {
+        font-size: 14px;
+        padding: 1rem;
+    }
+
+    .lpGutsCardTxtFatigue {
+        padding-inline: 4rem;
+    }
+
+    .lpGutsWhy {
+        padding-inline: 10px;
+        padding-top: 4rem;
+    }
+
+    .lpGutsWhy>h1 {
+        padding-inline: 10px;
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    .lpGutsWhy>p {
+        padding-inline-start: 10px;
+        padding-inline-end: 3rem;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .lpGutsTesting {
+        flex-direction: column-reverse;
+        padding-inline: 20px;
+    }
+
+    .lpGutsTesting>img {
+        width: 312px;
+        height: 262px;
+        margin: auto;
+    }
+
+    .lpGutsTestingTxt {
+        width: 100%;
+        margin-top: 5rem;
+    }
+
+    .lpGutsTestingTxt>h1 {
+        font-size: 20px;
+        font-weight: 500;
+        padding-bottom: 10px;
+    }
+
+    .lpGutsTestingTxt>p {
+        padding-inline-end: 3rem;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .lpGutsDietLife {
+        flex-direction: column;
+    }
+
+    .lpGutsDiet {
+        width: 100%;
+        padding-inline: 20px;
+    }
+
+    .lpGutsDiet>h1 {
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    .lpGutsPhasesCard {
+        width: 85px;
+        height: 170px;
+    }
+
+    .lpGutsPhasesCard>h1 {
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+    .lpGutsPhasesCard>p {
+        font-size: 12px;
+    }
+
+    .lpGutsCal>img {
+        width: 65px;
+    }
+
+    .lpGutCalTxt {
+        font-size: 14px;
+        font-weight: 600;
+        position: absolute;
+        margin-top: -51px;
+        margin-left: 11px;
+    }
+
+    .lpGutsLife {
+        width: 100%;
+        padding-inline: 10px;
+    }
+
+    .lpGutsLife>h1 {
+        font-size: 20px;
+        font-weight: 500;
+        padding-bottom: 10px;
+        text-align: center;
+    }
+
+    .lpGutsLife>p {
+        padding-inline-start: 10px;
+        padding-inline-end: 3rem;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .lpGutsMoreInfo {
+        display: none;
+    }
+
+    .lpGutsDisclaimer {
+        margin-inline: 10px;
+        margin-block: 5rem;
+    }
+
+    .noDisplayMob {
+        display: none;
+    }
+
+    .noDisplayWeb {
+        display: block;
+    }
+
+    .lpGutsDisclaimer>h1 {
+        font-size: 20px;
+        font-weight: 500;
+        padding-bottom: 10px;
+        padding-left: 10px;
+        text-align: left;
+    }
+
+    .lpGutsDisclaimer>p {
+        padding-inline-start: 10px;
+        padding-inline-end: 3rem;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .lpGutsFormMob {
+        width: 311px;
+        background-color: #f5f5f5;
+        border-radius: 5px;
+        box-shadow: 0px 3px 6px #00000029;
+        margin: auto;
+        padding-top: 7rem;
+    }
+
+    .lpGutsFormMobTxt {
+        margin-left: 4rem;
+    }
+
+    .lpGutsFormMobTxt>h1 {
+        font-size: 24px;
+        font-weight: 500;
+        padding-bottom: 10px;
+        color: #0e3f6c;
+    }
+
+    .lpGutsFormMobTxt {
+        font-size: 20px;
+        font-weight: 400;
+        color: #a7a7a7;
+    }
+
+    .lpGutsFormMob>form {
+        padding-inline: 3rem;
+        margin-top: 4rem;
+    }
+
+    .lpGutsFormMob>form>label {
+        font-size: 16px;
+        color: #707070;
+    }
+
+    .lpGutsFormMob>form>input {
+        width: 100%;
+        border: none;
+        font-size: 18px;
+        padding: 7px;
+        margin-top: 5px;
+        margin-bottom: 3rem;
+        border-radius: 6px;
+    }
+
+    .lpGutsFormMob>form>select {
+        width: 100%;
+        border: none;
+        font-size: 18px;
+        padding: 7px;
+        margin-top: 5px;
+        margin-bottom: 3rem;
+        border-radius: 6px;
+        background-color: white;
+        color: #a7a7a7;
+    }
+
+    .lpGutsFormMob>form>select:focus {
+        border: none !important;
+        outline: none !important;
+    }
+
+    .lpGutsFormMob>form>button {
+        width: 100%;
+        border: none;
+        font-size: 18px;
+        font-weight: 500;
+        padding: 7px;
+        background-color: #e5184e;
+        color: white;
+        margin-bottom: 2.5rem;
+    }
+
+    .lpGutcityList {
+        position: relative;
+        top: -29px;
+    }
+}
+
+@media (max-width: 390px) {
+    .notificationPopup_modal {
+        padding: 1.2rem;
+        max-height: 95vh;
+        width: 90% !important;
+    }
+}

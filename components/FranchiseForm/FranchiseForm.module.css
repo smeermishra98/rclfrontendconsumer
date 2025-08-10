@@ -1,0 +1,38 @@
+.franchiseForm .modal-form input {
+  margin-bottom: 0;
+}
+
+.franchiseForm .form_input,
+.citySelect {
+  /* margin-bottom: 2rem; */
+  display: flex;
+  /* flex-direction: column; */
+  border: 1px solid #ccc;
+  flex-direction: revert;
+  width: 100%;
+  overflow: hidden;
+  justify-content: space-between;
+  align-items: center;
+  height: 5rem;
+}
+
+.franchiseForm .citySelect > input {
+  width: 91%;
+  font-size: 2rem;
+  padding: 0px;
+  height: 100%;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+  border: none;
+  opacity: 1;
+  /* margin-bottom: 0.2rem; */
+  font-family: "Jost";
+  /* border: 1px solid; */
+}
+
+@media (max-width:780px){
+  .franchiseForm .citySelect > input{
+    font-size: 2.5rem;
+  }
+}

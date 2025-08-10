@@ -1,0 +1,39 @@
+.buttonCont {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  /* padding: 0 16px 20px; */
+  padding: 6px 16px 20px;
+  width: 100%;
+  z-index: 1;
+}
+
+.buttonCont>button {
+  width: 100%;
+  height: 48px;
+  background: linear-gradient(225.9deg, #0E3F6C 0%, #235B8E 101.63%);
+  border-radius: 15px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #FFFFFF;
+}
+
+.disabled {
+  background: #9D9FA1 !important
+}
+
+.buttonCont>button:disabled {
+  background: #9D9FA1 !important
+}
+
+@media screen and (min-width:601px) {
+  .buttonCont {
+    position: static;
+    padding: 0;
+    margin-top: 20px;
+  }
+
+  .buttonCont>button {
+    font-size: 16px;
+  }
+}

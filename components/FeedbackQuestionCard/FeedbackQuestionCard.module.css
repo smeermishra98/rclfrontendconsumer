@@ -1,0 +1,104 @@
+.mainDiv {
+    min-width: 38rem;
+    box-shadow: 3px 3px 10px #00000014;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-around;
+    min-height: 20rem;
+    margin-bottom: 5rem;
+    border-radius: 5px;
+    margin: 2rem;
+}
+
+.mainDiv > span {
+    font-size: 1.6rem;
+    color: #707070;
+}
+.mainDiv > p {
+    font-size: 1.8rem;
+    margin: 0 1.5rem;
+}
+.ansBtns {
+    width: 36rem;
+    display: flex;
+    justify-content: space-around;
+}
+.ansBtns > button {
+    width: 15rem;
+    height: 5rem;
+    background: #F6F6F6;
+    border: 1px solid #3C4D4D;
+    border-radius: 5px;
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.ansBtns > button > svg {
+    font-size: 3rem;
+    margin-right: 1rem;
+    cursor: pointer;
+}
+
+/* ////////////// INPUT FEEDBACK ////////////// */
+
+.mainContainer {
+    background-color: white;
+    width: 100%;
+    min-height: 40rem;
+    padding: 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 6px;
+    min-width: 35rem;
+}
+.head > p {
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+}
+.text_field > textarea {
+    background-color: #F6F6F6;
+    border-radius: 5px;
+    border: none;
+    color: black;
+    padding: 1rem;
+    font-size: 1.6rem;
+    font-family: 'Jost';
+    min-width: 33rem;
+    height: 20rem;
+    margin-top: 2rem;
+}
+.subBtn {
+    background-color: #E00646;
+    width: 100%;
+    color: white;
+    font-weight: 500;
+    border: none;
+    border-radius: 5px;
+    height: 4.5rem;
+    font-size: 1.6rem;
+    margin-top: 2rem;
+    cursor: pointer;
+}
+
+.responseModal {
+    height: 20rem;
+    background-color: white;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+}
+.responseModal > h2 {
+    font-size: 1.8rem;
+}
+.responseModal > img {
+    margin-bottom: 2rem;
+}

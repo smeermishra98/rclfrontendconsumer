@@ -1,0 +1,17 @@
+.mobileCart {
+  display: none;
+}
+
+
+@media screen and (max-width: 480px) {
+  .DeskCart {
+      display: none;
+  }
+  .mobileCart {
+    display: block;
+    height: 100vh;
+    position: relative;
+    overflow-y: scroll;
+    padding-bottom: 75px;
+  }
+}

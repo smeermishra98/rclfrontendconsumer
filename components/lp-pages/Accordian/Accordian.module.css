@@ -1,0 +1,43 @@
+.banner__parameter__accordian {
+  width: 90%;
+  margin: 20px 0;
+  background-color: #fff;
+}
+
+.upper__deck {
+  cursor: pointer;
+  font-size: 22px;
+  color: #2b2b2b;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 30px;
+  font-weight: 500;
+  flex: 1;
+}
+
+.upper__deck > div {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.lower__deck {
+  color: #a7a7a7;
+  font-size: 16px;
+  margin: 10px 0 0 0;
+}
+
+@media screen and (max-width: 768px) {
+  .banner__parameter__accordian {
+    width: 90%;
+    margin: 20px auto;
+    background-color: #fff;
+  }
+
+  .upper__deck {
+    font-size: 16px;
+    justify-content: space-between;
+  }
+}

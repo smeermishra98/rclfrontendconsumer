@@ -1,0 +1,625 @@
+.contact_usDiv {
+  background: transparent
+    url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/76f06e41-b77b-486e-88ee-35725b1779b3.jpeg");
+  background-position: center;
+  background-size: 100% 100%;
+  opacity: 1;
+  width: 100%;
+  height: 80vh;
+}
+
+.Main_container {
+  /*background: transparent url('../../Assets/ContactUs/Group8948.png');
+      background-position: center;
+      background-size: 100% 100%;
+      background-repeat: no-repeat;*/
+  display: flex;
+  max-width: 1250px;
+  margin: auto;
+  height: 100%;
+}
+
+.contactLeftSide {
+  width: 50%;
+  text-align: justify;
+  padding: 13% 0 0 20px;
+}
+
+.contactLeftSide > h1 {
+  letter-spacing: 0px;
+  color: #e5184e;
+  opacity: 1;
+  font-family: "Jost", sans-serif;
+  font-size: 5rem;
+  font-weight: 600;
+  margin-top: 16%;
+}
+
+.contactLeftSide > p,
+.contactLeftSide > span {
+  font-size: 1.6vw;
+  letter-spacing: 0px;
+  color: #0e3f6c;
+  font-weight: 400;
+  text-transform: capitalize;
+  opacity: 1;
+  /*font-size: 3.2rem;*/
+}
+
+.contactLeftSide .MobileView {
+  display: none;
+}
+
+.contactRightSide {
+  width: 50%;
+}
+
+.contactRightSide {
+  /*height: 763px;*/
+  opacity: 1;
+  /*position: relative;*/
+  /*margin-right: 20px;*/
+}
+
+.contactRightSide > img {
+  display: none;
+}
+
+.contactRightSide .image_bottom_b {
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  border: 3.5px solid #e5184e;
+  border-radius: 5px;
+  background-color: #e5184e;
+}
+
+.contact_usForm {
+  background: #ffffff 0% 0% no-repeat padding-box;
+  width: 100%;
+  display: flex;
+  padding: 0 20px;
+  max-width: 1250px;
+  margin: auto;
+}
+
+.contact_Address {
+  width: 35%;
+  margin-top: 3%;
+}
+
+.formInputDiv {
+  position: relative;
+}
+
+.formInputDiv > span {
+  position: absolute;
+  bottom: -20px !important;
+} 
+
+.formInputDiv2 span {
+  position: static !important;
+}
+
+.contact_Address .homeUrl {
+  color: #707070;
+  font-family: "Jost";
+  font-size: 2.4rem;
+  margin-right: 10px;
+  font-weight: 500;
+}
+
+.contact_Address .ContactUrl {
+  color: #e5184e;
+  font-family: "Jost";
+  font-size: 2.4rem;
+  font-weight: 500;
+}
+
+.contact_Address .ContactUrl:before {
+  content: "|";
+  margin-right: 10px;
+  color: #707070;
+}
+
+.contact_Form {
+  width: 65%;
+  margin-left: 4%;
+  margin-top: 3%;
+  margin-bottom: 8%;
+}
+
+.contact_Form > p {
+  color: #e5184e;
+  font-size: 2rem;
+  font-family: "Jost";
+  font-weight: 500;
+  margin-bottom: 0;
+}
+
+.contact_Form .contactSForm {
+  border: 0.5px solid #00000029;
+  padding: 30px 20px;
+  margin-top: 2.5rem;
+}
+
+/*.borderUrl{
+      border-right: 2px solid;
+      margin: 0 20px;
+  }*/
+.addressDiv {
+  border: 0.5px solid #00000029;
+  /*padding: 60px 25px;*/
+  padding: 30px 20px;
+  margin-top: 2rem;
+  padding-right: 15px;
+}
+
+.addressDiv > p {
+  margin-bottom: 10px;
+}
+
+.addressDiv > h2 {
+  letter-spacing: 0px;
+  color: #0e3f6c;
+  font-family: "Jost", sans-serif;
+  font-size: 1.6vw;
+  font-weight: 500;
+  padding-bottom: 16px;
+}
+
+.addressDiv .address_heading {
+  letter-spacing: 0px;
+  color: #0e3f6c;
+  font-family: "Jost", sans-serif;
+  font-size: 2.3rem;
+  cursor: pointer;
+}
+
+.addressDiv .getDirectionULine {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.addressDiv .address_icon {
+  font-size: 1.8vw;
+  color: #0e3f6c;
+  vertical-align: middle;
+  margin-right: 15px;
+}
+
+.addressDiv .address_icon > svg {
+  background-color: #0e3f6c;
+  padding: 5px;
+  border-radius: 50%;
+  color: #fff;
+}
+
+.addressDiv .locationIcon {
+  margin-left: -5px;
+  font-size: 2.5vw;
+  color: #0e3f6c;
+  vertical-align: middle;
+  margin-right: 15px;
+}
+
+.addressDiv > p {
+  margin-bottom: 20px;
+  font-size: 1.3vw;
+  font-family: "Jost";
+  font-weight: 400;
+  color: #707070;
+}
+
+.contactSForm .bottom_form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.contactSForm .bottom_form .flex_column {
+  flex-direction: column;
+  position: relative;
+}
+
+.contactSForm .bottom_form .d_flex {
+  display: flex;
+  width: 48%;
+  position: relative;
+}
+
+.contactSForm .labels {
+  color: #707070;
+  font-size: 1.5rem;
+  margin-bottom: 0px;
+  font-weight: 500;
+}
+
+.contactSForm .selectDrop {
+  margin-bottom: 30px;
+}
+
+.contactSForm .textarea {
+  position: relative;
+}
+
+.contactSForm .textarea > textarea {
+  height: 200px;
+  font-size: 1.8rem;
+  padding: 1rem 2.5rem;
+  width: 100%;
+  outline: none;
+  margin: 1rem 0;
+  background: #fafafa 0% 0% no-repeat padding-box;
+  border: 0.20000000298023224px solid #31ccb0;
+  border-radius: 5px;
+  opacity: 1;
+  font-family: "Jost";
+  color: #a7a7a7;
+  font-weight: 400;
+}
+
+.contactSForm .textarea > textarea::placeholder,
+.contactSForm .contactInput::placeholder {
+  color: #a7a7a7;
+}
+
+.contactSForm .contactInput {
+  font-size: 1.8rem;
+  padding: 0 2rem;
+  width: 100%;
+  outline: none;
+  height: 4rem;
+  margin: 1rem 0;
+  background: #fafafa 0% 0% no-repeat padding-box;
+  border: 0.20000000298023224px solid #31ccb0;
+  border-radius: 5px;
+  opacity: 1;
+  font-family: "Jost";
+  color: #a7a7a7;
+  font-weight: 400;
+}
+
+.contactSForm .contactSelect {
+  font-size: 1.8rem;
+  padding: 0 2rem;
+  width: 100%;
+  outline: none;
+  height: 4rem;
+  margin: 1rem 0;
+  background: #fafafa 0% 0% no-repeat padding-box;
+  border: 0.20000000298023224px solid #31ccb0;
+  border-radius: 5px;
+  opacity: 1;
+  font-family: "Jost", sans-serif;
+  color: #a7a7a7;
+  font-weight: 400;
+  position: relative;
+}
+
+.contactSelect:after {
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 6px solid #f00;
+  position: absolute;
+  top: 40%;
+  right: 5px;
+  content: "";
+  z-index: 0;
+}
+
+.contactSForm textarea:focus-visible {
+  outline: unset;
+}
+
+.contactSForm textarea:focus {
+  border: 1px solid #31ccb0;
+}
+
+.contactSForm .contact_form_submit {
+  margin-top: 30px;
+  background: #e5184e;
+  color: #ffffff;
+  font-size: 18px;
+  font-family: "Jost", sans-serif;
+  padding: 5px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.mobile_urls {
+  display: none;
+}
+
+.contactSForm .error {
+  font-size: 1.5rem;
+}
+
+.contactSForm .selectDrop {
+  overflow: hidden;
+  position: relative;
+  padding: 10px 0;
+}
+
+.contactSForm .selectDrop:after {
+  width: 0;
+  height: 0;
+  position: absolute;
+  top: 82%;
+  right: 5px;
+  content: "^";
+  z-index: 98;
+  transform: rotate(180deg);
+  font-size: 45px;
+  color: #31ccb0;
+}
+
+.contactSForm .selectDrop select {
+  position: relative;
+  z-index: 0;
+  background: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+.contactSForm .cityList {
+  max-height: 200px;
+  overflow: auto;
+  box-shadow: 0 14px 28px rgb(0 0 0 / 10%), 0 10px 10px rgb(0 0 0 / 5%);
+  margin-bottom: 1rem;
+  position: absolute;
+  top: 70px !important;
+  z-index: 99999;
+  width: 100%;
+  margin-top: -9px;
+}
+
+.contactSForm .cityItem {
+  padding: 0.8rem 1rem;
+  text-align: left;
+  font-weight: normal;
+  background: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.contactSForm .cityItem:hover {
+  background: #ccc;
+}
+.cityItem > span {
+  font-size: 1.5rem;
+}
+
+.pacDrop > span {
+  display: flex;
+  align-items: center;
+}
+.pacDrop {
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  padding-top: 1rem;
+  color: #31ccb0;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.shownc {
+  height: auto !important;
+}
+
+.bookedTestDetails {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 10px;
+}
+
+.error {
+  color: red;
+  font-size: 13px !important;
+  margin-bottom: 10px !important;
+}
+
+.successDiv {
+  width: 100%;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .contactSForm .cityList {
+    /*width: calc(100% - 1rem);*/
+    max-height: 200px;
+    overflow: auto;
+    box-shadow: 0 14px 28px rgb(0 0 0 / 10%), 0 10px 10px rgb(0 0 0 / 5%);
+    margin-bottom: 1rem;
+    position: absolute;
+    top: 70px !important;
+    z-index: 99999;
+    width: 100%;
+    margin-top: -9px;
+  }
+}
+
+@media (max-width: 780px) {
+  .contactSForm .cityList {
+    /*width: calc(100% - 1rem);*/
+    max-height: 200px;
+    overflow: auto;
+    box-shadow: 0 14px 28px rgb(0 0 0 / 10%), 0 10px 10px rgb(0 0 0 / 5%);
+    margin-bottom: 1rem;
+    position: absolute;
+    top: 70px !important;
+    z-index: 99999;
+    width: 100%;
+    margin-top: -9px;
+  }
+  .contact_usDiv {
+    background: transparent
+      url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/2ccfcca9-486a-41de-9044-ea79639c2749.jpeg");
+    background-position: center;
+    background-size: 100% 100%;
+    opacity: 1;
+    width: 100%;
+    height: 80vh;
+    overflow: hidden;
+  }
+  .Main_container {
+    flex-direction: column-reverse;
+    background: unset;
+  }
+  .contact_usDiv .contactLeftSide {
+    padding: 0 0 40px 0;
+    width: 100%;
+    text-align: center;
+  }
+  .contactRightSide {
+    width: 100%;
+    /*padding-right: 240px;*/
+    padding-top: 68px;
+  }
+  .contactRightSide .image_bottom_b {
+    left: 0;
+    right: 0;
+    width: 75%;
+    margin: 0 auto;
+    bottom: 15px;
+    border: 2.5px solid #e5184e;
+  }
+  .contactRightSide > img {
+    height: auto;
+    margin-top: 40px;
+    display: block;
+    margin-left: -25%;
+  }
+  .contactLeftSide > h1 {
+    margin-top: 0;
+  }
+  .contactLeftSide > span {
+    font-size: 4vw;
+  }
+  .contactLeftSide > p {
+    font-size: 4vw;
+    margin-bottom: 0;
+  }
+  .contact_usForm {
+    display: block;
+    padding: 0 10px;
+    margin-top: 0;
+  }
+  .contact_Address,
+  .contact_Form {
+    width: 100%;
+  }
+  .contact_Form {
+    margin-left: 0;
+    margin-bottom: 25%;
+  }
+  .contact_Form > p {
+    margin: 20px 0;
+    font-size: 2rem;
+    padding: 0 0 0 20px;
+  }
+  .contact_Address .addressDiv > h2 {
+    font-size: 4vw;
+    /* margin-bottom: 10px; */
+  }
+  .contact_Address .addressDiv > p {
+    font-size: 2rem;
+  }
+  .contact_Address .addressDiv .address_heading,
+  .contact_Address .addressDiv {
+    font-size: 5vw;
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+  .contact_Address .address_icon {
+    font-size: 7.5vw;
+  }
+  .contact_Address .addressDiv .locationIcon {
+    font-size: 8.5vw;
+  }
+  .contact_usForm .contact_Address .urls {
+    display: none;
+  }
+  .contact_usForm .contact_Address .mobile_urls {
+    display: block;
+    margin: 15px 0;
+  }
+  .contact_usForm .contact_Address .Contact_Url {
+    color: #e5184e;
+    font-family: "Jost";
+    margin: 20px 0;
+    font-size: 6vw;
+    font-weight: 400;
+    padding: 0 20px;
+  }
+  .addressDiv {
+    margin-top: 0;
+    padding: 15px 20px 10px 20px;
+  }
+  .contactLeftSide .MobileView {
+    display: block;
+    font-size: 2.2rem;
+  }
+  .contactLeftSide .WebView {
+    display: none;
+  }
+  .contactSForm .bottom_form {
+    display: block;
+    margin-bottom: 0;
+  }
+  .contactSForm .bottom_form .d_flex {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+  .contactSForm .selectDrop {
+    margin-bottom: 30px;
+  }
+  .contactSForm .contactInput {
+    height: 5rem;
+    border-radius: 5px;
+    font-size: 2.3rem;
+  }
+  .contactSForm .error {
+    margin-bottom: 30px;
+    font-size: 2rem;
+  }
+  .contactSForm .selectDrop {
+    margin-bottom: 0px;
+  }
+
+  .contactSForm .contactSelect {
+    height: 5rem;
+    font-size: 2.3rem;
+    border-radius: 5px;
+  }
+  .contactSForm .labels {
+    font-size: 2.4rem;
+    font-weight: 400;
+  }
+  .contactSForm .textarea > textarea {
+    font-size: 2.3rem;
+    border-radius: 5px;
+    height: 150px;
+  }
+  .contactSForm .contact_form_submit {
+    border-radius: 5px;
+    padding: 10px 20px;
+  }
+  .addressDiv > p {
+    margin-bottom: 15px;
+  }
+  .contactSForm .selectDrop:after {
+    top: 85%;
+    right: 5px;
+    z-index: 0;
+  }
+  .contactSForm .cityList {
+    top: 94px !important;
+  }
+}

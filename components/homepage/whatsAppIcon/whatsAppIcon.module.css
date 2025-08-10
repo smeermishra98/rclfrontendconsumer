@@ -1,0 +1,13 @@
+.waContainer{
+    display: none;
+  }
+  
+  @media(max-width:480px){
+    .waContainer {
+      position: fixed;
+      display: flex;
+      justify-content: flex-end;
+      bottom: 60px;
+      right: 10px;
+    }
+  }

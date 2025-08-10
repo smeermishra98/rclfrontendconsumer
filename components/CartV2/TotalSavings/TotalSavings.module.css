@@ -1,0 +1,57 @@
+.savings__cont {
+  background-color: #E9FFF7;
+  width: 100vw;
+  padding: 10px 5vw;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}
+
+.savings__VIP__icon {
+  font-size: 3.5rem;
+}
+
+.savings__amount__cont {
+  display: flex;
+  flex-direction: column;
+}
+
+.savings__amount {
+  font-size: 12px;
+  font-weight: 600;
+}
+.savings__amount>em{
+  font-family: 'Bebas Neue';
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.savings__text {
+  font-size: 12px;
+  margin-left: 2px;
+}
+
+@media screen and (min-width:576px) {
+  .savings__cont {
+    width: 100%;
+    padding: 10px 21px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+  }
+
+  .savings__VIP__icon {
+    font-size: 4rem;
+  }
+
+  .savings__amount {
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .savings__text {
+    font-size: 14px;
+    margin-left: 2px;
+  }
+}

@@ -1,0 +1,391 @@
+/* BOOKING DETAILS */
+.orderSummeryMain {
+  max-width: 500px;
+  /* border: 1px solid; */
+  margin: auto;
+  position: relative;
+  background-color: #f9f9f9;
+  margin: 4rem 1.5rem 1rem 1.5rem;
+  padding: 4rem 2rem 3rem 2rem;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.orderSummeryMain > svg {
+  position: absolute;
+  top: -17px;
+  left: 47%;
+  font-size: 4rem;
+}
+.orderSummeryMain > h3 {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+}
+.infoPara {
+  display: flex;
+  justify-content: center;
+  font-size: 12px;
+  color: #9d9fa1;
+}
+
+.bookingInfoDiv {
+  display: flex;
+  margin-top: 2rem;
+}
+.bookingInfoDetails {
+  display: flex;
+  flex-direction: column;
+  flex: 10;
+}
+.svgDiv {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  background-color: #ffffff;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  flex: 1;
+  margin-left: 1rem;
+  font-size: 1.6rem;
+}
+.bookingInfoDetails > span {
+  font-size: 12px;
+  margin-left: 2rem;
+}
+.bookingInfoTitle {
+  color: #9d9fa1;
+  font-weight: 500;
+}
+.paymentStatus {
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-block: 2rem 1rem;
+  color: #e00646;
+}
+.paymentStatus > svg {
+  margin-right: 1rem;
+}
+.paymentDoneStatus {
+  font-size: 14px;
+  color: #31ccb0;
+  font-weight: 500;
+  margin: auto;
+  margin-top: 19px;
+}
+.paymentFailInfo {
+  font-size: 11px;
+  color: #9d9fa1;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+.payNowbtn {
+  height: 40px;
+  border: none;
+  background-color: #e00646;
+  color: #ffffff;
+  font-weight: 500;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* ------------ END BOOKING DETAILS ------------- */
+/* ------------ DISPLAY SAVING ------------- */
+.displaySavingMain {
+  max-width: 500px;
+  margin: 2rem 1.5rem 1rem 1.5rem;
+  padding: 1.5rem 1rem;
+  display: flex;
+  align-items: center;
+  background-color: #e9fff7;
+  border-radius: 10px;
+}
+.savingSvg {
+  padding: 0.5rem;
+  border-radius: 50%;
+  margin: 0 2rem 0 1rem;
+  background-color: #ffffff;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.savingSvg > svg {
+  /* font-size: 2.5rem; */
+  height: 25px;
+  width: 25px;
+}
+.savingtext {
+  display: flex;
+  flex-direction: column;
+}
+.topText {
+  font-size: 14px;
+  font-weight: 500;
+}
+.bottomText {
+  font-size: 12px;
+  color: #707070;
+}
+
+/* ----------END DISPLAY SAVING ------------- */
+/* ---------- VERIFICATION BOOKING ------------- */
+.verificationMain {
+  max-width: 500px;
+  margin: 2rem 1.5rem 1rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  background-color: #f6f6f6;
+  border-radius: 10px;
+  padding: 2rem 1.5rem;
+}
+.verificationMain > h3 {
+  font-size: 16px;
+  margin: 0.5rem 0 1.5rem 0;
+  font-weight: 600;
+  display: flex;
+}
+.verificationMain > h3 > svg {
+  font-size: 3rem;
+  margin-right: 1.2rem;
+}
+.dullText {
+  font-size: 10px;
+  color: #a7a7a7;
+  font-weight: 500;
+}
+.packageNameDiv {
+  display: flex;
+  flex-direction: column;
+  /* justify-content: space-between; */
+  margin-top: 0.5rem;
+  /* align-items: center; */
+}
+.packNameDiv {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.packName {
+  font-size: 14px;
+}
+.packPrice {
+  font-size: 18px;
+  font-family: "Bebas Neue";
+  font-weight: 400;
+  font-style: normal;
+}
+.horizontalLine {
+  margin: 1rem 0 2rem 0;
+}
+.infoText {
+  font-size: 14px;
+  color: #9d9fa1;
+  margin-bottom: 2rem;
+}
+.infoPhone {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+.infoPhone > svg {
+  color: #31ccb0;
+  margin-left: 8px;
+}
+.infoNumber {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 2rem;
+}
+
+.infoEmailVerify {
+  font-size: 14px;
+  font-weight: 500;
+}
+.editVerifiedEmail {
+  font-size: 13px;
+  font-weight: 500;
+  color: #0e3f6c;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.editVerifiedEmail > svg {
+  margin-left: 0.5rem;
+  font-size: 1.8rem;
+}
+.verifyEmailDiv {
+  display: flex;
+  justify-content: space-between;
+}
+
+.infoEmail {
+  font-size: 14px;
+}
+.infoEmail > svg {
+  color: #31ccb0;
+  margin-left: 8px;
+}
+.emailInput {
+  border: none;
+  margin-top: 4px;
+  height: 42px;
+  padding: 1rem 8.5rem 1rem 1.2rem;
+  font-size: 14px !important;
+  border-radius: 10px;
+  width: 100%;
+  font-weight: 500;
+}
+.form {
+  position: relative;
+}
+.verifyBtn {
+  height: 55%;
+  position: absolute;
+  top: 12px;
+  right: 0px;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  padding-right: 1rem;
+  color: #0e3f6c;
+  font-weight: 500;
+  cursor: pointer;
+}
+.verifyBtn > svg {
+  margin-left: 1rem;
+  font-size: 2rem;
+  color: #0e3f6c;
+  stroke-width: 3px;
+  cursor: pointer;
+}
+.disableVerifyBtn {
+  height: 55%;
+  position: absolute;
+  top: 12px;
+  right: 0px;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  padding-right: 1rem;
+  color: #9d9fa1;
+  font-weight: 500;
+  cursor: not-allowed;
+}
+.disableVerifyBtn > svg {
+  margin-left: 1rem;
+  font-size: 2rem;
+  color: #9d9fa1;
+  stroke-width: 3px;
+  cursor: not-allowed;
+}
+.editDiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 4px;
+}
+.enterOtpText {
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 1.5rem;
+}
+.editBtn {
+  color: #31ccb0;
+  font-size: 14px;
+  cursor: pointer;
+}
+.displayInputEmail {
+  font-size: 12px;
+  font-weight: 500;
+}
+.inputOtpDiv {
+  display: flex;
+  justify-content: space-between;
+}
+.timerDiv {
+  display: flex;
+  flex-direction: column;
+  margin-top: 1.2rem;
+  text-align: end;
+}
+.otpSubmitBtn {
+  width: 100%;
+  height: 44px;
+  border: none;
+  border-radius: 5px;
+  background-color: #0e3f6c;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 5px;
+  cursor: pointer;
+}
+.countDown {
+  font-size: 14px;
+  font-weight: 500;
+  color: #e00646;
+}
+.resendbtn {
+  font-size: 14px;
+  font-weight: 500;
+  color: #9d9fa1;
+  cursor: not-allowed;
+}
+.resendbtnActive {
+  font-size: 14px;
+  font-weight: 500;
+  color: #0e3f6c;
+  cursor: pointer;
+}
+.invalidOtp {
+  font-size: 14px;
+  color: #e00646;
+  margin-left: 5px;
+}
+/* ----------END VERIFICATION BOOKING ------------- */
+
+.redcashSvg {
+  height: 18px !important;
+  width: 18px !important;
+}
+
+@media (min-width: 801px) {
+  .bookingInfoDetails {
+    flex: 20;
+  }
+  .orderSummeryMain > h3 {
+    font-size: 22px;
+  }
+  .infoPara {
+    font-size: 16px;
+  }
+  .bookingInfoDetails > span {
+    font-size: 14px;
+  }
+  .orderSummeryMain > svg {
+    font-size: 5rem;
+    top: -23px;
+  }
+  .orderSummeryMain {
+    max-width: 642px;
+  }
+  .displaySavingMain {
+    max-width: 626px;
+  }
+  .verificationMain {
+    max-width: 626px;
+  }
+}

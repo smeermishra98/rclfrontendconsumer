@@ -1,0 +1,31 @@
+.arrow {
+  border-radius: 50%;
+  min-width: 27px;
+  min-height: 27px;
+  margin: unset;
+  background-color: #fff !important;
+  box-shadow: 0 3px 6px #00000029;
+  display: block;
+}
+.arrow::before {
+  font-size: 17px;
+  color: #8d8d8d !important;
+  font-weight: 900;
+}
+.arrow:hover {
+  background-color: #fff !important;
+}
+.leftArrow {
+  left: 0 !important;
+}
+.rightArrow {
+  right: 0 !important;
+}
+@media (max-width: 480px) {
+  .arrow {
+    display: none !important;
+  }
+  .mobileArrows {
+    display: block !important;
+  }
+}

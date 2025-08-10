@@ -1,0 +1,113 @@
+.faqNew {
+  background: #f1f5f9;
+  font-size: 1.6rem;
+  margin: 12px auto;
+  max-width: 1250px;
+  border-radius: 7px;
+}
+
+.faqNew > p {
+  font-size: 16px;
+  padding: 1rem 1rem 1rem 2rem;
+  font-family: "Poppins";
+}
+
+.faqAnswer {
+  padding: 1rem 2rem 0rem 2rem;
+}
+
+.bgcolorNew{
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+}
+
+.bgcolorNew {
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  /* padding: 1rem; */
+}
+
+.bgBlue {
+  background-color: #0e3f6c !important;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  border-top-left-radius: 7px;
+  border-top-right-radius: 7px;
+  
+}
+
+.colorBlue {
+  color: #0e3f6c;
+}
+
+.FontWhite {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  font-family: "Poppins";
+}
+
+.colorGray {
+  color: gray;
+  font-size: 18px;
+  font-family: "Poppins";
+}
+.forIcons {
+  color: #e5184e;
+  font-size: 18px;
+  font-weight: 600;
+  width: fit-content;
+  height: fit-content;
+}
+
+.forIcons > span{
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+.faq_question{
+  font-size: 16px;
+  color: white;
+  font-family: "Poppins";
+}
+.faqAnswer{
+  font-size: 14px;
+}
+
+@media (max-width: 601px) {
+  .faqNew {
+    background: #f1f5f9;
+    font-size: 1.6rem;
+    margin: 12px auto;
+    width: 100%;
+    font-family: "Poppins";
+  }
+  .faqNew p {
+    width: 98%;
+    margin: 1rem auto;
+    padding-bottom: 1rem;
+  }
+  .colorGray {
+    color: gray;
+    font-size: 14px;
+  }
+  .colorGray {
+    color: gray;
+    font-size: 14px;
+  }
+  .forIcons {
+    color: #e5184e;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .faq_question{
+    font-size: 14px;
+    color: white;
+    font-family: "Poppins";
+  }
+}

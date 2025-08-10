@@ -1,0 +1,610 @@
+.mainContainer {
+  background-color: #f6f6f6;
+  overflow: hidden;
+}
+.NRL_Box {
+  margin: 0rem 5rem;
+}
+.bannerimg {
+  background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/78746dfe-1b74-4ee9-8f52-1cf256ff468b.png");
+  width: 100%;
+  height: 200px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.bannerheading {
+  display: flex;
+  justify-content: center;
+  font-size: 3.5rem;
+  padding: 7.5rem;
+  font: normal normal medium 32px/80px Jost;
+  letter-spacing: 0px;
+  color: #ffffff;
+}
+
+.NRL_Description {
+  box-sizing: border-box;
+  height: auto;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  padding-bottom: 1.5rem;
+}
+.D_padding {
+  margin: 0rem 5rem;
+}
+
+.NRL_Description1 {
+  box-sizing: border-box;
+  height: auto;
+  margin: 0rem 2rem;
+  padding-top: 2rem;
+}
+
+.NRL_Description2 {
+  box-sizing: border-box;
+  height: auto;
+  margin: 2rem;
+}
+
+.NRL_Description p {
+  justify-content: left;
+  font: normal normal normal 18px/32px Jost;
+  color: #707070;
+  line-height: 2.5rem;
+  font-size: 16px;
+  padding: 0.5rem;
+}
+
+.NRL_Departments {
+  border: 1px solid #ffffff;
+  height: auto;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  margin-top: 1.5rem;
+}
+
+.NRL_Departments_heading_div {
+  width: auto;
+  height: 40px;
+  box-sizing: border-box;
+  margin: 2rem;
+}
+
+.NRL_Departments_heading {
+  color: #2e2e2e;
+  display: flex;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 2.2rem;
+}
+
+.NRL_DepartmentsTowBox {
+  box-sizing: border-box;
+  display: flex;
+  height: auto;
+  margin-bottom: 2rem;
+}
+
+.NRL_Departmentsbox1 {
+  height: auto;
+  width: 50%;
+}
+.mobileview {
+  display: none;
+}
+.NRL_Departments_mobileview_div {
+  display: flex;
+  margin: 2rem 2rem 0rem;
+}
+.NRL_Departments_mobileview {
+  display: flex;
+  justify-content: center;
+  font-size: 1.6rem;
+  margin-top: 1.8rem;
+}
+.inputSelected {
+  background: #0e3f6c 0% 0% no-repeat padding-box;
+  border-radius: 3px 3px 3px 3px;
+  color: #ffffff;
+  height: 7rem;
+  width: 50%;
+}
+.inputNotSelected {
+  background: #a7a7a75f 0% 0% no-repeat padding-box;
+  border-radius: 3px 3px 3px 3px;
+  color: #2e2e2e;
+  height: 7rem;
+  width: 50%;
+}
+
+.NRL_Quality {
+  box-sizing: border-box;
+  height: auto;
+  background: #f6f6f6 0% 0% no-repeat padding-box;
+  margin-top: 1.5rem;
+}
+
+.NRL_Quality_heading_div {
+  width: auto;
+  height: auto;
+  box-sizing: border-box;
+  margin: 2rem;
+}
+
+.NRL_Quality_heading {
+  color: #2e2e2e;
+  display: flex;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 2.2rem;
+  /* padding: 1rem; */
+}
+
+.NRL_QualityTowBox {
+  box-sizing: border-box;
+  display: flex;
+  height: auto;
+  margin: 2rem 8rem;
+}
+
+.NRL_Qualitybox1 {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.NRL_Qualitybox1datadiv {
+  display: flex;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  box-shadow: 0px 0px 4px #00000029;
+  border-radius: 5px;
+  box-sizing: border-box;
+  width: 46%;
+  margin-bottom: 1.5rem;
+}
+
+.NRL_box1datadiv1 {
+  box-sizing: border-box;
+  border-radius: 5px;
+  width: 7%;
+}
+
+.NRL_box1datadiv1 img {
+  width: 50%;
+  margin: 2rem 1.5rem;
+}
+
+.NRL_box1datadiv2 {
+  box-sizing: border-box;
+  border-radius: 5px;
+  padding: 1.8rem 2rem 1rem 1rem;
+  width: 92%;
+  color: #707070;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.NRL_box1datadiv3 {
+  color: #a7a7a7;
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 2rem;
+}
+
+.NRL_CoreTeamDr {
+  box-sizing: border-box;
+  height: auto;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  margin-top: 1.5rem;
+}
+
+.NRL_CoreTeamDr_heading_div {
+  width: auto;
+  height: 5rem;
+  box-sizing: border-box;
+  /* margin: 1rem; */
+}
+
+.NRL_CoreTeamDr_heading {
+  color: #2e2e2e;
+  display: flex;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 2.2rem;
+  padding: 2rem;
+}
+
+.NRL_CoreTeamDr_box1_div {
+  box-sizing: border-box;
+  /* margin: 2rem 9rem 2rem 25rem; */
+  margin: 2rem 11rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+.NRL_card {
+  box-sizing: border-box;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  box-shadow: 0px 0px 6px #00000029;
+  border-radius: 10px;
+  opacity: 1;
+  width: 330px;
+  height: 135px;
+  display: flex;
+  justify-content: center;
+  margin: 0rem 2rem 2rem 2rem;
+}
+
+.NRL_cardpart1 {
+  box-sizing: border-box;
+  width: 40%;
+  border-radius: 10px;
+  margin: 1rem;
+}
+
+.NRL_cardpart2 {
+  box-sizing: border-box;
+  width: 60%;
+  border-radius: 10px;
+  justify-content: left;
+  color: #153385;
+  font-weight: 600;
+  font-size: 18px;
+  /* margin-top: 1rem; */
+  padding: 2rem 0rem;
+  height: auto;
+}
+
+.NRL_cardpart2 .NRL_cardpart3 {
+  color: #707070;
+  font-weight: 500;
+  font-size: 15px;
+  margin-top: 1rem;
+  text-transform: capitalize;
+}
+
+.NRL_Dhods {
+  box-sizing: border-box;
+  height: auto;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  margin-top: 1.5rem;
+}
+
+.NRL_Dhods_heading_div {
+  width: auto;
+  height: 4rem;
+  box-sizing: border-box;
+  /* margin: 1rem; */
+  padding: 1rem;
+}
+
+.NRL_Dhods_heading {
+  color: #2e2e2e;
+  display: flex;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 2.2rem;
+}
+
+.NRL_Gbd {
+  border: 1px solid #ffffff;
+  height: auto;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  margin-top: 1.5rem;
+}
+
+.NRL_Gbd_heading_div {
+  width: auto;
+  height: 4rem;
+  box-sizing: border-box;
+  margin: 2rem;
+  border: 1px solid #ffffff;
+}
+
+.NRL_Gbd_heading {
+  color: #2e2e2e;
+  display: flex;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 2.2rem;
+}
+
+.NRL_Gc {
+  border: 1px solid #ffffff;
+  height: auto;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  margin-top: 1.5rem;
+}
+
+.NRL_Gc_heading_div {
+  width: auto;
+  height: 4rem;
+  box-sizing: border-box;
+  margin: 2rem;
+}
+
+.NRL_Gc_heading {
+  color: #2e2e2e;
+  display: flex;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 2.2rem;
+}
+
+.NRL_Techpartner {
+  border: 1px solid #ffffff;
+  height: auto;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  margin-top: 1.5rem;
+}
+
+.NRL_Techpartner_heading_div {
+  width: auto;
+  height: 4rem;
+  box-sizing: border-box;
+  margin: 2rem;
+}
+
+.NRL_Techpartner_heading {
+  color: #2e2e2e;
+  display: flex;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 2.2rem;
+}
+
+.logos {
+  box-sizing: border-box;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin: 4rem 4rem 6rem 6rem;
+}
+
+.logo {
+  width: 14%;
+  height: auto;
+  margin-bottom: 5rem;
+}
+
+@media (max-width: 1366px) {
+  .NRL_CoreTeamDr_box1_div {
+    margin: 2rem 8rem;
+  }
+
+  .NRL_cardpart1 {
+    box-sizing: border-box;
+    width: 36%;
+    border-radius: 10px;
+    margin: 1rem;
+  }
+
+  .NRL_card {
+    width: 320px;
+  }
+}
+
+@media (max-width: 780px) {
+  .bannerimg {
+    background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/196d88db-dffa-465d-b464-324000a9ff73.png");
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .NRL_Box {
+    margin: unset;
+  }
+  .bannerheading {
+    font-size: 2.5rem;
+  }
+
+  .NRL_Description {
+    height: auto;
+  }
+
+  .NRL_Description1 {
+    height: auto;
+    margin: unset;
+  }
+
+  .NRL_Description2 {
+    height: auto;
+    margin: unset;
+  }
+  .NRL_Departments_heading {
+    font-size: 2.2rem;
+  }
+  .NRL_Departmentsbox1 {
+    height: auto;
+    width: 100%;
+  }
+  .NRL_Departmentsbox1 {
+    height: auto;
+    width: 100%;
+  }
+  .mobileview {
+    display: block;
+  }
+
+  .NRL_Quality {
+    height: auto;
+  }
+  .NRL_Quality_heading {
+    font-size: 2.2rem;
+  }
+  .NRL_QualityTowBox {
+    margin: 1rem;
+  }
+
+  .NRL_Qualitybox1 {
+    display: unset;
+    flex-wrap: unset;
+    justify-content: unset;
+  }
+
+  .NRL_Qualitybox1datadiv {
+    width: auto;
+    padding: 1rem;
+  }
+
+  .NRL_box1datadiv1 img {
+    width: 70%;
+    margin: 2.3rem 1rem;
+  }
+  .NRL_box1datadiv2 {
+    font-size: 2rem;
+  }
+  .NRL_box1datadiv3 {
+    font-size: 1.6rem;
+    /* padding: 1rem 1rem 1rem 0rem; */
+  }
+  .NRL_CoreTeamDr_heading_div {
+    height: 6rem;
+  }
+  .NRL_CoreTeamDr_heading {
+    font-size: 2.2rem;
+  }
+  .NRL_CoreTeamDr_box1_div {
+    margin: 1rem;
+  }
+  .NRL_card {
+    width: 100%;
+  }
+  .NRL_cardpart1 {
+    width: 37%;
+    display: flex;
+  }
+  .NRL_cardpart2 {
+    width: 63%;
+    margin: 1rem;
+  }
+  .NRL_cardpart2 .NRL_cardpart3 {
+    font-size: 14px;
+  }
+  .NRL_Gbd_heading {
+    text-align: center;
+  }
+  .NRL_Dhods_heading_div {
+    height: 6rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .NRL_Dhods_heading {
+    font-size: 2.2rem;
+  }
+  .NRL_Gbd_heading_div {
+    height: 7rem;
+    border: 1px solid #ffffff;
+  }
+  .NRL_Gbd_heading {
+    font-size: 2rem;
+    height: 9rem;
+    margin: 1rem 8rem 2rem;
+  }
+  .NRL_Gc_heading {
+    font-size: 2.2rem;
+  }
+  .NRL_Techpartner_heading {
+    font-size: 2.2rem;
+  }
+  .logo {
+    width: unset;
+  }
+  .logos {
+    box-sizing: border-box;
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 3rem;
+    /* column-gap: 7.8rem; */
+    column-gap: 8.8rem;
+    row-gap: 0rem;
+  }
+  .D_padding {
+    margin: 0rem 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .NRL_Departments_mobileview {
+    display: inline-block;
+    font-weight: 500;
+    font-size: 1.6rem;
+    margin-top: 0rem;
+  }
+
+  .inputSelected,
+  .inputNotSelected {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .logo {
+    width: 100px;
+  }
+
+  .logo > img {
+    width: 100%;
+  }
+
+  .NRL_Dhods_heading_div {
+    padding: 2rem 1rem 1rem;
+  }
+
+  .NRL_Description p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 375px) {
+  .NRL_card {
+    height: 125px;
+  }
+}
+
+@media (max-width: 360px) {
+  .NRL_cardpart2 .NRL_cardpart3 {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 340px) {
+  .NRL_Gbd_heading {
+    margin: 1rem 6rem 2rem;
+  }
+
+  .NRL_cardpart2 {
+    padding: 0.5rem;
+    line-height: 1.2;
+  }
+
+  .NRL_card {
+    height: 110px;
+  }
+
+  .NRL_cardpart2 .NRL_cardpart3 {
+    font-size: 12px;
+  }
+
+  .NRL_Gbd_heading {
+    margin: 1rem 6rem 2rem;
+  }
+}
+
+@media (max-width: 320px) {
+    .NRL_cardpart2 {
+        padding: 0rem;
+      }
+}

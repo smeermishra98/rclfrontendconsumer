@@ -1,0 +1,75 @@
+.cont {
+  display: flex;
+  flex-direction: column;
+  /* width: max-content; */
+  max-width: 22rem;
+  /* row-gap: 0.5rem; */
+  /* transition: all 1s linear; */
+  /* width: 22rem; */
+  /* z-index: 1000; */
+  background-color: #ffffff;
+}
+.cityCont {
+  display: flex;
+  column-gap: 0.5rem;
+  align-items: center;
+  cursor: pointer;
+  background-color: #f6f6f6;
+  padding: 0.5rem;
+  border-radius: 20px;
+}
+.locIcon {
+  color: #e00646 !important;
+  font-size: 2.2rem !important;
+}
+.cityName {
+  color: #2b2b2b;
+  font-weight: 600;
+  font-size: 1.6rem;
+  line-height: 2.3rem;
+  font-family: "Jost";
+  width: max-content;
+}
+.arrowDown {
+  font-size: 2.2rem !important;
+}
+.addCont {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+  font-family: "Jost";
+  /* justify-content: center; */
+  /* cursor: pointer; */
+  white-space: nowrap;
+  margin-left: 0.5rem;
+  color: #a7a7a7;
+  font-weight: 500;
+}
+.addIcon {
+  color: #31ccb0 !important;
+  font-size: 2rem !important;
+  margin-left: 0.2rem !important;
+}
+.addAddress {
+  color: #31ccb0 !important;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+@media screen and (max-width: 780px) {
+  .cityCont {
+    cursor: none;
+  }
+  .cityName {
+    font-size: 1.9rem;
+  }
+  .arrowDown {
+    font-size: 2.8rem !important;
+  }
+  .addCont {
+    font-size: 1.4rem;
+    font-weight: 400;
+  }
+}

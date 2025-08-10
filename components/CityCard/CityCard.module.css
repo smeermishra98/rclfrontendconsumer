@@ -1,0 +1,237 @@
+.card {
+  width: 257px;
+  min-height: 320px;
+  border-radius: 8px;
+  height: 38rem;
+  display: flex;
+  /* margin: 3rem auto; */
+  flex-direction: column;
+  justify-content: space-between;
+  background: #fff;
+  box-shadow: 0px 0px 3px #0000001c;
+}
+@media (max-width: 1024px) {
+  .card {
+    width: 230px;
+  }
+}
+.card:hover {
+  box-shadow: 5px 5px 20px #0000001c;
+}
+
+.cardTop {
+  height: 18rem;
+  background-color: #e8e8e8;
+  font-size: 1.8rem;
+  font-weight: 600;
+  border-radius: 8px 8px 0px 0px;
+  padding: 2rem;
+  cursor: pointer;
+  /* min-height: 9rem; */
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  width: 100%;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.cardMiddle {
+  padding: 1.6rem;
+  background-color: white;
+  /* padding-bottom: 4rem; */
+  cursor: pointer;
+
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  display: flex;
+  align-items: flex-start;
+  padding-top: 0.5rem;
+  color: #707070;
+  font-size: 1.4rem;
+  margin: 0.5rem 0;
+}
+
+.content > span {
+  margin-right: 0.8rem;
+  color: #707070;
+}
+
+.content > span > svg {
+  color: #0aa06e;
+  font-size: 1.6rem;
+}
+
+.cardBottom {
+  padding: 2rem;
+  display: flex;
+  justify-content: space-between;
+  border-top: 0.5px solid #cacaca;
+  border-radius: 0px 0px 8px 8px;
+  background-color: white;
+}
+
+.cardBottom > .button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cardBottom > .button > button {
+  background-color: #e5184e;
+  font-size: 1.6rem;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding-inline: 2.2rem;
+  padding-block: 1rem;
+  cursor: pointer;
+}
+
+.price {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.fakePrice {
+  color: #a7a7a7;
+  font-size: 1.4rem;
+  text-decoration: line-through;
+  margin-right: 0.5rem;
+}
+
+.ogPrice {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.modal {
+  align-items: center;
+  width: 38rem !important;
+  border-radius: 5px !important;
+}
+
+.modalContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+.modalHead {
+  display: flex;
+  justify-content: center;
+  padding: 0 20px;
+  margin-top: 3rem;
+  font-size: 2.4rem;
+  font-weight: 500;
+}
+
+.modalBtn {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+  width: 100%;
+}
+
+.modalBtn > button {
+  border-radius: 5px;
+  height: 40px;
+  border: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+  width: 40%;
+}
+
+.modalBtnConf {
+  background-color: #e5184e;
+  color: #fff;
+  font-weight: 500;
+  font-size: 16px;
+  /* width: 150px; */
+}
+
+.modalBtnNo {
+  background-color: #fff;
+  color: #e5184e;
+  border: 1px solid #e5184e !important;
+  font-weight: 500;
+  font-size: 16px;
+  width: 170px;
+}
+
+.bannerBtn {
+  border: none;
+  border-radius: 5px;
+  font-size: 1.48rem;
+  padding: 0.8rem;
+  padding-inline: 2rem;
+  color: white;
+  font-weight: 500;
+  background-color: #e5184e;
+  margin-top: 2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.bannerAddedBtn {
+  border: none;
+  border-radius: 5px;
+  font-size: 1.48rem;
+  padding: 0.8rem;
+  padding-inline: 2rem;
+  color: white;
+  font-weight: 500;
+  background-color: #31ccb0;
+  margin-top: 2rem;
+  cursor: pointer;
+}
+.cnfMsg {
+  display: flex;
+  justify-content: center;
+  font-size: 16px;
+  color: #a7a7a7;
+  margin-top: 1.5rem;
+  text-align: justify;
+}
+
+@media (max-width: 720px) {
+  .cardTop {
+    padding: 2rem;
+    width: 100%;
+    height: auto;
+    overflow: unset;
+  }
+
+  .card {
+    width: 34rem;
+    min-height: 41rem;
+    border-radius: 8px;
+
+    display: flex;
+    flex-direction: column;
+    background: #fefefe;
+    justify-content: space-between;
+  }
+  .bannerBtn {
+    padding-block: 1.4rem;
+    height: 40px;
+  }
+  .cardMiddle {
+    padding: 2rem;
+  }
+  .cardTop {
+    font-size: 2rem;
+  }
+  .cardBottom {
+    padding: 2rem !important;
+  }
+}

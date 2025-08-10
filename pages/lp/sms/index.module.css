@@ -1,0 +1,1627 @@
+.m_top{margin-top: 5rem;}
+.comboOfferLpForm {
+    top: -180px !important ;
+  }
+  .comboOfferDiv {
+    margin-top: -4rem !important;
+  }
+  .comboLpForm {
+    margin-top: 0rem !important;
+  }
+  .newCardslp77Pro {
+    margin-top: -7rem !important;
+  }
+  .affiliatesmfc .cityList{
+    top: 23rem;
+  }
+  .smssmfc .cityList{
+    top: 23rem;
+  }
+  .smssfbcp .cityList{
+    top: 23rem;
+  }
+  @media (max-width: 780px) {
+    .mobileDisplayComboOffer {
+      display: none;
+    }
+  
+    .affiliatesmfc .cityList {
+      top: 30rem;
+    }
+  
+    .smssmfc .cityList{
+      top: 30rem;
+    }
+  
+    .smssfbcp .cityList {
+      top: 30rem;
+    }
+  
+    .comboPro .NewlpDivRow {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      /* width: 90%; */
+      /* background: #f3f3f3; */
+      /* margin-top: 44px; */
+      margin: 0rem 0;
+      padding-bottom: 15px;
+      padding: 2rem;
+      margin-top: 0 !important;
+    } 
+    .comboOfferName {
+      text-align: center;
+    }
+    .newMobileBackground_MobileBgCombo {
+      background: url("https://staticcdn.redcliffelabs.com/media/gallary-images/None/d94fd3d1-6343-4e91-a105-a45207881c8c.png") !important;
+      background-size: 100% 100%;
+      background-position: center;
+      background-color: #fff;
+      background-repeat: no-repeat;
+      display: block;
+    }
+    .comboOfferLpForm {
+      margin-top: 26rem !important;
+    }
+  
+  }  
+
+
+
+  .NewlpBackground {
+    background: url("/assets/img/lpBanner.webp");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    max-height: 500px;
+    display: block;
+  }
+  .lpSmsProCards {
+    margin-top: -6rem !important;
+  }
+  .NewlpBackground > img {
+    display: none;
+  }
+  .comboCardsLp {
+    margin-top: -7rem !important;
+  }
+  .smartLpCards {
+    margin-top: -5rem !important;
+  }
+  /* input[type="file"] {
+    display: none;
+  } */
+  
+  
+  .imageForLP {
+    max-width: 1250px;
+    margin: auto;
+    /* width: 54%; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .citiesList{
+   
+      top:226px !important;
+    
+  }
+  .imageForLP > img {
+    width: 50%;
+  }
+  .lpContainerNew {
+    max-width: 1250px;
+    margin: auto;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .successMsg {
+    color: rgb(31, 192, 31);
+    font-size: 1.6rem;
+    font-weight: 500;
+  }
+  .btnSuccess {
+    color: rgb(158, 231, 158) !important ;
+    font-size: 1.6rem;
+    font-weight: 500;
+  }
+  .LP_opt_Div {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    /* margin-bottom: 0px; */
+    /* margin-top: 1rem; */
+    margin: 1.5rem 0;
+  }
+  
+  .newMobileBackground {
+    display: none;
+  }
+  .LP_opt_Div.watsap {
+    width: fit-content;
+    margin-left: 1.5rem;
+    margin-right: 5px;
+    height: fit-content;
+    margin-top: 5px;
+  }
+  .LP_opt_Div.textt {
+    font-size: 16px;
+    margin-top: 3px;
+    font-family: "Jost";
+    color: #858585;
+  }
+  .LP_opt_Div .wtsapIcon {
+    font-size: 2.5rem;
+    color: #2bcc57;
+  }
+  
+  .errorDIVNo {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* border: 1px solid; */
+    height: 100vh;
+  }
+  .brandLogo {
+    width: 160px;
+    height: 66px;
+  }
+  .lpmainTagHeading {
+    max-width: 622px;
+    padding: -3px;
+    /* height: 93px; */
+    border-bottom: none;
+    text-align: left;
+    text-transform: capitalize;
+    /* font: normal normal 900 72px/94px Futura PT; */
+    letter-spacing: 0px;
+    color: #e5184e;
+    font-family: "Jost";
+    font-weight: 700;
+    margin-bottom: 0;
+    font-size: 3.4rem;
+  }
+  .mainTagHeadingMobile {
+    display: none;
+  }
+  
+  .lpformDivchildren {
+    width: 59%;
+    margin-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+  }
+  .colorRed::placeholder {
+    color: red;
+    text-transform: capitalize;
+  }
+  .startDiv {
+    max-height: 124px;
+    width: 202px;
+    margin-top: 12px;
+  }
+  .proLpFormDiv {
+    margin-top: 3rem;
+  }
+  .top__bar > p {
+    text-align: right;
+    font: normal normal medium 27px/37px Futura PT;
+    letter-spacing: 0px;
+    color: #0e3f6c;
+    text-shadow: 0px 3px 6px #ffffff29;
+    opacity: 1;
+    font-size: 2rem;
+    font-weight: 500;
+    margin-bottom: 0;
+  }
+  
+  .bottom__bar {
+    text-align: right;
+    font: normal normal medium 23px/36px Futura PT;
+    letter-spacing: 0px;
+    color: #e5184e;
+    font-size: 1.6rem;
+    font-weight: 500;
+    text-shadow: 0px 3px 6px #ffffff29;
+    opacity: 1;
+  }
+  
+  .bottom__bar > p {
+    font-size: 1.6rem;
+    color: #e71850;
+    font-weight: 500;
+    margin-bottom: 0;
+  }
+  
+  .lpmainTagHeading > span {
+    color: #0e416b;
+    font-weight: 400;
+  }
+  .brandLogo > img {
+    width: 100%;
+  }
+  .NewlpBackground > img {
+    width: 100%;
+  }
+  
+  .lpForm {
+    box-shadow: 0px 3px 6px #00000029;
+    /* top: 54%; */
+    background: white;
+    /* border: 1px solid; */
+    /* margin: 0 3rem; */
+    width: 415px;
+    max-height: 500px;
+    z-index: 8;
+  }
+  
+  .Report__Params {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .Report__Test,
+  .Report__Mrp,
+  .Report__offerPrice {
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    font-size: 2rem;
+    align-items: center;
+    /* width: 28%; */
+    flex: 1;
+    /* border-right: 2px solid; */
+    font-weight: 500;
+    padding: 7px 3px;
+  }
+  
+  .Report__rightSide {
+    flex: 2;
+    display: flex;
+    /* border: 2px solid #fff; */
+    background: #e71950;
+    border-left: 2px solid #fff;
+  }
+  
+  .form__div > h4 {
+    /* top: 480px; */
+    /* left: 189px; */
+    /* width: 255px; */
+    height: 56px;
+    display: flex;
+  
+    align-items: center;
+  
+    letter-spacing: 0px;
+    color: #0e3f6c;
+    text-transform: capitalize;
+    font-size: 3rem;
+    font-weight: 500;
+    opacity: 1;
+  }
+  .oldPrice {
+    color: #dcdcdc;
+    font-weight: 500;
+    /* align-items: center; */
+    font-size: 15px;
+    justify-content: center;
+  }
+  
+  .form__div {
+    /* border: 1px solid; */
+    /* margin: 1rem auto; */
+    display: flex;
+    margin: 26px;
+    width: 90%;
+    margin-left: auto;
+    /* margin: auto; */
+    flex-direction: column;
+    margin-right: auto;
+    margin-bottom: 50px;
+  }
+  .faqNew {
+    font-size: 1.6rem;
+    margin: 12px auto;
+    font-size: 1.6rem;
+    background: #f1f5f9;
+  }
+  .FAQforLp {
+    max-width: 1250px;
+    margin: auto;
+    padding-left: 1.2rem;
+    padding-right: 1.2rem;
+    padding-bottom: 6rem;
+    padding: 3rem 2rem;
+  }
+  .faqNew > p {
+    padding-bottom: 1rem;
+    padding-right: 1rem;
+    font-size: 16px;
+    /* letter-spacing: 1px; */
+    padding-left: 2rem;
+    padding-top: 1rem;
+  }
+  .colorRed {
+    color: red !important;
+  }
+  .container {
+    max-width: 1250px;
+  }
+  .form__div > button {
+    height: 53px;
+    background: #e5184e 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 6px #00000029;
+    opacity: 1;
+    border: none;
+    cursor: pointer;
+    font-size: 2.5rem;
+    /* padding: 10px 0; */
+    font-weight: 500;
+    margin-top: 17px;
+    font-family: "Jost", sans-serif;
+    color: #ffff;
+  }
+  .form__div > button:hover {
+    background: #c51041 0% 0% no-repeat padding-box;
+  }
+  .citySelect {
+    display: flex;
+    align-items: center;
+    position: relative;
+    flex-direction: column;
+    overflow: visible;
+  }
+  .citySelect > svg {
+    position: absolute;
+    right: 6px;
+    margin: 2rem;
+    top: -4%;
+    padding-bottom: -2rem;
+    color: red;
+    font-size: 1.5rem;
+  }
+  .cityListNew {
+    /* outline: 1px solid #e3e3e3; */
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background: #fefefe;
+    margin: 1rem 0;
+  
+    position: absolute;
+    top: 41px;
+  }
+  
+  .displayNone {
+    display: none;
+  }
+  
+  .cityLIstLP {
+    width: 100%;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 9px;
+    height: 30px;
+    background: #ffffff 0% 0% no-repeat padding-box;
+    /* border: 1px solid #E3E3E3; */
+    opacity: 1;
+    /* margin-bottom: .2rem; */
+    font-family: "Jost";
+    color: #666;
+  }
+  
+  .cityLIstLP:hover {
+    background: #faf4f4;
+  }
+  
+  .cityList > input {
+    color: #666;
+    padding: 12px 9px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+  }
+  
+  .cityListNew > input {
+    color: #666;
+    padding: 12px 9px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+  }
+  .disabled {
+    cursor: not-allowed !important;
+    background: #ee7e9c !important;
+  }
+  .cityList > input:hover {
+    color: #666;
+    background: #faf4f4;
+    padding: 12px 9px;
+    cursor: pointer;
+  }
+  
+  .cityListNew > input:hover {
+    color: #666;
+    background: #faf4f4;
+    padding: 12px 9px;
+    cursor: pointer;
+  }
+  
+  .form__input,
+  .citySelect {
+    /* margin-bottom: 2rem; */
+    display: flex;
+    /* flex-direction: column; */
+    border: 1px solid #ccc;
+    flex-direction: revert;
+    width: 100%;
+    justify-content: space-between;
+  overflow: visible;
+    align-items: center;
+  }
+  
+  .numBox {
+    height: 53px;
+  }
+  .numIcon {
+    font-size: 18px;
+    width: 45px;
+    color: gray;
+    margin-left: 8px;
+  }
+  
+  .locIcon {
+    font-size: 3rem;
+    /* padding: 0px 9px; */
+    color: gray;
+    /* margin: 12px; */
+    display: flex;
+    margin-left: 8px;
+  }
+  .userIcon {
+    padding: 1rem;
+    /* border: 1px solid; */
+    font-size: 3rem;
+    display: flex;
+  
+    height: 10;
+    color: gray;
+  }
+  /* .form__input > span {
+      padding: 1rem;
+      border: 1px solid;
+      font-size: 3rem;
+      display: flex;
+      
+      height: 10;
+      color: gray;
+  } */
+  
+  .FormError {
+    color: red;
+    margin-left: 8px;
+    font-size: 1.4rem;
+    font-weight: 500;
+    text-transform: capitalize;
+  }
+  
+  .citySelect > input {
+    width: 100%;
+    font-size: 21px;
+    padding: 9px;
+    height: 30px;
+    background: #ffffff 0% 0% no-repeat padding-box;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+    border-left: none;
+    border-right: none;
+    opacity: 1;
+    /* margin-bottom: .2rem; */
+    font-family: "Jost";
+  }
+  
+  .inputDiv {
+    width: 100%;
+  }
+  .inputDiv > input {
+    border: none;
+    width: 90%;
+    height: 40px;
+    font-size: 21px;
+    font-family: "Jost";
+  }
+  
+  .bg__blue {
+    background: #0e416b;
+  }
+  .bg__red {
+    background: #e71850;
+  }
+  
+  .parameterFont {
+    font-weight: 600;
+    margin: 6px 0;
+  }
+  
+  .lpFormDiv {
+    /* margin-left: auto; */
+    /* position: absolute; */
+    /* right: 0; */
+    position: relative;
+    width: 100%;
+    margin-top: 6rem !important;
+    /* margin-right: 111px; */
+    top: -93px;
+    /* max-width: 1250px;*/
+  }
+  
+  /* .testParamNewDivMoveDown{
+    top: -72px !important;
+  } */
+  
+  .NewlpParameters > h5 {
+    top: 821px;
+    left: 832px;
+    width: 196px;
+    /* height: 41px; */
+    font-size: 2.3rem;
+    text-align: left;
+    font: normal normal medium 32px/42px Futura PT;
+    letter-spacing: 0px;
+    color: #e5184e;
+    font-weight: 500;
+    opacity: 1;
+  }
+  
+  .NewlpParameters > p {
+    /* height: 35px; */
+    text-align: left;
+    font: normal normal medium 28px/35px Futura PT;
+    letter-spacing: 0px;
+    color: #707070;
+    opacity: 1;
+    font-size: 1.5rem;
+    margin-bottom: 0;
+  }
+  .NewlpParameters {
+    max-width: 695px;
+  
+    margin-left: auto;
+  }
+  .paraDesc {
+    /* left: 832px; */
+    /* width: 916px; */
+    /* height: 62px; */
+    text-align: left;
+    /* font: normal normal normal 24px/31px Futura PT; */
+    letter-spacing: 0px;
+    color: #707070;
+    font-size: 1.2rem;
+    opacity: 1;
+  }
+  
+  /*** FOOTER***/
+  
+  .Lpfooter {
+    background: #e5184e;
+    /* position: fixed; */
+    /* border: 0; */
+    bottom: 0;
+    width: 100%;
+    z-index: 34;
+    position: sticky;
+  }
+  
+  .lpfooter__content {
+    max-width: 1250px;
+  
+    margin: auto;
+  }
+  
+  .lpfooter__content > form {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 70%;
+    margin: auto;
+    height: 52px;
+  }
+  
+  .nameInput,
+  .phoneInput {
+    line-height: 35px;
+    height: 35px;
+    text-align: center;
+    font: normal normal medium 27px/30px Futura PT;
+    letter-spacing: 0px;
+    color: #ffffff;
+    text-shadow: 0px 3px 6px #ffffff29;
+    opacity: 1;
+    font-size: 1.7rem;
+  }
+  
+  .nameInput > input,
+  .phoneInput > input {
+    height: 32px;
+    padding-left: 19px;
+    font-family: "Jost";
+    margin-left: 7px;
+    background: #f0f0f0 0% 0% no-repeat padding-box;
+    border: 1px solid #ffffff;
+    opacity: 1;
+  }
+  .submitButton__lpfooter > button {
+    width: 202px;
+    height: 35px;
+    font-weight: 500;
+    color: #fff;
+    background: #0e3f6c 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 6px #00000029;
+    opacity: 1;
+    border: none;
+    cursor: pointer;
+    font-size: 1.7rem;
+    font-family: "Jost";
+  }
+  
+  .submitButton__lpfooter > button:hover {
+    background: #054d91 0% 0% no-repeat padding-box;
+  }
+  .footerLp {
+    background: #093462;
+    padding: 3rem;
+    color: #fff;
+  }
+  .footerContainer {
+    max-width: 1250px;
+  
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+  }
+  .footerFirstRow {
+    display: flex;
+    align-items: center;
+  }
+  
+  .footerFirstRow > .logoIMg {
+    width: 190px;
+    height: 72px;
+  }
+  .logoIMg > img {
+    width: 80%;
+  }
+  .footerDesc {
+    width: 62%;
+    /* margin: auto; */
+  
+    margin-left: 25px;
+  }
+  
+  .footerDesc > p {
+    color: #fff;
+    /* font-size: 1.3rem; */
+    font-size: 14px;
+  }
+  
+  .footerSecondRow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .footerLogo {
+    display: flex;
+    width: 52%;
+    justify-content: space-between;
+  }
+  
+  .footerLogo span {
+    color: #ffffff;
+    opacity: 1;
+    font-size: 1.7rem;
+  }
+  
+  .emailLogo,
+  .phoneLogo {
+    width: 209px;
+    display: flex;
+    align-items: center;
+  
+    font-size: 14px;
+  }
+  
+  .emailLogo > span,
+  .phoneLogo > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fffdfd;
+    color: #0e3f6c;
+    border-radius: 50%;
+    padding: 0.5rem;
+    margin-right: 10px;
+  }
+  
+  .footerMsg {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1250p;
+    font-size: 1.3rem;
+    margin-top: 32px;
+    width: 90%;
+  
+    margin-left: 18px;
+  }
+  
+  .footerMsg > p {
+    color: #ffff;
+  }
+  
+  .borderDiv {
+    border: 1px solid grey;
+    width: 100%;
+    /* margin: 5px 0; */
+    position: absolute;
+    left: 0;
+    border: 35;
+    /* width: 100vw; */
+    /* top: 413%; */
+    margin-top: 14rem;
+    /* margin-bottom: 20rem;*/
+  }
+  
+  .safetyDiv {
+    max-width: 1250px;
+    margin: auto;
+    padding: 2rem 0;
+  }
+  
+  .safetyDiv > h3 {
+    letter-spacing: 0px;
+    color: #e5184e;
+    font-size: 3.4rem;
+    font-weight: 500;
+    opacity: 1;
+  }
+  
+  .safetyDiv > p {
+    opacity: 1;
+    font-size: 2rem;
+    font-weight: 500;
+  }
+  .safetyDiv > p > span {
+    color: #0a406b;
+    font-weight: 800;
+  }
+  .safetySteps {
+    margin: 4rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .safety__card {
+    top: 1867px;
+    left: 160px;
+    width: 225px;
+    height: 221px;
+    background: #f5f5f5 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 6px #00000012;
+    border: 2px solid #ffffff;
+    opacity: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .safety_cardIMG {
+    width: 112px;
+  }
+  
+  .safety_cardIMG > img {
+    width: 100%;
+  }
+  
+  .steps {
+    color: #0a406b;
+    font-size: 2rem;
+    font-weight: 600;
+    font-family: "Jost";
+  }
+  
+  .safetyStep {
+    font-size: 2rem;
+    color: #0e416b;
+    font-weight: 500;
+  }
+  
+  .WhyChooseUs {
+    /* margin-top: 20rem; */
+    width: 100%;
+    /* max-width: 1250px; */
+    /* margin: 8rem auto auto auto; */
+    background-color: #fafafa;
+  }
+  
+  .whyUscontainer {
+    max-width: 1250px;
+    margin: auto;
+  }
+  .whyUscontainer > h3 {
+    font-size: 3.4rem;
+    color: #141313;
+    padding: 3rem 0;
+    font-weight: 500;
+  }
+  
+  .Four_div_box {
+    width: 100%;
+    height: 250px;
+    margin-bottom: 35px;
+    display: flex;
+  
+    justify-content: space-evenly;
+  }
+  
+  .For_Image_And_text {
+    margin: 5px;
+    width: 18%;
+    height: 88%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0px 3px 6px #00000029;
+    background-color: #ffffff;
+  }
+  .whyChooseUspara {
+    justify-content: center;
+    font-size: 20px;
+    color: #0e3f6c;
+    font-weight: bold;
+    margin-top: 15px;
+  }
+  .WhyChooseUslogo {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 70%;
+  }
+  .WhyChooseUslogo > img {
+    width: 30%;
+  }
+  .forBackgroundcolor {
+    background-color: #fafafa;
+    height: 1px;
+  }
+  
+  .mobileApointment {
+    display: none;
+  }
+  .appointMentLpDiv > form {
+    display: none;
+  }
+  
+  .Lpfooter > button {
+    display: none;
+  }
+  
+  .newCardslp {
+    max-width: 1250px;
+    margin-top: -5.1rem;
+    margin-bottom: 3rem;
+    /* margin: -1rem; */
+  }
+  
+  .lpcards {
+    display: flex;
+    width: 18%;
+    background: #ffffff 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 6px #00000014;
+    opacity: 1;
+  }
+  
+  .card__contentlp {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  .mainHeading {
+    letter-spacing: 0px;
+    color: #a7a7a7;
+    opacity: 1;
+    font-weight: 500;
+    font-size: 1.5rem;
+  }
+  
+  .redHeading {
+    letter-spacing: 0px;
+    color: #e5184e;
+    opacity: 1;
+    font-weight: 500;
+    padding: 0 4px;
+    font-size: 1.2rem;
+  }
+  
+  .NewlpDivRow {
+    display: flex;
+  
+    justify-content: space-between;
+  }
+  
+  .newDivOffer {
+    max-width: 1250px;
+    margin: 5rem auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .topSideDiv {
+    display: flex;
+    padding-bottom: 2rem;
+    border-bottom: 2px solid #093462;
+  }
+  
+  .leftSide_offer {
+    font-size: 3rem;
+    font-family: "Jost";
+    font-weight: 500;
+  }
+  .leftSide_offer > p {
+    width: 309px;
+    color: #e71850;
+  }
+  .span_blue {
+    color: #093462;
+    padding: 0;
+    margin: 0;
+  }
+  .BottomDiv > a > button {
+    color: #ffff;
+    background: #e91e63;
+    font-size: 2rem;
+    font-family: "Jost";
+    font-weight: 500;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+  }
+  .pintext_offr {
+    color: #e71850;
+  }
+  .bold {
+    font-weight: 400;
+  }
+  .right_sideOfer {
+    font-size: 1.5rem;
+    border: 6px solid #093462;
+    border-radius: 17px;
+    padding: 9px;
+  }
+  
+  .innerBorder {
+    border: 2px solid #e91e63;
+    border-radius: 12px;
+    padding: 9px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .BottomDiv {
+    font-size: 2rem;
+    /* border: 1px solid; */
+    /* color: blue; */
+    display: flex;
+    font-weight: 500;
+    flex-direction: ali;
+    flex-direction: column;
+    align-items: center;
+    height: 99px;
+    justify-content: flex-end;
+  }
+  .card__imglp {
+    width: 20%;
+    margin: 1rem;
+    height: 20%;
+  }
+  
+  .card__imglp > img {
+    width: 100%;
+  }
+  /*** MEDIA QUERRIES**/
+  .imagingFormDiv {
+    padding-bottom: 2rem;
+  }
+  .proTestPrams {
+    top: -120px !important;
+  }
+  .smartTestPrams {
+    top: -140px !important;
+  }
+  
+  .notificationPopup_modal {
+    padding: 0 !important;
+    border-radius: 10px;
+    max-height: 95vh;
+    width: 50% !important;
+  }
+  
+  /* Media Queries */
+  @media (max-width: 1300px) {
+    .NewlpBackground {
+      /* background: url("../../Assets/newAsset/lpassets/lpbg.webp"); */
+      background-size: 100% 100%;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .milindImages_new {
+      display: none;
+    }
+    .NewlpParameters {
+      max-width: 643px;
+      margin-left: auto;
+    }
+    .opt_Div {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      margin-bottom: 5 px;
+      margin-top: -10px;
+      padding-left: 1px;
+    }
+  
+    .newCardslp {
+      max-width: 1250px;
+      background: #f3f3f3;
+      padding-bottom: 17px;
+    }
+    .NewlpDivRow {
+      display: flex;
+      /* justify-content: space-between; */
+      background: #f3f3f3;
+      flex-wrap: wrap;
+      /* width: 90%; */
+      /* margin-top: 44px; */
+      margin: 4rem 0;
+      padding-bottom: 15px;
+  
+      padding: 1rem;
+    }
+    .lpcards {
+      display: flex;
+      /* flex-wrap: wrap; */
+      width: auto;
+      /* background: #f3f3f3 0% 0% no-repeat padding-box; */
+      box-shadow: 0px 3px 6px #00000014;
+      opacity: 1;
+      background: #f3f3f3;
+      border: 1px solid #666;
+      border-radius: 9px;
+      margin: 3px auto;
+    }
+    .card__imglp {
+      display: none;
+    }
+    .card__contentlp {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 4px;
+      width: 100%;
+    }
+  }
+  
+  @media (max-width: 1025px) {
+    .NewlpParameters {
+      max-width: 585px;
+      margin-left: auto;
+      padding: 0 6px;
+    }
+    .appointCity{
+      height: 30px!important;
+    }
+    .citiesList{
+      top:217px !important;
+    }
+  }
+  
+  
+  @media (max-width: 1024px) {
+    .notificationPopup_modal {
+      width: 60% !important;
+    }
+  }
+  
+  @media (max-width: 780px) {
+    .m_top{margin-top: 0rem;}
+    .notificationPopup_modal {
+      padding: 1.2rem;
+      max-height: 95vh;
+      width: 85% !important;
+    }
+    .citiesList{
+      top:239px !important;
+    }
+    .proTestPrams {
+      margin-top: 16rem !important;
+    }
+    .smartTestPrams {
+      margin-top: 16rem !important;
+    }
+    
+    .topSideDiv {
+      display: flex;
+      flex-direction: column;
+    }
+    .leftSide_offer {
+      font-size: 3rem;
+      font-family: "Jost";
+      display: flex;
+      /* width: 38rem; */
+      font-weight: 500;
+      justify-content: center;
+    }
+    .leftSide_offer > p {
+      width: 23rem;
+      color: #e71850;
+    }
+    .BottomDiv {
+      font-size: 2rem;
+      /* border: 1px solid; */
+      /* color: blue; */
+      display: flex;
+      font-weight: 500;
+      flex-direction: ali;
+      flex-direction: column;
+      align-items: center;
+      height: 9.9rem;
+      justify-content: flex-end;
+    }
+    .lpfooter__content,
+    .startDiv {
+      display: none;
+    }
+    .imageForLP > img {
+      width: 100%;
+    }
+    .lpmainTagHeading {
+      display: none;
+    }
+    .safetySteps {
+      overflow: scroll;
+    }
+    .footerFirstRow {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+  
+    .footerDesc {
+      width: 100%;
+      margin-left: 0;
+    }
+  
+    .footerSecondRow {
+      display: flex;
+      /* align-items: center; */
+  
+      height: center;
+  
+      justify-content: flex-start;
+      height: 106px;
+    }
+    .borderDiv,
+    .brandLogo {
+      display: none;
+    }
+  
+    /* .footerThirdRow {
+      display: none;
+    } */
+  
+    .footerMsg {
+      margin-left: 0;
+      flex-direction: column;
+      width: 100%;
+      align-items: flex-start;
+      /* justify-content: flex-start;*/
+    }
+  
+    .Scrolltotop {
+      display: block;
+      bottom: -26px;
+      right: 11px;
+    }
+  
+    .whyUscontainer {
+      max-width: 1250px;
+      margin: auto;
+      margin: 2rem;
+    }
+  
+    /* .Four_div_box {
+              width: 100%;
+              height: 286px;
+              margin-bottom: 28px;
+              margin: 1rem 0rem;
+              display: flex;
+              justify-content: space-between;
+              overflow: scroll;
+          } */
+  
+    /* .For_Image_And_text{
+              
+              margin: 1rem 3rem;
+              height: 90%;
+              width: 206px;
+              
+           } */
+  
+    .lpContainerNew {
+      padding: 0;
+    }
+  
+    .lpForm {
+      margin: 2rem;
+      width: 100%;
+    }
+    .lpFormDiv {
+      width: 100%;
+      position: relative;
+      background: rgb(243 243 243);
+      margin-top: 2rem;
+      top: 0;
+    }
+  
+    .NewlpParameters {
+      /* margin-top: 6rem; */
+      /* border: 1px solid; */
+      margin: 2rem;
+      margin-left: 18px !important;
+      padding: 3rem 0;
+    }
+  
+    .NewlpParameters > h5 {
+      top: 821px;
+      left: 832px;
+      width: 196px;
+      /* height: 41px; */
+      font-size: 3.3rem;
+      text-align: left;
+      font: normal normal medium 32px/42px Futura PT;
+      letter-spacing: 0px;
+      color: #e5184e;
+      font-weight: 500;
+      opacity: 1;
+    }
+  
+    .parameterFont {
+      font-weight: 600;
+      margin: 6px 0;
+      font-size: 15px !important;
+    }
+  
+    .NewlpParameters > p {
+      /* height: 35px; */
+      text-align: left;
+      font: normal normal medium 28px/35px Futura PT;
+      letter-spacing: 0px;
+      color: #707070;
+      opacity: 1;
+  
+      margin-bottom: 0;
+    }
+    .paraDesc {
+      /* left: 832px; */
+      /* width: 916px; */
+      /* height: 62px; */
+      text-align: left;
+      /* font: normal normal normal 24px/31px Futura PT; */
+      letter-spacing: 0px;
+      color: #707070;
+      font-size: 1.2rem;
+      opacity: 1;
+      font-size: 14px !important;
+    }
+    .lpformDivchildren {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      margin-top: 0rem;
+    }
+    .footerLogo {
+      width: 222px;
+      display: flex;
+      align-items: flex-start;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+    }
+    /* .WhyChooseUslogo {
+              width: 222px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              height: 70%;
+          } */
+  
+    .accordionNew .faqNew p {
+      padding-bottom: 1rem;
+      padding-right: 1rem;
+      font-size: 16px;
+      /* letter-spacing: 1px; */
+      padding-left: 2rem;
+      padding-top: 1rem;
+    }
+    .footerLogo span {
+      opacity: 1;
+      font-weight: 500;
+      font-size: 2.2rem;
+    }
+    .safetyDiv {
+      max-width: 1250px;
+      margin: auto;
+      padding: 2rem;
+    }
+  
+    .Four_div_box {
+      width: 100%;
+      /* border: 1px solid; */
+      flex-wrap: wrap;
+  
+      height: auto;
+      /* margin-bottom: 35px; */
+      display: flex;
+      justify-content: space-evenly;
+    }
+  
+    .For_Image_And_text {
+      /* margin: 5px auto; */
+      /* border: 1px solid; */
+      width: 45%;
+      /* height: 52%; */
+      min-height: 154px;
+      /* height: 88%; */
+      /* margin: 1rem 0; */
+      justify-content: space-around;
+      margin: 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow: 0px 3px 6px #00000029;
+      background-color: #ffffff;
+    }
+    .WhyChooseUslogo {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      /* height: 70%; */
+    }
+    .whyChooseUspara {
+      justify-content: center;
+      font-size: 16px;
+      color: #0e3f6c;
+  
+      font-weight: bold;
+      width: 79%;
+      /* border: 1px solid; */
+      /* margin-top: 15px; */
+      text-align: center;
+    }
+    .WhyChooseUslogo > img {
+      width: 45%;
+      padding: 6px;
+    }
+    .safetySteps {
+      margin: 4rem 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-direction: column;
+      width: 100%;
+    }
+  
+    .safety__card {
+      top: 1867px;
+      height: auto;
+      left: 160px;
+      width: 100%;
+      /* width: 225px; */
+      /* height: 221px; */
+      background: #f5f5f5 0% 0% no-repeat padding-box;
+      box-shadow: 0px 3px 6px #00000012;
+      border: 2px solid #ffffff;
+      opacity: 1;
+      display: flex;
+      flex-direction: row;
+      justify-content: c;
+      justify-content: normal;
+      align-items: center;
+      margin: 1rem 0;
+    }
+    .safety_cardIMG {
+      width: 26%;
+    }
+    .steps {
+      color: #0a406b;
+      font-size: 3.5rem;
+      font-weight: 600;
+      margin: 2rem;
+      font-family: "Jost";
+    }
+    .safetyStep {
+      font-size: 2.5rem;
+      color: #0e416b;
+      font-weight: 500;
+    }
+    .footerFirstRow > .logoIMg {
+      width: 190px;
+      margin-left: -16px;
+    }
+    .NewlpBackground {
+      background-size: 100% 100%;
+      background-position: center;
+      background-color: #fff;
+      background-repeat: no-repeat;
+      max-height: auto !important;
+      height: 80vh;
+      background-image: none;
+    }
+    .newMobileBackground {
+      /* background: url("https://staticcdn.redcliffelabs.com/media/gallary-images/None/d94fd3d1-6343-4e91-a105-a45207881c8c.png") !important; */
+      background-size: 100% 100%;
+      background-position: center;
+      background-color: #fff;
+      background-repeat: no-repeat;
+      display: block;
+      /* height: 80vh; */
+    }
+    .NewlpBackground > img {
+      display: block;
+      height: 100%;
+    }
+  
+    .milindImages_new {
+      width: 100%;
+      display: flex;
+      /* height: 100%; */
+      flex-direction: column;
+      /* margin-top: 5rem; */
+      justify-content: center;
+      align-items: center;
+    }
+    .bannerImg_newLP {
+      width: 77%;
+      z-index: 2;
+  
+      border-radius: 4px;
+      position: relative;
+      /* border-bottom-right-radius: 4px; */
+      /* border-bottom-left-radius: 4px; */
+      height: 66%;
+      border-bottom: 7px solid #e71950;
+    }
+    .eclipse {
+      width: 71%;
+      /* height: 49%; */
+      position: absolute;
+      z-index: 0;
+      /* top: 14rem; */
+      bottom: 15rem;
+    }
+    .WhyChooseUs {
+      /* margin-top: 20rem; */
+      width: 100%;
+      /* max-width: 1250px; */
+      /* margin: 8rem auto auto auto; */
+      background-color: #fefefe;
+    }
+    .mobileApointment {
+      margin: 2rem;
+    }
+  
+    .mobileApointment > h5 {
+      font-size: 3.4rem;
+      font-weight: 500;
+      font-family: "Jost";
+      color: #e5184e;
+    }
+    .mobileApointment > p {
+      font-size: 20px;
+      /* border: 1px solid; */
+      width: 100%;
+      font-family: "Jost";
+      /* font-weight: 600; */
+      color: #999999;
+    }
+    .appointMentLpDiv > form {
+      border: 1px solid #fefefe;
+      width: 94%;
+      display: block;
+      margin: 8px auto;
+      box-shadow: 0px 3px 6px #00000029;
+    }
+    .appointMentLpDiv > .Apointment {
+      display: none;
+    }
+    .mobileApointment {
+      display: block;
+    }
+    .Lpfooter > button {
+      font-size: 2.5rem;
+      width: 100%;
+      background: transparent;
+      outline: none;
+      border: none;
+      font-family: "Jost";
+      height: 44px;
+      color: #fff;
+      display: block;
+    }
+    .mainTagHeadingMobile {
+      color: #e5184e;
+      font-family: "Jost";
+      font-weight: 700;
+      display: block;
+      position: relative;
+      text-transform: capitalize;
+      width: 81%;
+  
+      font-size: 3rem;
+      text-align: center;
+      margin: 1rem 7rem;
+    }
+    .form__input {
+      /* margin-bottom: 2rem; */
+      display: flex;
+      /* flex-direction: column; */
+      border: 1px solid #ccc;
+      flex-direction: revert;
+      width: 100%;
+      height: 53px;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .redLogos_milinTest {
+      display: flex;
+      position: absolute;
+      padding: 1rem 0;
+      justify-content: space-between;
+    }
+    .rightSide_lp {
+      width: 46%;
+      margin-right: 1rem;
+      display: flex;
+      flex-direction: column;
+    }
+    .leftSide_lp {
+      width: 15rem;
+      margin-left: 15px;
+    }
+    .leftSide_lp > img {
+      width: 100%;
+    }
+
+    .topSideDiv {
+     margin: 0rem 1.5rem;
+    }
+    
+  }
+  
+  @media (max-width: 390px) {
+    .notificationPopup_modal {
+      padding: 1.2rem;
+      max-height: 95vh;
+      width: 90% !important;
+    }
+  }

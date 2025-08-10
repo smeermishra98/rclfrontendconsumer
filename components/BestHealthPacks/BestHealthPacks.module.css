@@ -1,0 +1,416 @@
+.container {
+  width: 100%;
+  background: #0f406d;
+  background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/b2341234-966a-49dc-bbcf-fd40260c6178.webp");
+  background-repeat: no-repeat;
+  display: flex;
+}
+
+.blueBg {
+  background: #0f406d;
+}
+
+.premiumBg {
+  background: #145188 !important;
+  color: #fff !important;
+}
+
+.cardPremium {
+  background: #0a406b !important;
+  color: #fff !important;
+}
+
+.title {
+  width: 20vw;
+  align-self: center;
+  text-align: left;
+  position: absolute;
+  margin-left: 12rem;
+  color: white;
+  font-size: 3rem;
+  font-weight: 500;
+}
+
+.starryTxt {
+  font-size: 2.4rem;
+  font-weight: 400;
+  margin-bottom: 1.6rem;
+  font-family: "jost";
+  white-space: nowrap;
+}
+
+.cardContainer {
+  padding-left: 38vw;
+  display: flex;
+  margin-block: 8rem;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+  -ms-overflow-style: none;
+  /* Internet Explorer 10+ */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+.cardContainer::-webkit-scrollbar {
+  display: none;
+  /* Safari and Chrome */
+}
+
+.card {
+  border-radius: 8px;
+  font-family: "jost";
+  background: #fff;
+  color: rgba(126, 109, 109, 0.904) !important;
+  /* outline: 1px solid #c5c5c5 !important; */
+  height: 44rem;
+  min-width: 34rem;
+  margin-right: 5rem;
+  cursor: pointer;
+}
+
+.card3 {
+  border-radius: 8px;
+  background: #fff;
+  color: rgba(126, 109, 109, 0.904);
+  outline: 1px solid #c5c5c5 !important;
+  height: 47rem;
+  width: 34rem;
+  margin-right: 0rem;
+  margin: 1rem 0.5rem;
+}
+
+.cardHeading {
+  height: 27%;
+  border-radius: 8px 8px 0px 0px;
+  background-color: #e8e8e8;
+  color: #000;
+  font-size: 2.5rem;
+  font-weight: 600;
+
+
+  display: flex;
+  align-items: center;
+
+
+}
+
+.cardHeading>a {
+  width: 90%;
+  height: 7rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+
+  /* padding: 3rem 2rem; */
+  padding: 0rem;
+
+  margin: auto;
+}
+
+.cardMiddle {
+  font-size: 1.8rem;
+  font-weight: 500;
+  line-height: 1.2;
+  margin-left: 1.5rem;
+  align-items: center;
+  height: 40%;
+  margin-top: 2rem;
+  margin-bottom: 5rem;
+}
+
+.cardMiddle>ul {
+  display: flex;
+  list-style-type: none;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: flex-start;
+  height: 100%;
+}
+
+.cardMiddle>ul>li {
+  display: flex;
+  align-items: flex-start;
+}
+
+.checkpointsTxt {
+  padding-left: 10px;
+}
+
+.cardBottom {
+  margin: 5px 0rem;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.addBtn button {
+  background-color: #E5184E;
+  color: white;
+  width: 12rem;
+  border: none;
+  height: 4rem;
+  border-radius: 5px;
+  font-size: 1.8rem;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 2rem;
+  height: 5rem;
+}
+
+.offerPriceTxt {
+  font-size: 14px;
+  font-weight: 500;
+  color: #707070;
+}
+
+.offerPricenew {
+  font-size: 26px;
+  font-weight: 700;
+  color: #000;
+}
+
+.oldPrice {
+  font-size: 16px;
+  color: #707070;
+  font-weight: 500;
+  text-decoration: line-through;
+}
+
+.addSection {
+  margin-top: 1.4rem;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.addSection>button {
+  background: #e5184e 0 0 no-repeat padding-box;
+  box-shadow: 0 20px 20px #00000003;
+  color: #fff;
+  font-size: 1.9rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 5px;
+  margin-right: 3.6rem;
+  cursor: pointer;
+  padding-inline: 5.8rem;
+  padding-block: 1.5rem;
+  white-space: nowrap;
+}
+
+.cartImg {
+  cursor: pointer;
+}
+
+.hover:hover {
+  outline: 2px solid rgb(230, 224, 224);
+  border-radius: 3px;
+  display: flex;
+  border-radius: 6px;
+}
+
+.card1 {
+  max-width: 30rem;
+  min-width: 30rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #000 !important;
+  font-size: 2.4rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-right: 10rem;
+}
+
+.titleMobile {
+  display: none;
+}
+
+.arrows {
+  width: 98%;
+  margin-inline: auto;
+  position: absolute;
+  top: 24rem;
+  color: rgba(30, 29, 29, .837);
+  z-index: 2;
+
+
+}
+
+.arrows>button {
+  cursor: pointer;
+  /* padding: 0.8rem; */
+  padding-bottom: 0;
+  padding: 0;
+  border-radius: 62%;
+  border: 1px solid gainsboro;
+  background-color: #f7f1f1;
+  color: #e5184e;
+  font-weight: 500;
+  font-size: 20px;
+  display: inline;
+  align-items: center;
+  box-shadow: 0 3px 6px #000000c7;
+  color: #ce4d4d;
+  height: 40px;
+  width: 40px;
+}
+
+.modal {
+  align-items: center;
+  width: 60rem !important;
+  border-radius: 5px !important;
+}
+
+.modalContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+.modalHead {
+  display: flex;
+  justify-content: center;
+  padding: 0 20px;
+  margin-top: 3rem;
+  font-size: 2.4rem;
+  font-weight: 500;
+}
+
+.cnfMsg {
+  display: flex;
+  justify-content: center;
+  font-size: 16px;
+  color: #707070;
+  margin-top: 1.5rem;
+}
+
+.modalBtn {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+  width: 37rem;
+}
+
+.modalBtn>button {
+  border-radius: 5px;
+  height: 40px;
+  border: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+.modalBtnConf {
+  background-color: #e5184e;
+  color: #fff;
+  font-weight: 500;
+  font-size: 16px;
+  width: 150px;
+}
+
+.modalBtnNo {
+  background-color: #fff;
+  color: #e5184e;
+  border: 1px solid #e5184e !important;
+  font-weight: 500;
+  font-size: 16px;
+  width: 170px;
+}
+
+.selectCityModal {
+  width: 300px !important;
+  padding: 0 !important;
+  border-radius: 5px;
+  height: auto !important;
+}
+
+.viewAllmob {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .modalBtnNo {
+    width: 120px;
+  }
+
+  .modalBtnConf {
+    width: 120px;
+  }
+
+  .arrows {
+    display: none;
+  }
+
+  .container {
+    background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/42877e30-b46e-4c0d-979c-444317509ab3.webp");
+    display: flex;
+    flex-direction: column;
+    background-size: cover;
+  }
+
+  .cardHeading {
+    height: 24%;
+  }
+
+  .cardContainer {
+    padding-left: 4rem;
+  }
+
+  .title {
+    display: none;
+  }
+
+  .titleMobile {
+    display: block;
+    margin-top: 5rem;
+    text-align: center;
+    font-size: 2rem;
+    color: white;
+  }
+
+  .bestHealthTxt {
+    font-size: 2.4rem;
+    font-weight: 500;
+  }
+
+  /* .card {
+    margin-right: 3rem;
+  } */
+  .viewAll {
+    display: none;
+  }
+
+  .viewAllmob {
+    display: block;
+    margin: auto;
+  }
+
+  .viewAllmob>button {
+    margin-top: -2rem;
+    margin-bottom: 5rem;
+    border: 1px solid #fff;
+    padding-inline: 2.4rem;
+    padding-block: 1.1rem;
+    border-radius: 6px;
+    color: #fff;
+    font-weight: 400;
+    background-color: rgba(255, 255, 255, 0.151);
+    font-size: 2rem;
+    width: 200px;
+    text-align: center;
+  }
+
+  .selectCityModal {
+    max-height: 200px;
+    overflow-y: clip;
+  }
+
+  .modal {
+    align-items: center;
+    width: 36rem !important;
+    border-radius: 5px !important;
+  }
+}

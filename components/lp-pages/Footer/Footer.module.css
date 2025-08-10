@@ -1,0 +1,152 @@
+.footer__container {
+  background: transparent linear-gradient(180deg, #0e3f6c 0%, #0c365d 100%) 0%
+    0% no-repeat padding-box;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 57px 0 0 0;
+}
+
+.footer__upper__panel {
+  display: flex;
+  /* align-items: center; */
+  justify-content: flex-start;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.footer__content {
+  display: flex;
+  flex-direction: column;
+  margin: 0 0 0 140px;
+}
+
+.footer__content > p {
+  font-size: 14px;
+  color: #ffffff;
+  font-family: "Poppins";
+  width: 70%;
+  font-weight: 300;
+}
+
+.footer__contact {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 35px;
+
+  margin: 30px 0;
+}
+
+.footer__contact > p {
+  font-size: 20px;
+  font-family: 'Poppins';
+  color: #fff;
+}
+
+.footer__contact__icon {
+  height: 28px;
+  width: 28px;
+  background-color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer__contact__mono {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.footer__contact__mono > a {
+  font-size: 14px;
+  color: #fff !important;
+  margin: 0 0 0 13px;
+}
+
+.footer__lower__panel {
+  display: flex;
+  align-items: center;
+
+  width: 80%;
+  margin: 0 auto;
+}
+
+.footer__lower__panel > p {
+  color: #fff;
+  padding: 25px 0;
+  font-size: 12px;
+  width: 100%;
+}
+
+.footer__lower__panel > p:first-child {
+  width: 250px;
+  display: flex;
+}
+
+.footer__lower__panel > p:last-child {
+  margin: 0 0 0 105px;
+}
+
+@media screen and (max-width: 768px) {
+  .footer__container {
+    padding: 40px 5% 0 5%;
+  }
+
+  .footer__upper__panel {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .footer__content > p {
+    width: 100%;
+    padding: 44px 0 40px 0;
+  }
+
+  .footer__contact {
+    margin: 0;
+    flex-direction: column;
+    align-items: unset;
+    gap: 12px;
+    margin: 0 0 20px 0;
+  }
+
+  .footer__contact > p {
+    /* display: none; */
+    margin-top: -1rem;
+  }
+
+  .footer__lower__panel {
+    flex-direction: column;
+    width: 100%;
+    align-items: unset;
+    margin: 0 0 110px 0;
+    gap: 14px;
+  }
+
+  .footer__lower__panel > p:first-child {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 300;
+    padding: 20px 0 0 0;
+  }
+
+  .footer__lower__panel > p:last-child {
+    font-weight: 300;
+    padding: 0;
+  }
+
+  .footer__content {
+    margin: 0;
+  }
+
+  .footer__lower__panel > p:last-child {
+    margin: 0;
+  }
+
+  .footer__lower__panel > p:first-child {
+    width: unset;
+  }
+}

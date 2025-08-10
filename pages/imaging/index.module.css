@@ -1,0 +1,1279 @@
+
+.react-responsive-modal-modal.addressModal {
+    width: 80%;
+}
+.address_modal{
+    width: 100% !important;
+}
+
+.Upload{
+    width: 780px !important ;
+    margin: 4rem auto !important;
+    padding: 4rem 0;
+    background: #fff;
+    box-shadow: 10px 10px 20px #0000000d;
+    opacity: 1;
+    /* background-image: url(./bg.svg); */
+
+}
+.img1{
+    /* background-image: url(../imaging/bg.jpg); */
+    width: 100%;
+    height: 100%;
+
+}
+.logoDiv{
+margin: 3rem 0;
+display: flex;
+width: 100%;
+align-items: center;
+flex-direction: column;
+}
+.logoDiv img{
+margin-bottom: 15px;
+margin-left: -15px;
+width: 168px;
+}
+.logoDiv span {
+    font-family: "jost";
+    font-size: 1.6rem;
+    color: #e5184e;
+    text-transform: capitalize;
+    opacity: 1;
+    font-weight: 600;
+    display: flex;
+}
+.first_text {
+    text-align: left;
+    letter-spacing: 0px;
+    color: #707070;
+    font-size: 2rem;
+    margin: 3rem 4rem;
+    opacity: 1;
+}
+.waBtn_container a{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    text-decoration: none;
+    font-size: 2.5rem;
+    color: #2bcc57;
+    margin-left: 1.5rem;
+    margin: 0 4rem;
+}
+.waBtn_container a span{
+    margin-top: 9px;
+    margin-right:5px;
+}
+.formSection_upload{
+background: #f5f5f5 0% 0% no-repeat padding-box;
+opacity: 1;
+padding: 2rem;
+margin: 2rem 4rem;
+}
+.formSection_upload span{
+letter-spacing: 0px;
+color: #0e3f6c;
+font-weight: 600;
+font-size: 2rem;
+opacity: 1;
+font-family: "Jost";
+}
+.formparent_upload{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+.inputFields__input{
+    width: 100%;
+    position: relative;
+
+}
+.inputFields__input > input, .inputFields__input > textarea {
+    display: flex;
+    width: 98%;
+    height: 50px;
+    background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+    background: #ffffff 0% 0% no-repeat padding-box;
+    border: 1px solid #e3e3e3;
+    opacity: 1;
+    font-family: "jost";
+    padding: 12px;
+    margin: 1rem 0;
+    font-size: 2rem !important;
+}
+.ageInputs{
+    display: flex;
+    width: 98%;
+    justify-content: space-between;
+
+}
+.divideTwo {
+    display: flex;
+    width: -14%;
+    flex: 1;
+    flex-direction: column;
+}
+.divideTwo > input {
+    width: 90%;
+    background: #ffffff 0% 0% no-repeat padding-box;
+    border: 1px solid #e3e3e3;
+    opacity: 1;
+    height: 50px;
+    /* flex: 1; */
+    color: gray;
+    font-size: 2rem;
+    padding: 12px;
+    width: 90%;
+
+}
+.ageInputDiv {
+    background: #ffffff 0% 0% no-repeat padding-box;
+    border: 1px solid #e3e3e3;
+    opacity: 1;
+    height: 50px;
+    color: gray;
+    font-size: 2rem;
+    padding: 12px;
+    width: 48%;
+}
+.ageInputDiv {
+    background: #ffffff 0% 0% no-repeat padding-box;
+    border: 1px solid #e3e3e3;
+    opacity: 1;
+    height: 50px;
+    /* flex: 1; */
+    color: gray;
+    font-size: 2rem;
+    padding: 12px;
+    width: 100%;
+}
+.upload_presDivfile {
+    color: gray;
+    width: 98%;
+    font-size: 2rem;
+    display: flex;
+    background: #ffffff 0% 0% no-repeat padding-box;
+    border: 1px solid #e3e3e3;
+    justify-content: space-between;
+    opacity: 1;
+    align-items: center;
+}
+.upload_presDivfile > span {
+    padding: 12px;
+    width: 80%;
+}
+.uploadButton_html {
+    width: 151px;
+    padding: 7px;
+    display: flex;
+    color: #707070;
+    background: #e4e2e2;
+    margin-right: 7px;
+    height: 79%;
+    font-size: 1.5rem;
+    align-items: center;
+    justify-content: space-between;
+}
+.uploadButton_htmlUP {
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+    width: 100%;
+    align-items: center;
+}
+.uploadButton_htmlUP > svg {
+    color: #e5184e;
+    font-size: 3rem;
+}
+input.imaging_addDress__IBS9u{
+    color: red;
+}
+button.submitUpload {
+    background-color: red;
+}
+button.submitUpload {
+    height: 57px;
+    background: var(--unnamed-color-e5184e) 0% 0% no-repeat padding-box;
+    background: #e5184e 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 6px #00000029;
+    opacity: 1;
+    border: none;
+    padding: 0 2rem;
+    width: 100%;
+    font-weight: 600;
+    font-size: 2rem;
+    display: flex;
+    font-family: "Jost";
+    color: #fff;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.textt {
+    color: #858585;
+    font-family: Jost;
+    margin-top: 3px;
+    font-size: 16px !important;
+}
+.waBtn_container .textt{
+    font-size: 16px;
+}
+.first_text p span{
+color: #e5184e;
+font-size: 2rem;
+font-weight: 600;
+}
+
+.container1{
+   max-width: 1250px;
+    margin: auto;
+    width: 100%;
+}
+
+.mobileBanner {
+    display: none;
+}
+
+.desktopBanner {
+    display: block;
+    /* height: auto; */
+    width: 100%;
+}
+
+
+.ImagingWhyUsMain {
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    margin-bottom: 3rem;
+    width: 100%;
+}
+
+.ImagingWhyUsMain>h1 {
+    margin-left: 0rem;
+    text-align: left;
+    font: normal normal bold 24px/42px Jost;
+    letter-spacing: 0px;
+    color: #2E2E2E;
+    opacity: 1;
+    margin-top: 2rem;
+    /* margin-left: 13.5rem; */
+}
+
+.ImagingWhyUsNewMain {
+    display: flex;
+    justify-content: space-between;
+}
+
+.ImagingWhyUsDivMain {
+    margin: 1rem 0rem;
+    padding: 0rem;
+    display: flex;
+    /* justify-content: center; */
+    /* overflow-x: overlay; */
+    /* overflow-x: scroll; */
+    /* overflow-x: hidden; */
+}
+
+.ImagingWhyUsDiv {
+    margin: 1rem 0.5rem 0rem -1rem;
+    width: 290px;
+    display: flex;
+    /* height: 140px; */
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    /* box-shadow: 0px 3px 6px #00000029; */
+    outline: 1px solid #c5c5c5;
+    border-radius: 10px;
+    opacity: 1;
+    margin: 5px;
+}
+
+/* .ImagingWhyUsDiv:hover{
+    outline: 0;
+    box-shadow: 5px 5px 15px #00000029;
+    transition: all 0.1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transform: scale(1.03);
+} */
+
+.ImagingWhyUsImage {
+    margin: 2rem 1.5rem;
+    height: 30px;
+}
+
+.ImagingWhyUsImage>img {
+    height: 54px;
+    width: 54px;
+}
+
+.ImagingWhyUsPara>h2 {
+    margin-top: 1rem;
+    /* height: 30px; */
+    text-align: left;
+    font: normal normal bold 20px/30px Jost;
+    letter-spacing: 0px;
+    color: #292929;
+    opacity: 1;
+}
+
+.ImagingWhyUsPara>p {
+    margin-top: 1rem;
+    height: 58px;
+    text-align: left;
+    font: normal normal normal 19px/29px Jost;
+    letter-spacing: 0px;
+    color: #A7A7A7;
+    opacity: 1;
+}
+
+.TwoDivForImagingWhyUsDivMain {
+    display: flex;
+    width: 50%;
+    justify-content: space-around;
+}
+
+.ImagingWhyUsPara {
+    margin-right: 1rem;
+}
+
+.DivForParaInServices>h1 {
+    font: normal normal bold 24px/42px Jost;
+}
+
+
+
+
+
+.DivForMainImagingServices {
+    /* top: 945px; */
+    /* left: 0px; */
+    /* width: 1440px; */
+    /* height: 535px; */
+    /* UI Properties */
+    background: #fafafa 0% 0% no-repeat padding-box;
+    /* background-color: fafafa; */
+    padding: 0rem 0rem;
+    opacity: 1;
+}
+
+.underDivForMainImagingServices {
+    /* margin-left: 65px; */
+    margin-top: 30px;
+    /* margin-right: 80px; */
+    margin-bottom: 30px;
+}
+
+.DivForParaInServices {
+    margin-left: 10px;
+    /* margin-top: 20px;    */
+}
+
+.DivForParaInServices>p {
+    left: 80px;
+    /* width: 287px; */
+
+    height: 26px;
+    /* UI Properties */
+    text-align: left;
+    font: normal normal normal 18px/26px Jost;
+    letter-spacing: 0px;
+    color: #707070;
+    text-transform: capitalize;
+    opacity: 1;
+}
+
+.DivForTwoImagingServices {
+    /* margin-left: 80px; */
+    /* margin-right: 80px; */
+    display: flex;
+    flex-flow: wrap;
+    justify-content: space-between;
+}
+
+.DivForGridImagingServices {
+    margin: 1rem 1rem;
+    display: flex;
+    width: 390px;
+    height: 152px;
+    background: #ffffff 0% 0% no-repeat padding-box;
+    /* box-shadow: 0px 3px 6px #00000029; */
+    border: 1px solid #c5c5c5;
+    border-radius: 10px;
+    opacity: 1;
+    cursor: pointer;
+}
+
+.ImagingServicesMainNew {
+    display: flex;
+    justify-content: center;
+    background: #fafafa 0% 0% no-repeat padding-box;
+}
+
+.DivForGridImages {
+    /* top: 1122px; */
+    /* margin-left: 96px; */
+    /* width: 138px; */
+    height: 124px;
+    background: #f5f5f5 0% 0% no-repeat padding-box;
+    border-radius: 5px;
+    margin: auto 2rem;
+    opacity: 1;
+}
+
+.DivForGridImages>img {
+    margin: 3rem;
+    width: 65px;
+    height: 65px;
+}
+
+.DivForGridParaImagingServices {
+    margin: auto 1rem;
+}
+
+.DivForGridParaImagingServices>p {
+    /* top: 1166px; */
+    /* left: 285px; */
+    /* width: 94px; */
+    /* height: 34px; */
+    text-align: center;
+    font: 23px Jost;
+    font-weight: 500;
+    letter-spacing: 0px;
+    color: #707070;
+    opacity: 1;
+}
+
+.DivForGridImagingServices:hover {
+    border: none;
+    outline: 0;
+    box-shadow: 5px 5px 15px #00000029;
+    transition: all 0.1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transform: scale(1.03);
+}
+
+
+.ImagingThinkMain {
+    /* UI Properties */
+    background: #FAFAFA 0% 0% no-repeat padding-box;
+    display: flex;
+    opacity: 1;
+}
+
+.ImagingThinkMainNew {
+    background: #FAFAFA 0% 0% no-repeat padding-box;
+
+}
+
+.ImagingThinkPara {
+    margin: 4rem 0px;
+    width: 50%;
+}
+
+.ImagingThinkPara>h1 {
+    /* height: 35px; */
+    text-align: left;
+    font: normal normal bold 24px/42px Jost;
+    letter-spacing: 0px;
+    color: #2E2E2E;
+    opacity: 1;
+}
+
+.ImagingThinkPara>p {
+    text-align: left;
+    font: normal normal normal 16px/24px Jost;
+    letter-spacing: 0px;
+    color: #A7A7A7;
+    opacity: 1;
+}
+
+.ImagingThinkRoadmap1 {
+    /* display: flex; */
+    /* display: flex; */
+    margin-top: 4rem;
+    justify-content: center;
+    flex-direction: column;
+    padding-left: 100px;
+    ;
+}
+
+.ImagingThinkRoadmap1>p {
+    /* UI Properties */
+    text-align: left;
+    font: normal normal normal 16px/24px Jost;
+    letter-spacing: 0px;
+    color: #A7A7A7;
+    opacity: 1;
+    font-size: 15px;
+    text-align: center;
+}
+
+.underImagingThinkRoadmap1Div {
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    width: 65px;
+    height: 34px;
+    background: #DBF5F9 0% 0% no-repeat padding-box;
+    border-radius: 16px;
+    opacity: 1;
+}
+
+.underImagingThinkRoadmap1Div>p {
+    margin: auto;
+    font-weight: 700;
+}
+
+.ImagingThinkRoadmap1Div {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 3rem;
+    padding-left: 30px;
+    /* margin-left: 40px; */
+}
+
+
+.ImagingThinkRoadmap2 {
+    /* display: flex; */
+    /* display: flex; */
+    margin-top: 4rem;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.ImagingThinkRoadmap2>p {
+    /* UI Properties */
+    text-align: center;
+    font: normal normal normal 16px/24px Jost;
+    letter-spacing: 0px;
+    color: #A7A7A7;
+    opacity: 1;
+    text-align: center;
+    font-size: 16px;
+    /* font-size: 20px; */
+}
+
+.without {
+    text-align: center;
+    /* font-size: 16px; */
+    font: normal normal normal 16px/24px Jost;
+    letter-spacing: 0px;
+    color: #A7A7A7;
+    opacity: 1;
+    font-size: 15px;
+    margin-bottom: 1rem;
+}
+
+.underImagingThinkRoadmap2Div {
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    width: 65px;
+    height: 34px;
+    background: #FAE1E5 0% 0% no-repeat padding-box;
+    border-radius: 16px;
+    opacity: 1;
+}
+
+.underImagingThinkRoadmap2Div>p {
+    margin: auto;
+    font-weight: 700;
+}
+
+.ImagingThinkRoadmap2FlowMain {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.ImagingThinkRoadmap2Div1 {
+    margin: auto 2rem;
+
+}
+
+.ImagingThinkRoadmap2Div3 {
+    margin: auto 2rem;
+}
+
+.divForlInearLine {
+    border-left: 3px solid #2E2E2E;
+    height: 60px;
+    transform: rotate(90deg);
+    /* text-align: center; */
+}
+
+.ForArrow {
+    /* height:"33px", width:"10px", margin:"0% 47%"}} */
+    height: 33px;
+    width: 10px;
+    margin: 0% 47%;
+
+}
+
+.arrow {
+    display: flex;
+    height: 100px;
+    position: relative;
+    width: 100px;
+
+    /*outline: 1px dashed green;*/
+}
+
+.arrow.hor {
+    align-items: center;
+}
+
+.arrow.ver {
+    align-content: center;
+    justify-content: center;
+}
+
+/* end arrow container */
+
+/* lines */
+.arrow .line {
+    background-color: black;
+    display: block;
+}
+
+.arrow .line.top-to-bottom {
+    height: auto;
+    width: 2px;
+}
+
+.arrow .line.top-to-bottom::after {
+    border-right: 5px solid black;
+    border-top: 20px solid black;
+    border-left: 5px solid black;
+    background-color: black;
+    content: "";
+    height: 0;
+    /* left: 45px; */
+    position: absolute;
+    top: 90px;
+    width: 0;
+}
+
+
+
+.divForImagingHowItWorks {
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+.ImagingHowItWorksMain {
+    display: flex;
+    justify-content: center;
+    margin: 3rem 0rem;
+}
+
+.divForImagingHowItWorks>h1 {
+    /* width: 1280px; */
+    margin-top: 2rem;
+    text-align: left;
+    font: normal normal bold 24px/24px Jost;
+    letter-spacing: 0px;
+    opacity: 1;
+}
+
+.divForImagingHowItWorks>p {
+    /* width: 1280px; */
+    margin-top: 2rem;
+    /* margin-right: 80px; */
+    /* height: 47px; */
+    text-align: left;
+    font: normal normal normal 16px/24px Jost;
+    letter-spacing: 0px;
+    color: #A7A7A7;
+    opacity: 1;
+}
+
+.ImagingHowItWorksStepsDivMain {
+    display: flex;
+    margin: 3rem 0rem;
+}
+
+/* .ImagingHowItWorksStepsDivMain{
+    display: flex;
+} */
+
+.ImagingHowItWorksStepsButton {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+}
+
+.enableButtonForHowWorks {
+    /* top: 2675px; */
+    left: 80px;
+    width: 263px;
+    height: 60px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border: none;
+    margin-right: 2rem;
+    background: #0E3F6C 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 6px #00000029;
+    border-radius: 5px;
+    font: 24px/35px Jost;
+    letter-spacing: 0px;
+    cursor: pointer;
+    color: #FFFFFF;
+    opacity: 1;
+}
+
+.disableButtonForHowWorks {
+    left: 80px;
+    width: 263px;
+    height: 60px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    margin-right: 2rem;
+    background: #D2D2D2 0% 0% no-repeat padding-box;
+    border-radius: 5px;
+    /* box-shadow: 0px 3px 6px #00000029; */
+    border: none;
+    font: 24px/35px Jost;
+    letter-spacing: 0px;
+    color: #FFFFFF;
+    cursor: pointer;
+    opacity: 1;
+}
+
+.Step1ForHowWorks {
+    /* width: 978px; */
+    /* height: 216px; */
+    margin-left: 1rem;
+    margin-top: 1rem;
+    display: flex;
+    background: transparent linear-gradient(101deg, #0E3F6C 0%, #326594 100%) 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 6px #00000029;
+    border-radius: 10px;
+    opacity: 1;
+}
+
+.Step1ForHowWorksImages {
+    margin: 3rem 2rem;
+}
+
+.Step1ForHowWorksImages>img {
+    width: 200px;
+    height: 160px;
+
+}
+
+/* .Step1ForHowWorksPara{
+    margin: 50% 0rem;
+} */
+.Step1ForHowWorksPara {
+    padding: 0rem 2rem 0rem 0rem;
+}
+
+.Step1ForHowWorksPara>h2 {
+    /* width: 251px; */
+    height: 29px;
+    margin: 2rem 2rem;
+    text-align: left;
+    font: normal normal 600 20px/29px Jost;
+    letter-spacing: 0px;
+    color: #FFFFFF;
+    text-transform: capitalize;
+    opacity: 1;
+}
+
+.Step1ForHowWorksPara>p {
+    /* height: -1px; */
+    margin-left: 2rem;
+    margin-right: 1rem;
+    margin-bottom: 2rem;
+    text-align: left;
+    font: normal normal normal 14px/28px Jost;
+    letter-spacing: 0px;
+    color: #E9E9E9;
+    opacity: 1;
+}
+
+.disableButtonForHowWorks {
+    background: #D2D2D2 0% 0% no-repeat padding-box;
+    border-radius: 5px;
+}
+
+.contact1 {
+    background: #FAFAFA;
+    display: flex;
+
+}
+
+.contact2 {
+    justify-content: space-around;
+    width: 50%;
+}
+
+.contact3>h1 {
+    /* width: 1280px; */
+    margin-top: 2rem;
+    text-align: left;
+    font: normal normal bold 24px/24px Jost;
+    letter-spacing: 0px;
+    opacity: 1;
+}
+
+.contact3>p {
+    /* width: 1280px; */
+    margin-top: 2rem;
+    /* margin-right: 80px; */
+    /* height: 47px; */
+    text-align: left;
+    font: normal normal normal 16px/24px Jost;
+    letter-spacing: 0px;
+    color: #A7A7A7;
+    opacity: 1;
+}
+
+.contact3>hr {
+    margin-top: 4rem;
+    margin-bottom: 3rem;
+}
+
+/* .contact3.phone{
+    margin-bottom: 10rem;
+} */
+
+.tagline1 {
+    display: flex;
+    /* justify-content: space-around; */
+    justify-content: center;
+}
+
+.phone {
+    font-size: 1.8rem;
+    display: flex;
+    font-weight: 400;
+    font-size: bold;
+    color: grey;
+}
+
+.phone2 {
+    font-size: 16px;
+    color: grey;
+    font-weight: 600;
+    margin-left: 6rem;
+    width: 60%;
+    margin-bottom: 2rem;
+}
+
+.tagline2 {
+    display: flex;
+    /* justify-content: space-around; */
+    justify-content: center;
+}
+
+.Email {
+    font-size: 1.8rem;
+    display: flex;
+    font-weight: 400;
+    font-size: bold;
+    color: grey;
+    margin-left: -4rem;
+    padding-left: 13rem;
+}
+
+.Email2 {
+    font-size: 16px;
+    color: grey;
+    font-weight: 600;
+    margin-left: 5rem;
+    width: 60%;
+    margin-bottom: 2rem;
+    /* padding-left: 5rem; */
+}
+
+.tagline3 {
+    display: flex;
+    justify-content: space-around;
+    justify-content: center;
+}
+
+.address {
+    font-size: 1.8rem;
+    display: flex;
+    font-weight: 400;
+    font-size: bold;
+    color: grey;
+    padding-left: 7rem;
+}
+
+.address2 {
+    font-size: 16px;
+    color: grey;
+    font-weight: 600;
+    margin-left: 5rem;
+    width: 60%;
+    margin-bottom: 10rem;
+    /* padding-left: 2rem; */
+}
+
+
+
+.lpGutsFormInfoForm {
+    justify-content: space-around;
+    width: 80%;
+
+}
+
+/* .lpGutsMoreInfoForm {
+    width: 80%;
+    height: 85%;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 5rem;
+    margin-top: 5rem;
+} */
+
+.lpGutsMoreInfoForm>form>h1 {
+    margin-left: 3rem;
+    color: #0e3f6c;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0;
+    text-transform: capitalize;
+    font-size: 3rem;
+    font-weight: 500;
+    opacity: 1;
+}
+
+.lpGutsMoreInfoForm>form>p {
+    margin-left: 3rem;
+    color: #746e6e !important;
+    font-size: 1.7rem;
+    margin-bottom: 1.2rem;
+}
+
+.lpGutsMoreInfoForm .lpGutsFormInp {
+    font-size: 1.8rem;
+    padding: 0 2rem;
+    width: 85%;
+    outline: none;
+    height: 4.5rem;
+    margin: 1rem 0;
+    /* background: #fafafa 0% 0% no-repeat padding-box; */
+    border: 0.20000000298023224px solid gray;
+    border-radius: 5px;
+    opacity: 1;
+    font-family: "Jost";
+    color: white;
+    font-weight: 400;
+    /* margin-left: 25px; */
+    margin-left: 3rem;
+}
+
+
+/* .lpGutsMoreInfoForm {
+    width: 50%;
+} */
+
+.lpGutsMoreInfoForm>form {
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    height: 87%;
+    margin-left: 5rem;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 3px 6px #00000029;
+    margin-top: 4rem;
+}
+
+.lpGutsFormInp {
+    width: 80%;
+    height: 4.5rem;
+    border: 0.20000000298023224px solid gray;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    margin-inline: auto;
+    margin-bottom: 1.8rem;
+    border-radius: 5px;
+    padding: 1.7rem;
+}
+
+.lpGutsFormInp>span {
+    font-size: 25px;
+    color: #a7a7a7;
+    margin-top: 6px;
+}
+
+.lpGutsFormInp>input {
+    width: 80%;
+    font-size: 2rem;
+    color: #a7a7a7;
+    border: none;
+    margin-right: 30px;
+    /* border: 0.20000000298023224px solid gray; */
+    border-radius: 5px;
+    opacity: 1;
+    font-family: "Jost";
+    color: white;
+    font-weight: 400;
+}
+
+.lpGutsFormInp>select:focus {
+    border: none !important;
+    outline: none !important;
+}
+
+.lpGutsFormInpHalf {
+    display: flex;
+    width: 560px;
+    margin-inline: auto;
+    justify-content: space-between;
+}
+
+.lpGutsFormInpHalf>.lpGutsFormInp {
+    width: 261px;
+    margin-inline: 0;
+}
+
+.lpGutsMoreInfoForm>form>button {
+    width: 85%;
+    height: 4.5rem;
+    background-color: #e5184e;
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 500;
+    border: none;
+    margin-inline: auto;
+    margin-bottom: 5rem;
+    margin-top: 2rem;
+    border-radius: 5px;
+    margin-left: 3rem;
+}
+
+
+
+@media(max-width:480px) {
+
+    .banner {
+        display: flex;
+        justify-content: center;
+    }
+
+    .mobileBanner {
+        /* display: block; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 480px;
+        /* height: 772px; */
+        /* padding: 5px 5px 13px 5px; */
+
+    }
+
+    .mobileBanner>img {
+        width: 480px;
+        /* height: 772px; */
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 5px 5px 13px 5px;
+    }
+
+    .desktopBanner {
+        display: none;
+    }
+
+    .ImagingWhyUsImage>img {
+        height: 30px;
+        width: 30px;
+    }
+
+    .ImagingWhyUsPara>h2 {
+        margin-top: 2rem;
+        /* height: 30px; */
+        text-align: left;
+        font: normal normal bold 15px Jost;
+        letter-spacing: 0px;
+        color: #292929;
+        opacity: 1;
+    }
+
+    .ImagingWhyUsPara>p {
+        margin-top: 0rem;
+        /* height: 58px; */
+        text-align: left;
+        font: normal normal normal 13px/15px Jost;
+        letter-spacing: 0px;
+        color: #A7A7A7;
+        opacity: 1;
+    }
+
+    .TwoDivForImagingWhyUsDivMain {
+        flex-flow: wrap;
+        display: flex;
+        width: 50%;
+    }
+
+    .ImagingWhyUsDiv {
+        margin: 1rem 1rem;
+        width: 320px;
+        display: flex;
+        height: 94px;
+        background: #FFFFFF 0% 0% no-repeat padding-box;
+        /* box-shadow: 0px 3px 6px #00000029; */
+        outline: 1px solid #c5c5c5;
+        border-radius: 10px;
+        opacity: 1;
+    }
+
+    .DivForGridImages {
+        margin: 2rem 2rem;
+        height: 93px;
+    }
+
+    .DivForTwoImagingServices {
+        justify-content: center;
+
+    }
+
+    .DivForGridImages>img {
+        margin: 1rem auto;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        width: 56px;
+        height: 70px;
+    }
+
+    .DivForGridParaImagingServices>p {
+        text-align: center;
+        font: 15px Jost;
+        font-weight: 600;
+        letter-spacing: 0px;
+        color: #707070;
+        display: flex;
+        opacity: 1;
+        justify-content: center;
+    }
+
+    .DivForGridImagingServices {
+        /* margin: 2rem 1rem; */
+        display: flex;
+        width: 140px;
+        /* height: 165px; */
+        background: #ffffff 0% 0% no-repeat padding-box;
+        border: 1px solid #c5c5c5;
+        border-radius: 10px;
+        opacity: 1;
+        display: block;
+    }
+
+    .ImagingWhyUsMain>h1 {
+        margin-left: 2rem;
+    }
+
+    .ImagingThinkRoadmap1Div {
+        display: flex;
+        /* justify-content: center; */
+        margin-bottom: 6rem;
+        /* justify-content: space-around; */
+        margin-right: 10rem;
+    }
+
+    .ImagingThinkRoadmap1 {
+        /* display: flex; */
+        /* display: flex; */
+        margin-top: 0rem;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .ImagingThinkRoadmap2Div1 {
+        /* margin: auto 2rem; */
+        margin-left: -10rem;
+
+    }
+
+    .ImagingThinkPara {
+        margin: 5rem auto;
+        align-items: center;
+        width: 70%;
+    }
+
+    .ImagingThinkRoadmap1>p {
+        text-align: center;
+        font: normal normal normal 16px/24px Jost;
+        letter-spacing: 0px;
+        color: #A7A7A7;
+        opacity: 1;
+        text-align: center;
+        margin-bottom: 1rem;
+    }
+
+    .ImagingThinkRoadmap1>img {
+        text-align: center;
+        font: normal normal normal 16px/24px Jost;
+        letter-spacing: 0px;
+        color: #A7A7A7;
+        opacity: 1;
+        margin-right: 15rem;
+    }
+
+    .ImagingThinkMain {
+        /* UI Properties */
+        background: #FAFAFA 0% 0% no-repeat padding-box;
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 2rem;
+        opacity: 1;
+    }
+
+    .ForArrow {
+        /* height:"33px", width:"10px", margin:"0% 47%"}} */
+        height: 33px;
+        width: 10px;
+        margin: 0% 49%;
+
+    }
+
+    .contact1 {
+        display: block;
+    }
+
+    .contact2 {
+        width: 100%;
+        /* margin-left: 5px;
+        margin-right: 5px; */
+    }
+
+    .contact3 {
+        width: auto;
+        /* margin-left: 5px;
+        margin-right: 5px; */
+    }
+
+    .contact3>h1 {
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+        /* margin-left: 5px;
+        margin-right: 5px; */
+    }
+
+    /* .contact3>p {
+        margin-left: 5px;
+        margin-right: 5px;
+    } */
+
+    .lpGutsMoreInfoForm {
+        display: block;
+        width: auto;
+        margin-bottom: 4rem;
+    }
+
+    .lpGutsMoreInfoForm>form {
+        margin-top: -5rem;
+        margin-bottom: 4rem;
+        /* margin-left: -1rem; */
+        margin-left: 1rem;
+        width: auto;
+        margin-right: 2rem;
+    }
+}

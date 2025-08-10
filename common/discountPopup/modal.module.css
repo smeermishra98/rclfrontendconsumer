@@ -1,0 +1,273 @@
+.drowerDiv {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  background-color: #ffffff;
+  flex-direction: column;
+}
+
+.formContainer {
+  width: 95%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.formContainer > h3 {
+  color: #231f20;
+  font-family: Poppins;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 27.6px; /* 115% */
+  margin: 10px 0px;
+}
+
+.formContainer > p {
+  color: #0e3f6c;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 18.48px; /* 132% */
+}
+
+.drowerDiv ::placeholder {
+  /* Chrome, Firefox, Opera, Safari 10.1+ */
+  color: #9d9fa1;
+}
+
+.inputContainer {
+  width: 100%;
+  height: 52px;
+  background: #f6f6f6 0% 0% no-repeat padding-box;
+  border-radius: 10px;
+  margin-top: 12px;
+  border: 1px solid #0e3f6c;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.inputContainer > span {
+  color: #000;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  opacity: 0.5;
+}
+
+.inputContainer > input {
+  border: none;
+  width: 100%;
+  color: #9d9fa1;
+  background: transparent;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.checkBoxContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: 12px auto 20px auto;
+  gap: 6px;
+}
+
+.checkBoxContainer > input {
+  accent-color: #a2a2a2;
+}
+
+.checkBoxContainer > p {
+  color: #a2a2a2;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  width: 100%;
+}
+
+.checkBoxContainer > p > a {
+  color: #2e2e2e;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration-line: underline;
+}
+
+.formContainer > button {
+  display: flex;
+  width: 100%;
+  height: 52px;
+  padding: 6px 20px;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  border-radius: 15px;
+  background: linear-gradient(226deg, #0e3f6c 0%, #235b8e 101.63%);
+  cursor: pointer;
+  color: #fff;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.formError {
+  color: red;
+  font-size: 1.2rem;
+  margin: 10px 0px 0px 0px;
+}
+
+.crossIcon {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  cursor: pointer;
+}
+
+.crossIcon > svg {
+  font-size: 12px;
+}
+
+.successMsgDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 480px) {
+  .formContainer > h3 {
+    font-size: 16px;
+
+    margin: 0px;
+  }
+
+  .formContainer > p {
+    font-size: 10px;
+
+    line-height: 13.2px;
+  }
+
+  .drowerDiv ::placeholder {
+    /* Chrome, Firefox, Opera, Safari 10.1+ */
+    color: #9d9fa1;
+  }
+
+  .inputContainer {
+    width: 100%;
+    height: 40px;
+    background: #f6f6f6 0% 0% no-repeat padding-box;
+    border-radius: 10px;
+    margin-top: 12px;
+    border: 1px solid #0e3f6c;
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .inputContainer > span {
+    color: #000;
+    font-family: Poppins;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    opacity: 0.5;
+  }
+
+  .inputContainer > input {
+    border: none;
+    width: 100%;
+    color: #9d9fa1;
+    background: transparent;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+  }
+
+  .checkBoxContainer {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 100%;
+    margin: 12px auto 20px auto;
+    gap: 6px;
+  }
+
+  .checkBoxContainer > p {
+    color: #a2a2a2;
+    font-family: Poppins;
+    font-size: 8px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    width: 100%;
+  }
+
+  .checkBoxContainer > p > a {
+    color: #2e2e2e;
+    font-family: Poppins;
+    font-size: 8px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-decoration-line: underline;
+  }
+
+  .formContainer > button {
+    display: flex;
+    width: 100%;
+    height: 40px;
+    padding: 6px 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border-radius: 15px;
+    background: linear-gradient(226deg, #0e3f6c 0%, #235b8e 101.63%);
+
+    color: #fff;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 11px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+  }
+
+  .formError {
+    color: red;
+    font-size: 1.2rem;
+    margin: 10px 0px 0px 0px;
+  }
+
+  .crossIcon {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 15px;
+    width: 100%;
+    cursor: pointer;
+  }
+
+  .successMsgDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}

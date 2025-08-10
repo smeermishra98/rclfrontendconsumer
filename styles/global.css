@@ -1,0 +1,203 @@
+:root {
+  --ripple-time: 500ms;
+  --ripple-color: rgba(0, 0, 0, 0.3);
+
+  --back-animation-delay: 150ms;
+  --back-animation-duration: 250ms;
+
+  --search-mobile-header-bottom-offset: 52px;
+  --search-mobile-transition-duration: 250ms;
+
+  --font-primary: 'Poppins';
+
+  --font-size-mobile: 50%;
+  --font-size-tablet: 50%;
+  --font-size-desktop: 62.5%;
+  --font-size-large_desktop: 62.5%;
+
+  --font-primary-color: #0E3F6C;
+  --font-secondary-color: #E00646;
+
+  --cart-patient-test-max-height: 1500px;
+  --cart-patient-test-max-height-transition-duration: 150ms;
+
+  --custom-transition-duration: 250ms;
+  --custom-transition-delay: 100ms;
+
+  --custom-transition-slide-max-height: 150px;
+
+  --loader-value: 0;
+  --loader-primary-color: #e5184e;
+  --loader-secondary-color: #0009;
+  --loader-background-color: white;
+  --loader-thickness: 2px;
+  --loader-duration: 1000ms;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-primary), 'Roboto', 'San Francisco', 'Segoe UI', 'Helvetica Neue', '-apple-system', 'BlinkMacSystemFont', 'Arial', 'sans-serif';
+  text-decoration: none;
+  border: none;
+  outline: none;
+}
+
+.marker {
+  width: 100%;
+  height: 40px;
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  background: #0E3F6C;
+
+  position: relative;
+}
+
+.gmap-pin {
+  width: 0; 
+  height: 0; 
+  border-left: 12px solid transparent;
+  border-right: 12px solid transparent;
+  
+  border-top: 12px solid #0E3F6C;
+
+  position: absolute;
+  bottom: 0;
+  transform: translateY(100%);
+
+}
+
+.marker > p {
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal; 
+  color: #fff
+}
+
+.gm-style-cc {
+  display: none;
+}
+
+/* @font-face {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url(/assets/fonts/jost-latin-300_900.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+} */
+
+.ripple-effect {
+  position: absolute;
+  border-radius: 50%;
+  transform: scale(0);
+  animation: ripple var(--ripple-time) linear;
+  background-color: var(--ripple-color);
+  /* background-color: #d8d8d8d8;
+  opacity: 0.7; */
+}
+
+@keyframes ripple {
+  to {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+/* Global Material UI CSS */
+/* .PrivateSwipeArea-root {
+  height: 0 !important;
+} */
+
+html {
+  font-size: var(--font-size-mobile);
+  --padding-primary: 0 16px;
+  --margin-primary: 32px 0;
+  --margin-secondary: 20px 0;
+}
+
+.main-container {
+  max-width: 100vw;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+  appearance: none;
+}
+
+/* MUI CSS */
+.PrivateSwipeArea-root {
+  height: 0 !important;
+  width: 0 !important;
+}
+
+@media screen and (min-width:601px) and (max-width:1100px) {
+  html {
+    font-size: var(--font-size-tablet);
+    --padding-primary: 0 16px;
+    --margin-primary: 32px 0;
+    --margin-secondary: 20px 0;
+  }
+
+  .main-container {
+    max-width: 100vw;
+    padding: 0 16px;
+  }
+}
+
+@media screen and (min-width:1101px) and (max-width:1920px) {
+  html {
+    font-size: var(--font-size-desktop);
+    --padding-primary: auto;
+    --margin-primary: 70px 0;
+    --margin-secondary: 45px 0;
+  }
+
+  button:focus {
+    outline: unset;
+  }
+
+  .main-container {
+    max-width: 1250px;
+    margin: 0 auto;
+  }
+}
+
+@media screen and (min-width:1921px) {
+  html {
+    font-size: var(--font-size-large_desktop);
+    --padding-primary: auto;
+    --margin-primary: 70px 0;
+    --margin-secondary: 45px 0;
+  }
+
+  button:focus {
+    outline: unset;
+  }
+
+  .main-container {
+    max-width: 1250px;
+    margin: 0 auto;
+  }
+}
+
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px white inset !important;
+}

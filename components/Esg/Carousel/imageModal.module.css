@@ -1,0 +1,103 @@
+/* imageModal.module.css */
+/* 
+#modalContainer > {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(72, 132, 185);
+    width: 50vw;
+    height: 28vw;
+    border: 10px red solid;
+    padding:  10px;
+  } */
+
+.closeButton {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  color: #fff;
+  z-index: 444;
+  font-size: 24px;
+  background: none;
+}
+
+.modalImageContainer {
+  width: 100%;
+  height: 64.7vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  position: relative;
+}
+
+.modalImage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  object-fit: contain;
+  object-position: center;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.modalImage > img {
+  width: 100%;
+  height: 100%;
+}
+
+.carousalContainer {
+  /* display: flex; */
+  width: 100%;
+  height: 100%;
+
+  /* margin-left: 40px; */
+}
+
+.carousalContainer > div > div:last-child {
+  top: 50% !important;
+  width: 100%;
+  padding-right: 25px;
+  padding-left: 25px;
+  right: 0px !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  left: 0;
+}
+@media (max-width: 464px) {
+  .modalImage {
+    display: inline-block;
+  }
+  .modalImage img {
+    width: 100%;
+    height: auto;
+  }
+
+  .closeButton {
+    position: absolute;
+    top: 0px;
+    right: 3px;
+    cursor: pointer;
+    color: #fff;
+    z-index: 444;
+    font-size: 24px;
+    background: none;
+  }
+  
+  .modalImage {
+    width: 100%;
+    height:  100%;
+    max-height: 100%;
+  }
+  
+  .modalImage img {
+    object-fit: contain;
+    width: 100%;
+    height: 100%;
+  }
+}

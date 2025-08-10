@@ -1,0 +1,38 @@
+.download__app__card {
+    height: 141px;
+    width: auto;
+    border-radius: 10px;
+    display: block;
+    position: relative;
+    margin: 0 16px;
+  }
+  
+  .download__app__content {
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+    justify-content: center;
+    padding: 15px 15px;
+    position: absolute;
+  }
+  
+  .download__app__content p {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 18px;
+    color: #000000;
+    margin-bottom: 6px;
+  }
+  
+  .imgLink {
+    cursor: pointer;
+    height: 35px;
+    width: 118px;
+  }
+  
+  @media (min-width: 601px) {
+    .download__app__card {
+      display: none;
+    }
+  }
+  

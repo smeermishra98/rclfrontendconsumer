@@ -1,0 +1,93 @@
+.card {
+  box-sizing: border-box;
+  width: 312px;
+  height: 405px;
+  border: 1px solid #dadada;
+  border-radius: 10px;
+  flex-basis: 316px !important;
+  flex-shrink: 0;
+  flex-grow: 0;
+}
+.cardPart2 {
+  width: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+.cardPart2 h2 {
+  font-family: Jost;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 23px;
+  letter-spacing: 0em;
+  text-align: left;
+  color: #242F3C;
+}
+.cardPart2 p {
+  font-family: Jost;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0em;
+  text-align: left;
+  color: #2b2b2b;
+}
+
+@media (max-width: 375px) {
+  .card {
+    flex-basis: 280px !important;
+  }
+}
+
+@media (min-width: 480px) {
+  .card {
+    width: 400px;
+    height: 440px;
+  }
+  .cardPart2 h2 {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 34px;
+  }
+  .cardPart2 p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 26px;
+  }
+}
+
+@media (max-width: 1025px) {
+  .card {
+    flex-basis: 300px !important;
+    height: 440px;
+  }
+}
+
+@media (max-width: 780px) {
+  .card {
+    flex-basis: 280px !important;
+    height: 400px;
+  }
+  .cardPart2 h2 {
+    font-size: 20px;
+    line-height: 30px;
+  }
+  .cardPart2 p {
+    font-size: 16px;
+    line-height: 20px;
+  }
+}
+
+@media (max-width: 360px) {
+  .card {
+    flex-basis: 240px !important;
+    height: 360px;
+  }
+  .cardPart2 h2 {
+    font-size: 16px;
+  }
+  .cardPart2 p {
+    font-size: 14px;
+  }
+}

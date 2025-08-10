@@ -1,0 +1,46 @@
+@import "../../../styles/_responsive.scss";
+
+.additionalPackages {
+  margin: 30px 0;
+
+  &__heading {
+    font-weight: 600;
+    font-size: 16px;
+    color: #000000;
+    padding: 0 16px;
+  }
+
+  &__container {
+    column-gap: 20px;
+    overflow: hidden;
+    justify-content: center;
+    scroll-behavior: smooth;
+    padding: 0;
+    margin-top: 20px;
+
+    &__mob {
+      display: flex;
+      column-gap: 10px;
+      overflow-y: scroll;
+      scroll-behavior: smooth;
+      padding-bottom: 10px;
+    }
+  }
+}
+
+@include respond(desktop) {
+  .additionalPackages {
+    margin: 40px 0;
+
+    &__heading {
+      font-size: 24px;
+      line-height: 140%;
+      padding: 0;
+    }
+
+    &__container {
+      column-gap: 24px;
+      margin-top: 24px;
+    }
+  }
+}

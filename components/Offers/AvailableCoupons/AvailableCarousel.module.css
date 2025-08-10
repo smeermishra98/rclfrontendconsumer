@@ -1,0 +1,74 @@
+.carouselContainer {
+    margin-top: 10px;
+    width: 100%;
+    height: auto;
+     
+  }
+
+  .title{
+    text-align: left;
+    font-size: 24px;
+    line-height: 24px;
+    font-weight: 600;
+    color: #0e3f6c;;
+  
+  }
+  
+  .redCardContainer{
+    max-width: 1240px;
+    margin: auto;
+    position: relative;
+  }
+  .showMoreButton {
+    background-color: transparent;
+    border: none;
+    color: #E00646;
+    font-size: 14px;
+    font-weight: 600;
+    line-height:18px ;
+    cursor: pointer;
+    margin: auto;
+    display: flex;
+    gap: 10px;
+  }
+  
+   
+
+
+  @media (max-width: 768px) {
+    .title{
+      padding-left: 20px;
+      margin-left: 0px;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 24px;
+      border-bottom: 0px;
+      padding-bottom: 0px; 
+    
+    }
+  
+    .carouselContainer {
+      display: flex;
+      flex-direction: column;
+      
+     
+    }
+    .carouselDotsContainer {
+      margin-top: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 4px;
+    }
+  
+    .carouselDots {
+      height: 6px;
+      width: 6px;
+      border-radius: 50%;
+      background: #d9d9d9;
+    }
+    .redCardContainer{
+      margin-top: 20px;
+      margin-bottom: 40px;
+    }
+  }
+  

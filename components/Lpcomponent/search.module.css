@@ -1,0 +1,130 @@
+.searchParent {
+  width: 1250px;
+  margin: auto;
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 76%;
+  z-index: 1;
+  top: 1rem;
+}
+
+.searchForm {
+  flex: 1 1;
+  display: flex;
+  align-items: center;
+  position: absolute;
+  width: 100%;
+}
+
+.searchiv {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  width: 70%;
+  height: 4rem;
+  justify-content: space-evenly;
+  border-radius: 5px;
+}
+.searchiv > input {
+  width: 91%;
+  height: 3rem;
+  border: none;
+}
+
+.searchiv svg {
+  font-size: 2rem;
+}
+
+.recentSearch {
+  width: 70%;
+  background: #fff;
+  border: 1px solid gainsboro;
+}
+.recentSearch svg {
+  font-size: 2rem;
+}
+
+.tagPara {
+  display: flex;
+  padding: 1rem;
+  justify-content: space-between;
+}
+
+.tagPara > h3 {
+  display: flex;
+  align-items: center;
+
+  width: 14rem;
+  justify-content: space-between;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: gray;
+}
+
+.justify_spaceBetween {
+  justify-content: space-between !important;
+}
+.popularPara {
+  width: 87%;
+  margin-right: 1rem;
+}
+
+.popularPara a{
+  width: 80%;
+}
+.hoverState:hover {
+  background-color: #f0f0f0;
+  cursor: pointer;
+}
+.tagPara > span {
+  display: flex;
+  align-items: center;
+  font-size: 1.6rem;
+}
+
+.packageList {
+  list-style: none;
+
+  font-size: 1.6rem;
+}
+
+.packageList > li {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  font-size: 1.6rem;
+  padding: 1rem;
+}
+
+@media (max-width: 780px) {
+  .searchParent {
+    right: 0;
+    left: 0;
+    position: relative;
+    width: 96%;
+    top: 0;
+    margin: 1rem auto;
+    z-index: 9;
+  }
+  .searchiv {
+     
+    width: 100%;
+    height: 100%;
+  }
+  .searchiv > input{
+    width: 80%;
+    height: 5rem;
+    border: none;
+    padding: 0rem;
+  }
+  .recentSearch {
+    width: 100%;
+    background: #fff;
+    border: 1px solid gainsboro;
+  }
+  .searchForm {
+    position: relative;
+    width: 100%;
+  }
+}

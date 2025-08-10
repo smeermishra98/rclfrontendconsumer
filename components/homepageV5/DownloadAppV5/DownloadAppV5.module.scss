@@ -1,0 +1,48 @@
+.downloadApp {
+  border-radius: 15px;
+  background: #f0f5f8;
+  padding: 10px 16px;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+  &__text {
+    &__heading {
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 18px;
+      color: #2f3032;
+      margin-bottom: 2px;
+    }
+    &__subHeading {
+      color: #2f3032;
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 18px;
+    }
+  }
+
+  &__links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    &__appStore,
+    &__playStore {
+      background-repeat: no-repeat;
+      background-size: contain !important;
+      border-radius: 15px;
+      background: #f0f5f8;
+      width: 140px;
+      height: auto;
+      box-shadow: 0px 0px 5px 0px rgba(217, 217, 217, 1);
+    }
+  }
+}
+
+@media (min-width: 600px) {
+  .downloadApp {
+    display: none;
+  }
+}

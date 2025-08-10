@@ -1,0 +1,145 @@
+.primaryMemberSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  row-gap: 16px;
+}
+
+.primaryMemberSection__profile {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  width: 100%;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.primaryMemberSection__profileDetails {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  border-bottom: 1px solid #f5f5f5;
+  padding-right: 16px;
+}
+
+.primaryMemberSection__profileDetails_div {
+  display: flex;
+  column-gap: 21px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.primaryMemberSection__profileEdit {
+  cursor: pointer;
+}
+
+.primaryMemberSection__profileIconPremium {
+  width: 76px;
+  height: 76px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.primaryMemberSection__profileIcon {
+  width: 76px;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.primaryMemberSection__profileText {
+  display: flex;
+  flex-direction: column;
+}
+
+.primaryMemberSection__profile__premiumTextBecome {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  background: linear-gradient(80.01deg, #e00646 -19%, #ffb452 57.25%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.primaryMemberSection__userName {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 26px;
+  color: #2f3032;
+  text-transform: capitalize;
+}
+
+.primaryMemberSection__userNumber {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+  color: #a7a7a7;
+}
+
+.primaryMemberSection__profile__premium {
+  padding: 14px 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 12px;
+  cursor: pointer;
+}
+
+.primaryMemberSection__profile__premiumText {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #e38d08;
+}
+
+.primaryMemberSection__actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  column-gap: 16px;
+}
+
+.primaryMemberSection__action {
+  background: #ffffff;
+  border-radius: 10px;
+  width: 47.5%;
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  row-gap: 5px;
+  height: 70px;
+  cursor: pointer;
+}
+
+.primaryMemberSection__action > span {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+  color: #2b2b2b;
+}
+
+/* Screen above 480px */
+@media screen and (min-width: 480px) {
+  .primaryMemberSection {
+    row-gap: 24px;
+  }
+}

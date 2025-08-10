@@ -1,0 +1,30 @@
+.exit {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.exit>svg {
+  font-size: 24px !important;
+  color: #E00646 !important;
+}
+
+.exit>span {
+  font-size: 14px;
+  font-weight: 500;
+  color: #E00646;
+  font-family: 'Poppins';
+}
+
+@media screen and (min-width:601px) {
+  .exit {
+    justify-content: center;
+    margin-top: 20px;
+    cursor: pointer;
+  }
+
+  .exit>span {
+    font-size: 16px;
+  }
+
+}

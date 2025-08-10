@@ -1,0 +1,458 @@
+.banner__container {
+  margin: 8rem 0 0 0;
+
+  display: flex;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.banner__left__panel {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-height: 900px;
+}
+
+.banner__right__panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 50%;
+  margin: 4rem 8rem 0 3.6rem;
+  /* height: 100%; */
+}
+
+.banner__image__parent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100%;
+  height: 100%;
+  /* height: 200px; */
+  /* background-color: #dbf5f9; */
+}
+
+.banner__image__parent > img {
+  max-height: 700px;
+  max-width: 650px;
+}
+
+.banner__image__container {
+  width: 48rem;
+  height: 401rem;
+}
+
+.banner__test__details {
+  display: flex;
+  flex-direction: column;
+}
+
+.banner__test__details > h1 {
+  font-size: 3.2rem;
+  font-family: 'Poppins';
+  color: #2b2b2b;
+  font-weight: 600;
+  margin: 0 0 1.5rem 0;
+}
+
+.banner__test__details > p {
+  font-size: 1.8rem;
+  color: #707070;
+}
+
+.banner__booking__form {
+  display: flex;
+  flex-direction: column;
+  /* gap: 1.5rem; */
+  width: 65%;
+  min-width: 45rem;
+  max-width: 50rem;
+  background: #0e3f6c 0% 0% no-repeat padding-box;
+  box-shadow: 0px -3px 6px #00000029;
+  border-radius: 5px;
+  opacity: 1;
+  padding: 3rem 2.5rem;
+  margin: 2.2rem 0 3.3rem 0;
+  height: 100%;
+  max-height: 45rem;
+
+  /* border: 1px solid red; */
+}
+
+.booking__form__mono__input {
+  height: 6.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 6px #00000029;
+  opacity: 1;
+  border-radius: 5px;
+  padding: 2rem 2.3rem;
+}
+
+.city__input__wrapper {
+  position: relative;
+}
+
+.filtered__cities__wrapper {
+  position: absolute;
+  top: 75px;
+  left: 5px;
+  right: 5px;
+  z-index: 10;
+
+  display: flex;
+  flex-direction: column;
+  background-color: #f5f5f5;
+  width: 95%;
+  margin: 0 auto;
+  border-radius: 5px;
+}
+
+.filtered__cities__wrapper > p {
+  font-size: 1.4rem;
+  color: #707070;
+  padding: 1rem 1.5rem;
+  cursor: pointer;
+}
+
+.booking__form__mono__input > input {
+  border: 0px;
+  margin: 0 0 0 2.3rem;
+  font-family: 'Poppins';
+  width: 100%;
+  font-size: 18px;
+  color: #2b2b2b;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.booking__form__mono__input > input::placeholder {
+  font-size: 2.3rem;
+  font-family: 'Poppins';
+  color: #a4a4a4;
+}
+
+.booking__form__mono__input__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner__tnc__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  margin: 0 0 8px 0;
+}
+
+.banner__tnc__wrapper > p {
+  color: #fff;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+.error__msg {
+  color: #fff;
+  font-size: 14px;
+}
+
+.booking__form__submit__btn {
+  height: 6.2rem;
+  background: #e5184e 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 6px #00000029;
+  border-radius: 5px;
+  opacity: 1;
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  font-family: 'Poppins';
+  border-radius: 5px;
+  border: 0px;
+  cursor: pointer;
+}
+
+.booking__form__submit__btn:disabled {
+  opacity: 0.8;
+}
+
+.banner__card__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.mono__card {
+  width: 30%;
+  height: 8.3rem;
+  min-width: 18rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.3rem;
+  max-width: 200px;
+  background: #f6f6f6 0% 0% no-repeat padding-box;
+  border-radius: 5px;
+  opacity: 1;
+  padding: 1rem 1.5rem;
+}
+
+.card__image {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mono__card > p {
+  color: #2b2b2b;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.bottom__button__conatiner {
+  display: none;
+}
+
+.banner__success__modal__overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 105;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner__success__modal__wrapper {
+  position: relative;
+  width: 43rem;
+  /* height: 100%; */
+  background: #ffffff 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 6px #00000029;
+  border-radius: 5px;
+  opacity: 1;
+  z-index: 110;
+  display: flex;
+  flex-direction: column;
+}
+
+.banner__modal__close__btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+}
+
+.banner__success__modal__image {
+  margin: 3rem 0 2rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner__success__modal__wrapper > h2 {
+  font-size: 2.4rem;
+  color: #2e2e2e;
+  font-family: 'Poppins';
+  margin: 0 0 2rem 0;
+  text-align: center;
+}
+
+.banner__success__modal__wrapper > p {
+  font-size: 2rem;
+  color: #a2a2a2;
+  font-family: 'Poppins';
+  margin: 0 0 3rem 0;
+  text-align: center;
+  padding: 1rem;
+}
+
+.banner__test__count {
+  background-color: #6fddc3;
+  width: 100%;
+  padding: 1rem 0;
+}
+
+.banner__test__count > p {
+  color: #2b2b2b;
+  font-size: 2rem;
+  font-family: 'Poppins';
+  text-align: center;
+}
+
+.error__msg {
+  color: #e5184e;
+  font-size: 1.3rem;
+  margin: 3px 0;
+}
+
+.tnc_link{
+  color: white;
+  font-size: 12px;
+  margin: 0px 4px;
+}
+
+@media screen and (max-width: 768px) {
+  .banner__container {
+    flex-direction: column;
+    margin: 56px 0 0 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .banner__image__parent {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .banner__image__parent > img {
+    margin: 0 auto;
+    /* max-height: 40rem; */
+  }
+
+  .banner__image__container {
+    width: 100%;
+    height: unset;
+  }
+
+  .banner__test__details {
+    display: none;
+  }
+
+  .banner__left__panel {
+    width: 100%;
+    height: 100%;
+  }
+
+  .banner__right__panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    margin: 0;
+  }
+
+  .banner__booking__form {
+    width: 90%;
+    margin: 0% auto 5% auto;
+    min-width: unset;
+  }
+
+  .booking__form__mono__input > input::placeholder {
+    font-size: 16px;
+    padding: 0;
+  }
+
+  .booking__form__mono__input {
+    height: 49px;
+    padding: 15px;
+    font-size: 1.6rem;
+  }
+
+  .booking__form__submit__btn {
+    height: 49px;
+    font-size: 16px;
+  }
+
+  .banner__card__wrapper {
+    height: 100%;
+    padding: 0 5%;
+    margin: 3% 0 7% 0;
+    justify-content: space-between;
+    gap: unset;
+  }
+
+  .mono__card {
+    flex-direction: column;
+    background-color: #fff;
+    width: unset;
+    gap: 12px;
+    padding: 0;
+    width: 25%;
+    height: 100%;
+    min-width: unset;
+  }
+
+  .mono__card > p {
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .bottom__button__conatiner {
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    z-index: 99;
+    /* display: none; */
+  }
+
+  .bottom__button {
+    width: 90%;
+    margin: 10px auto;
+    height: 49px;
+    background: #e5184e 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 6px #00000029;
+    border-radius: 5px;
+    opacity: 1;
+    font-size: 16px;
+    color: #fff;
+    font-family: 'Poppins';
+    border: none;
+    transition: 0.3s ease-in-out linear;
+  }
+
+  .banner__success__modal__wrapper {
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  .banner__success__modal__wrapper > h2 {
+    font-size: 16px;
+    margin: 0;
+  }
+
+  .banner__success__modal__wrapper > p {
+    font-size: 14px;
+    margin: 0 0 32px 0;
+    padding: 2rem;
+  }
+
+  .filtered__cities__wrapper {
+    top: 52px;
+  }
+
+  .banner__test__count {
+    padding: 8px 0;
+  }
+
+  .banner__test__count > p {
+    font-size: 14px;
+  }
+}
+
+.footercontainer {
+  display: none;
+}

@@ -1,0 +1,83 @@
+.input {
+    
+    height: 5.5rem;
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    border: 0.5px solid #659AC9;
+    border-radius: 5px;
+    opacity: 1;
+    margin: 1rem 0;
+    padding-left: 2rem;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  height: 4rem;
+  }
+  
+  .switch input { 
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+  
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    line-height: 3rem;
+    padding: 0.3rem 0.3rem;
+    bottom: 0;
+    background-color: #fff;
+    transition: .4s;
+    border: 1px solid gainsboro;
+    width: 100%;
+  }
+  
+  .slider:before {
+    position: absolute;
+    content: "";
+    height: 3rem;
+    z-index: -1;
+    width: 50%;
+    /* left: 0; */
+    /* right: 0; */
+    background-color: #EAF5FE;
+    transition: .4s;
+    
+  }
+  
+   
+  
+  input:focus + .slider {
+    box-shadow: 0 0 1px #2196F3;
+  }
+  
+  input:checked + .slider:before {
+    -webkit-transform: translateX(94%);
+    -ms-transform:translateX(94%);
+    
+    transform: translateX(94%);
+  }
+  
+  /* Rounded sliders */
+  .slider.round {
+    border-radius: 34px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 1;
+    color: #000;
+    
+  }
+
+  .slider.round > span{
+    padding: 0 0rem;
+    /* border: 1px solid; */
+    display: block;
+    width: 50%;
+    text-align: center;
+  }
+  
+  .slider.round:before {
+    border-radius: 34px;
+  }

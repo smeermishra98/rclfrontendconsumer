@@ -1,0 +1,568 @@
+.allergylp_container {
+  width: 100%;
+}
+.allergylp_header {
+  width: 100%;
+  padding: 15px;
+}
+.allergylp_header_logo {
+  width: 121px;
+  height: 47px;
+}
+
+.allergylp_container_box {
+  padding: 24px 16px 36px 16px;
+}
+.allergylp_usp {
+  padding: 0px 0px 24px 0px;
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 10px;
+}
+.allergylp_usp_box {
+  width: 160px;
+  display: flex;
+  background: #ffffff;
+  border-radius: 15px;
+}
+.allergylp_svg {
+  padding: 11px;
+}
+.allergylp_usp_content {
+  padding: 11px 9px 11px 0px;
+}
+
+.allergylp_usp_content > p {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+}
+.allergylp_usp_content > span {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-size: 14px;
+}
+.allergylp_desktp_image {
+  display: none;
+}
+.allergylp_mobile_image {
+  display: block;
+  text-align: center;
+}
+.allergylp_image_box {
+  display: flex;
+  justify-content: center;
+}
+.allergylp_disscount_btn {
+  font-family: 'Poppins';
+  width: 176px;
+  height: 40px;
+  background: #31ccb0;
+  border-radius: 10px;
+  color: white;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 20px;
+  border: none;
+}
+.allergylp_mrp_container {
+  font-family: 'Poppins';
+  display: flex;
+  justify-content: center;
+  padding: 20px 0px;
+  /* column-gap: 12px; */
+}
+
+.allergylp_mrp > p {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  color: #0e3f6c;
+}
+.allergylp_mrp > span {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  text-decoration: line-through;
+  color: #0e3f6c;
+  margin-left: 10px;
+}
+
+.allergylp_offerprice {
+  width: 163px;
+  background: #ffffff;
+  border-radius: 10px;
+  display: flex;
+  margin: auto;
+}
+
+.allergylp_offerprice > p {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  color: #0e3f6c;
+  padding: 12px;
+}
+.allergylp_offerprice > span {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  color: #0e3f6c;
+  padding: 14px 16px 14px 0px;
+}
+.allergylp_mrp {
+  display: flex;
+  margin-top: 14px;
+  margin: auto;
+  align-items: center;
+}
+.allergylp_package_name {
+  text-align: center;
+}
+.allergylp_name {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-size: 24px;
+  color: #000000;
+  padding: 5px;
+}
+.allergylp_Parameters {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-size: 14px;
+  color: #000000;
+}
+.allergylp_form_container {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 24px 16px;
+  margin: 30px 16px;
+  border: 1px solid #dcf9db;
+}
+.allergylp_form_text {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  color: #000000;
+}
+.allergylp_form_name {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  padding: 5px 0px; 
+}
+.allergylp_form_box {
+  padding: 24px 0px 0px;
+}
+.allergylp_form_inputField {
+  background: #ffffff;
+  border: 1px solid #d9d9d9;
+  border-radius: 15px;
+  width: 100%;
+  height: 48px;
+  /* font-size: 12px; */
+  color: #000000;
+  padding-left: 16px;
+}
+.allergylp_disable_btn {
+  height: 48px;
+  /* background-color: #e00646; */
+  background: #ee7e9c;
+  color: white;
+  width: 100%;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 15px;
+  border: none;
+  cursor: not-allowed;
+}
+.allergylp_form_btn {
+  height: 48px;
+  background: #e00646;
+  color: white;
+  width: 100%;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+}
+.LP_opt_Div {
+  margin-top: 10px;
+}
+.LP_opt_Div p,
+.privacyCheckbox p {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.LP_opt_Div .wtsapIcon {
+  font-size: 2.5rem;
+  color: #2bcc57;
+  margin: 2px 5px 2px 10px;
+}
+.FormError {
+  color: red;
+  font-size: 12px;
+  font-weight: 500;
+}
+.displayNone {
+  display: none;
+}
+
+.allergylp_form_box .newcityList {
+  display: flex;
+  flex-direction: column;
+  width: 82%;
+  background: #fefefe;
+  margin: 0 auto;
+  position: absolute;
+  border: 1px solid #fefefe;
+  overflow: hidden;
+  border-radius: 10px;
+  margin-left: -2px;
+  cursor: pointer;
+  z-index: 99;
+}
+.allergylp_form_box .newcityList span {
+  font-size: 16px;
+  color: #a7a7a7;
+  margin-top: 0px;
+}
+.cityListVal {
+  padding: 1rem;
+  text-align: start;
+  background-color: #efefeff1;
+}
+.cityListVal:hover {
+  background: #fcfcfc;
+}
+.allergylp_disscount_btn_desktop {
+  display: none;
+}
+.faq_heading {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 0px 16px;
+  margin-top: 15px;
+}
+.faq_sub_heading {
+  font-weight: 400;
+  font-size: 12px;
+  padding: 0px 16px;
+}
+
+.testname_container_box {
+  background: linear-gradient(223.23deg, #ffffff -39.74%, #f9e0db 94.44%);
+  padding: 16px;
+  margin: 20px 0px;
+}
+.testname_heading {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  color: #000000;
+}
+.leadMessage {
+  color: #808080;
+  font-size: 2rem;
+  font-weight: 600;
+  padding: 2rem 4rem;
+}
+.pixeltag {
+  display: none;
+}
+.allergylp_faq_container {
+  margin-top: 30px;
+}
+.mobile__anchor {
+  color: blue !important;
+}
+.centreModal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.successMessageCont {
+  background: white;
+  border-radius: 4px;
+  width: 90vw;
+}
+
+.successMessageCont a {
+  color: #0000ffad !important;
+}
+.closeIcon {
+  color: darkslategray;
+  font-size: 2.5rem;
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  cursor: pointer;
+}
+.privacyCheckbox {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+.privacyCheckbox input[type="checkbox"] {
+  flex: 2;
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+.privacyCheckbox p {
+  flex-direction: 0.5;
+  font-weight: 400;
+}
+@media (min-width: 601px) {
+  .allergylp_container {
+    margin: auto;
+    width: 100%;
+  }
+  .allergylp_header {
+    width: 100%;
+    margin: auto;
+    max-width: 1250px;
+  }
+  .allergylp_container_box {
+    padding: 28px 0px 0px 0px;
+    background: none;
+    width: 60%;
+  }
+  .allergylp_desktp_image {
+    display: block;
+    /* margin-top: 20px; */
+    /* margin-bottom: -4px; */
+  }
+  .allergylp_mobile_image {
+    display: none;
+  }
+
+  .allergylp_image_price {
+    display: flex;
+  }
+  .AllergyLp_all_content_div {
+    max-width: 1250px;
+    margin: auto;
+    display: flex;
+    width: 100%;
+    column-gap: 80px;
+  }
+
+  .allergylp_usp {
+    width: 100%;
+    justify-content: space-evenly;
+    padding: 0px 0px 30px 0px;
+  }
+  .allergylp_usp_box {
+    width: 175px;
+    display: flex;
+    background: #ffffff;
+    border-radius: 15px;
+  }
+  .allergylp_usp_content > p {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+  }
+  .allergylp_usp_content > span {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 16px;
+  }
+
+  .allergylp_offerprice {
+    width: 170px;
+    background: #ffffff;
+    border-radius: 10px;
+    display: flex;
+  }
+
+  .allergylp_container_mrp_offer {
+    margin: auto;
+    text-align: center;
+  }
+  .allergylp_disscount_btn_desktop {
+    font-family: 'Poppins';
+    width: 230px;
+    height: 67px;
+    background: #31ccb0;
+    border-radius: 10px;
+    color: white;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 28px;
+    border: none;
+    margin-top: 24px;
+    display: block;
+    margin-left: 50px;
+  }
+
+  .allergylp_name {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 32px;
+    color: #000000;
+    padding: 0px;
+    margin-bottom: 10px;
+  }
+  .allergylp_Parameters {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px;
+    color: #000000;
+  }
+
+  .allergylp_mrp_container {
+    font-family: 'Poppins';
+    display: flex;
+    justify-content: center;
+    padding: 20px 0px;
+    column-gap: 20px;
+  }
+  .allergylp_mrp {
+    display: flex;
+    margin-top: 14px;
+    margin: auto;
+  }
+  .allergylp_mrp > p {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    color: #0e3f6c;
+  }
+  .allergylp_mrp > span {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 20px;
+    text-decoration: line-through;
+    color: #0e3f6c;
+    margin-left: 10px;
+  }
+  .allergylp_form_box .newcityList {
+    display: flex;
+    flex-direction: column;
+    width: 92%;
+    background: #fefefe;
+    margin: 0 auto;
+    position: absolute;
+    border: 1px solid #fefefe;
+    overflow: hidden;
+    border-radius: 15px;
+    margin-left: -2px;
+    cursor: pointer;
+    z-index: 99;
+    border: none;
+  }
+  .allergylp_faq_container {
+    max-width: 1250px;
+    margin: auto;
+    width: 100%;
+    margin-top: 50px;
+  }
+  .faq_heading {
+    font-style: normal;
+    font-weight: 600;
+    font-size: 24px;
+    color: #2f3032;
+    margin-top: 15px;
+    padding: 0px;
+  }
+  .faq_sub_heading {
+    font-size: 16px;
+    padding: 0px;
+  }
+
+  .testname_heading {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 24px;
+    max-width: 1250px;
+    color: #000000;
+  }
+  .textname_heading_content {
+    max-width: 1250px;
+    margin: auto;
+  }
+  .AllergyLp_faq_question {
+    margin-bottom: 0px;
+  }
+  .allergylp_form_container {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 24px 16px;
+    margin: 30px 16px;
+    border: 1px solid #dcf9db;
+    max-width: 350px;
+    position: relative;
+  }
+  .successMessage {
+    padding: 2rem !important;
+  }
+  .successMessageCont {
+    background: white;
+    border-radius: 4px;
+    width: 800px;
+  }
+  .allergylp_form_inputField {
+    background: #ffffff;
+    border: 1px solid #d9d9d9;
+    border-radius: 15px;
+    width: 100%;
+    height: 56px;
+    font-size: 16px;
+    color: #000000;
+    padding-left: 16px;
+  }
+  .allergylp_form_name{
+    line-height: 21px;
+  }
+  .LP_opt_Div p,
+  .privacyCheckbox p  {
+    font-size: 14px;
+    margin-bottom: 0px;
+  }
+  .allergylp_disable_btn {
+    height: 56px;
+    background: #ee7e9c;
+    font-size: 18px;
+  }
+  .allergylp_form_btn {
+    height: 56px;
+    font-size: 18px;
+  }
+
+  .privacyCheckbox input[type="checkbox"] {
+    cursor: pointer;
+  }
+}

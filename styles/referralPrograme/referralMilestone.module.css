@@ -1,0 +1,265 @@
+.mileStoneContainer {
+  max-width: 480px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin: auto;
+  /* box-shadow: 0px 3px 6px #00000029; */
+}
+
+.milestoneContent {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+  min-height: 100vh;
+
+  margin: 65px 0 0 0;
+}
+
+.topNav {
+  display: flex;
+  height: 6rem;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 6px #00000029;
+  opacity: 1;
+  align-items: center;
+  width: 100%;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 5;
+}
+.topNav > svg {
+  margin: 0 2rem;
+  font-size: 3rem;
+}
+.topNav > span {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.mileStoneContainerCard {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  margin: 20px auto;
+  background: linear-gradient(224.97deg, #0e3f6c 2.25%, #266096 99.4%);
+  border-radius: 10px;
+  height: 206px;
+  padding: 19px 16px;
+}
+
+.mileStoneContainerBalance {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  width: max-content;
+  margin: 20px 0px;
+}
+
+.mileStoneContainerBalance > h3 {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 35px;
+  /* identical to box height */
+
+  color: #ffffff;
+}
+
+.mileStoneContainerBalance > p {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+
+  color: #ffffff;
+}
+
+.mileStoneContainerBalanceEarned {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.mileStoneContainerBalanceEarned > div {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.mileStoneContainerBalanceEarned > div > h4 {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 23px;
+
+  color: #ffffff;
+}
+
+.mileStoneContainerBalanceEarned > div > p {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+
+  color: #ffffff;
+}
+
+.mileStoneContainerPassbookContainer {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  margin: 22px 0px;
+
+  height: max-content;
+  overflow: scroll;
+}
+
+.mileStoneContainerPassbookContainer > h3 {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 23px;
+  align-self: start;
+  color: #2b2b2b;
+  padding-bottom: 16px;
+  width: 90%;
+  margin: auto;
+}
+
+.mileStoneContainerPassbookReceived {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  border: 1px solid #e1ebed;
+  padding: 15px 25px;
+}
+
+.mileStoneContainerPassbookReceivedEarned {
+  width: 137px;
+}
+
+.mileStoneContainerPassbookReceivedEarned > p:first-child {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 17px;
+
+  color: #000000;
+}
+
+.mileStoneContainerPassbookReceivedEarned > p:last-child {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 11px;
+  line-height: 14px;
+
+  color: #31ccb0;
+}
+
+.mileStoneContainerPassbookReceivedEarned > p > span {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 17px;
+
+  color: #000000;
+}
+.mileStoneContainerPassbookReceived > p {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 14px;
+
+  color: #a7a7a7;
+}
+
+.mileStoneContainerPassbookReceivedBalance > p:first-child {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 17px;
+
+  color: #31ccb0;
+}
+.mileStoneContainerPassbookReceivedBalance > p:last-child {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 14px;
+
+  color: #000000;
+}
+
+.mileStoneContainerPassbookSpend {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  border: 1px solid #e1ebed;
+  padding: 15px 25px;
+}
+
+.mileStoneContainerPassbookSpendContent {
+  width: 137px;
+}
+
+.mileStoneContainerPassbookSpendContent > p:first-child {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 17px;
+
+  color: #000000;
+}
+
+.mileStoneContainerPassbookSpendEarned > p:last-child {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 11px;
+  line-height: 14px;
+
+  color: #31ccb0;
+}
+
+.mileStoneContainerPassbookSpendEarned > p > span {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 17px;
+
+  color: #000000;
+}
+.mileStoneContainerPassbookSpend > p {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 14px;
+
+  color: #a7a7a7;
+}
+
+.mileStoneContainerPassbookSpendBalance > p:first-child {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 17px;
+
+  color: #e00646;
+}
+.mileStoneContainerPassbookSpendBalance > p:last-child {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 14px;
+
+  color: #000000;
+}

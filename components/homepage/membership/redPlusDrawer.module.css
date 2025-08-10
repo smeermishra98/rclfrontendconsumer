@@ -1,0 +1,188 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+.redPlus__drawer {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.redPlus__drawer__head {
+  padding: 27px 16px 20px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  border-bottom: 1px solid #d9d9d9;
+}
+
+.redPlus__drawer__heading {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  color: #2b2b2b;
+}
+
+.cross__icon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.redPlus__drawer__body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px 16px;
+}
+
+.redPlus__drawer__banner {
+  background: linear-gradient(225.9deg, #0e3f6c 0%, #235b8e 101.63%);
+  border-radius: 15px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 25px 0 22px 0;
+}
+
+.redPlus__drawer__vipCrownIcon {
+  width: 21.21px;
+  height: 20.16px;
+}
+
+.redPlus__drawer__vipLogo {
+  width: 85.8px;
+  height: 38.75px;
+  margin-top: 5px;
+}
+
+.redPlus__drawer__membershipText {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 27px;
+  text-align: center;
+  letter-spacing: 0.1em;
+  background: linear-gradient(
+    89.77deg,
+    #e5c58c 0.24%,
+    #ffe9c0 39.14%,
+    #c19c58 99.83%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 5px 0 14px 0;
+}
+
+.redPlus__benefits__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+}
+
+.redPlus__benefits__heading {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  letter-spacing: 0.3em;
+  color: #ffffff;
+}
+
+.redPlus__benefits_items {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  border-radius: 15px;
+  margin: 20px 0 18px 0;
+}
+
+.redPlus__benefits_item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  column-gap: 10px;
+}
+
+.redPlus__benefits__itemIcon {
+  min-width: 38px;
+  height: 38px;
+}
+
+.redPlus__benefits_text {
+  display: flex;
+  row-gap: 5px;
+  flex-direction: column;
+}
+
+.redPlus__benefits_itemHeading {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 18px;
+  color: #2f3032;
+}
+
+.redPlus__benefits_itemDesc {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #9d9fa1;
+}
+
+.redPlus__benefits__othersText {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  color: #2b2b2b;
+}
+
+.redPlus__plan_buyBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  text-align: center;
+  background: linear-gradient(
+    89.77deg,
+    #e5c58c 0.24%,
+    #ffe9c0 39.14%,
+    #c19c58 99.83%
+  );
+  border-radius: 15px;
+  padding: 10px 20px;
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 21px;
+  color: #2f3032;
+  height: 48px;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .redPlus__drawer {
+    width: 423px;
+  }
+}

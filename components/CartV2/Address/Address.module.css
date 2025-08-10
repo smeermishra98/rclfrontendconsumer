@@ -1,0 +1,238 @@
+.addressCont {
+  width: 90%;
+  margin: 0 auto 20px;
+  background: white;
+  border-radius: 10px;
+  padding: 20px 16px;
+  position: relative;
+}
+
+.addressCont>h5 {
+  font-family: 'Jost';
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 23px;
+  color: #2E2E2E;
+}
+
+.addressCont>p {
+  font-family: 'Jost';
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+  color: #707070;
+}
+
+.addresses {
+  display: flex;
+  flex-direction: column;
+  margin: 16px 0;
+  gap: 10px;
+}
+
+.addressCard {
+  padding: 16px;
+  border: 1px solid #E1EBED;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  transition: background-color 250ms linear;
+  cursor: none;
+}
+
+.addressCardLeft {
+  max-width: 85%;
+}
+
+.addressCardLeft>h5 {
+  font-family: 'Jost';
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 23px;
+  margin-bottom: 9px;
+  word-break: keep-all;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.addressCardLeft>p {
+  font-family: 'Jost';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #A2A2A2;
+  word-break: keep-all;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.addressCardRight {
+  display: grid;
+  align-content: space-between;
+}
+
+.addressCardRight>span {
+  font-family: 'Jost';
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 19px;
+  text-decoration-line: underline;
+  color: #2E2E2E;
+}
+
+.addressCardRadioWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.addressCardRadioWrapper>input[type="radio"] {
+  width: 20px;
+  height: 20px;
+  appearance: none;
+}
+
+.addressCardRadioWrapper>input[type="radio"]:after {
+  width: 15px;
+  height: 15px;
+  border-radius: 15px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  position: relative;
+  background-color: #fff;
+  content: "";
+  display: inline-block;
+  visibility: visible;
+  border: 2px solid #a2a2a2;
+}
+
+.addressCardRadioWrapper>input[type="radio"]:checked:after {
+  border: 2px solid #31ccb0;
+}
+
+.addressCardRadioWrapper>span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #31ccb0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.divider {
+  position: relative;
+  width: 90vw;
+  left: -16px;
+  margin-top: 16px;
+  border: 1px solid #E1EBED;
+  border-bottom: none;
+}
+
+.firstAddAddress {
+  width: 100%;
+  margin-top: 14px;
+  padding: 10px 0;
+  border-radius: 10px;
+  border: 2px solid #E00646;
+  font-family: 'Jost';
+  font-weight: 500;
+  font-size: 16px;
+  /* line-height: 23px; */
+  color: white;
+  background: #E00646;
+}
+
+.addAddress {
+  padding-top: 16px;
+  margin-right: 120px;
+  font-family: 'Jost';
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 23px;
+  color: #659AC9;
+  cursor: none;
+}
+
+@media screen and (min-width:901px) {
+  .addressCont {
+    width: 100%;
+    margin: 0 auto 20px;
+    border-radius: 5px;
+    padding: 21px;
+  }
+
+  .addressCont>h5 {
+    font-weight: 600;
+    font-size: 2.1rem;
+    line-height: 3rem;
+  }
+
+  .addressCont>p {
+    font-size: 1.6rem;
+    line-height: 2.2rem;
+  }
+
+  .addressCard {
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 22px 18px 12px;
+  }
+
+  .addressCardLeft>h5 {
+    font-size: 1.6rem;
+    line-height: 2.2rem;
+    margin-bottom: 15px;
+  }
+
+  .addressCardLeft>p {
+    font-size: 1.6rem;
+    line-height: 2.2rem;
+  }
+
+  .addressCardRight>span {
+    font-size: 15px;
+    line-height: 20px;
+  }
+
+  .addressCardRadioWrapper>input[type="radio"] {
+    width: 26px;
+    height: 26px;
+  }
+
+  .addressCardRadioWrapper>input[type="radio"]:after {
+    width: 22px;
+    height: 22px;
+  }
+
+  .addressCardRadioWrapper>span {
+    width: 16px;
+    height: 16px;
+  }
+
+  .firstAddAddress {
+    width: 100%;
+    margin-top: 18px;
+    border-radius: 15px;
+    font-size: 1.6rem;
+    line-height: 2.2rem;
+    cursor: pointer;
+  }
+
+  .addAddress {
+    padding-top: 0;
+    margin: 14px 350px 0 0;
+    font-size: 1.6rem;
+    line-height: 2.2rem;
+    cursor: pointer;
+  }
+
+  .divider {
+    width: calc(100% + 42px);
+    left: -21px;
+    margin-top: 1.8rem;
+  }
+}

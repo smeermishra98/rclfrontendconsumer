@@ -1,0 +1,8 @@
+FROM rclbipul/rcl_revamp as builder
+WORKDIR /my-project
+COPY . .
+ENV NODE_ENV production
+RUN yarn build
+
+EXPOSE 3000
+CMD ["yarn", "start"]

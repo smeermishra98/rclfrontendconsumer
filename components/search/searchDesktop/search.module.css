@@ -1,0 +1,46 @@
+.container {
+  width: 100%;
+  /* position: fixed; */
+  /* top: 12.5rem; */
+  /* left: 0; */
+  background: #ffffff 0% 0% no-repeat padding-box;
+  /* z-index: 1001; */
+  /* height: calc(100vh - 12rem); */
+  /* will-change: auto; */
+  /* overflow-y: scroll; */
+}
+.mainContent {
+  width: 91rem;
+  margin: auto;
+}
+
+.gridSearchCard {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.paginationDiv {
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: row-reverse;
+}
+.noPackageFound {
+  height: 30rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.categoryChipDiv {
+  margin-top: 2rem;
+}
+
+@media screen and (max-width: 480px) {
+  .container {
+    /* top: 0; */
+    width: 100vw;
+    /* height: 100vh; */
+  }
+  .mainContent {
+    width: 90vw;
+  }
+}

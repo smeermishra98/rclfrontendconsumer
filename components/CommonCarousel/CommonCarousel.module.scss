@@ -1,0 +1,124 @@
+.carousel__btn,
+.carousel__btnUnactive {
+  width: 28px;
+  height: 28px;
+  border-radius: 10px;
+  background: linear-gradient(225.9deg, #0e3f6c 0%, #235b8e 101.63%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.carousel__btnUnactive {
+  background: #d9d9d9;
+}
+
+.carousel__btn>svg>path,
+.carousel__btnUnactive>svg>path {
+  fill: white;
+
+}
+
+.carousel__btn>svg,
+.carousel__btnUnactive>svg {
+  height: 12px;
+  width: 12px;
+}
+
+.carousel__buttonGroup {
+  position: absolute;
+  right: 30px;
+  top: 15px;
+  width: 68px;
+}
+
+.carousel__btn_city,
+.carousel__btnUnactive_city {
+  width: 28px;
+  height: 28px;
+  border-radius: 10px;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  border: 1px solid #f5f5f5;
+}
+
+.carousel__btnUnactive_city {
+  background: #d9d9d9;
+}
+
+.carousel__buttonGroup_city {
+  // position: absolute;
+  right: 30px;
+  top: 15px;
+  width: 68px;
+}
+
+.carousel__btn_city>svg>path,
+.carousel__btnUnactive_city>svg>path {
+  fill: #0e3f6c;
+
+}
+
+.carousel__btn_city>svg,
+.carousel__btnUnactive_city>svg {
+  height: 15px;
+  width: 15px;
+}
+
+
+.carousel__btn_city:hover{
+  border: 1px solid #0e3f6c;
+}
+
+
+.carousel__buttonGroupDisplayNone {
+  display: none;
+}
+
+
+
+/* mobile craousel */
+
+
+
+
+.carouselCustomDotButton {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  opacity: 1;
+  padding: 5px 5px 5px 5px;
+  box-shadow: none;
+  transition: 0.5s;
+  border: none;
+  padding: 0;
+  margin: 0;
+  margin-right: 6px;
+  outline: 0;
+  cursor: pointer;
+  background: #c1c1c1;
+  top: 2px;
+}
+.carouselCustomDotButtonActive {
+  background: #0E3F6C;
+}
+.anchorWrapper {
+  display: block;
+}

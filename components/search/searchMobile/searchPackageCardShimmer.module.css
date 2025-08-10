@@ -1,0 +1,53 @@
+.shimmerCard {
+  width: 100%;
+  height: 12rem;
+  padding: 1rem 2rem;
+  display: flex;
+  flex-direction: row;
+  border: 1px solid #e1ebed;
+  border-radius: 5px;
+}
+.shimmerCardLeft {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-around;
+}
+.shimmerCardLeftSpan {
+  width: 80%;
+  height: 20%;
+  background-size: 500px 100% !important;
+  animation-duration: 500ms;
+}
+.shimmerCardRight {
+  width: 12rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-evenly;
+}
+.shimmerCardRightSpan {
+  width: 80%;
+  height: 20%;
+  background-size: 100px 100% !important;
+  animation-duration: 500ms;
+}
+.shimmerEffect {
+  background: gainsboro;
+  background: linear-gradient(to right, #f6f6f6 8%, #f0f0f0 18%, #f6f6f6 33%);
+  animation-name: shimmer;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-fill-mode: forwards;
+}
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}

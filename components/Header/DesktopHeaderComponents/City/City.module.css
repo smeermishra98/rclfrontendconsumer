@@ -1,0 +1,171 @@
+.current_city_div {
+  display: flex;
+  width: 100%;
+  height: 5rem;
+  align-items: center;
+  font-size: 1.8rem;
+  padding: 0.8rem 1.5rem;
+  margin: 1rem 0;
+  justify-content: space-between;
+  border: 1px solid #0000001F;
+  box-shadow: 1px 3px 6px #00000019;
+  border-radius: 5px;
+  font-weight: 500;
+}
+
+.current_city_div > svg {
+  cursor: pointer;
+}
+
+.citySelectHome {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+}
+.selCityContainer {
+  width: 45rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 10px;
+  height: 100vh;
+  padding: 4rem;
+  font-size: 1.4rem;
+}
+.searchDivCity {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  /* box-shadow: 1px 3px 6px #00000019; */
+border-bottom: 1px solid #0000001F;
+border-radius: 4px;
+margin-top: 1rem;
+}
+
+.searchDivCity > svg {
+  font-size: 1.8rem;
+  width: 6rem;
+}
+.header_city {
+  font-size: 1.8rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.head_container {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+.inputSearchCity {
+  height: 5rem;
+  padding-left: 0.5rem;
+  border: none;
+  width: 100%;
+}
+.header_city > svg {
+  font-size: 2rem;
+  margin-right: 1rem;
+}
+.cityListDiv {
+  margin-top: 1.8rem;
+  font-size: 1.8rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.citysss {
+  color: #00000061;
+  font-weight: 500;
+  padding-block: 1rem;
+  padding-left: 3rem;
+  cursor: pointer;
+  width: 100%;
+}
+.noCitysss {
+  color: #00000061;
+  font-weight: 500;
+  padding-block: 1rem;
+  padding-left: 3rem;
+  width: 100%;
+}
+.cityBorder .citysss:hover {
+  background-color: #F1FBFD;
+  color: black; 
+}
+/* .citysss:hover {
+  color: black; 
+} */
+.cityBorder {
+  width: 100%;
+  border-bottom: 1px solid #0000001f;
+  padding-block: 0.5rem;
+  display: flex;
+  align-items: center;
+}
+.cityNameInput {
+  border: none;
+  padding: 0 0 0 5px !important;
+  background: none;
+  font-size: 1.3rem !important;
+  /* color: #2e2e2e; */
+  font-weight: 600;
+  text-transform: capitalize;
+  color: #31ccb0 !important;
+  text-decoration: none;
+}
+.dropDownSvgSpan {
+  display: flex;
+  align-items: center;
+}
+.dropDownSvg {
+  color: #e5184e;
+  padding-left: 0rem;
+}
+.divCity {
+  position: absolute;
+  display: grid;
+  max-height: 45rem;
+  grid-template-rows: repeat(auto-fit, 3rem);
+  grid-auto-flow: column;
+  column-gap: 1.5rem;
+  top: 3.5rem;
+  left:-1rem;
+  border-radius: 0px;
+  border: 1px solid gainsboro;
+  max-width: 80rem;
+  background: #fff;
+  z-index: 10;
+  padding-bottom: 10px;
+  overflow: auto;
+}
+.cityName {
+  cursor: pointer;
+  width: max-content;
+  min-width: 10rem;
+  text-align: start;
+  padding: 0.5rem;
+  font-size: 1.4rem;
+  color: #2e2e2e;
+  text-transform: capitalize;
+  font-weight: 400;
+}
+.divCity > span:hover {
+  background-color: #f0f0f0;
+}
+
+@media screen and (max-width: 728px) {
+  .citysss {
+    font-weight: 400;
+  }
+  .header_city {
+    font-weight: 500;
+  }
+  .cityBorder {
+    padding-block: 0;
+  }
+}

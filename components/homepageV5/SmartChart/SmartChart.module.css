@@ -1,0 +1,120 @@
+@import "/styles/responsive";
+
+.topSection_web {
+    max-width: 1250px;
+    margin: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-height: 315px;
+  }
+  
+  .tophealthpackage_heading {
+    font-size: 24px;
+    font-weight: 600;
+    color: #0e3f6c;
+  }
+  
+  .tophealthpackage_container {
+    display: flex;
+    width: 85%;
+    /* padding-left: 10px; */
+  }
+
+  .tophealthpackage_container::-webkit-scrollbar {
+    display: none;
+  }
+  .tophealthpackage_container::-webkit-scrollbar {
+    width: 0px !important;
+  }
+  .smartChart_container {
+    display: flex;
+    flex-wrap: nowrap;
+    column-gap: 40px;
+    justify-content: flex-start;
+    align-items: center;
+    scrollbar-width: none;
+    position: relative;
+    width: 100%;
+  }
+  
+  .smartChart_container::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .smartChart_container::-webkit-scrollbar {
+    width: 0px !important;
+  }
+
+  .names_container{
+   width: fit-content;
+   border: 1px solid rgb(217, 217, 217);
+   border-radius: 15px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   cursor: pointer;
+   padding: 5px 16px;
+   margin-right: 8px;
+   /* padding-left: 10px; */
+  }
+
+  .names_container > span{
+    font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 170px; 
+    font-weight: 500;
+  }  
+
+  .view_report{
+  }
+  .view_report > a{
+  
+    color: rgba(101, 154, 201, 1);
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 3px;
+  }
+
+  @media (max-width: 600px) {
+    .topSection_web{
+      padding: 0 15px 0 15px;
+      gap: 10px;
+      min-height: 376px;
+    }
+
+    .smartChart_container{
+      display: initial;
+      overflow-x: scroll;
+      height: auto;
+      width: 100%;
+      margin: auto;
+    }
+
+    .names_container{
+      padding: 8px 15px;
+      margin-right: 5px;
+    }
+    .names_container > span{
+      font-size: 11px;
+    }  
+    .tophealthpackage_container {
+      width: 100%;
+      padding-left: 0px;
+      }
+      .tophealthpackage_heading{
+        padding-left: 0;
+      }
+  }
+  @media (max-width: 370px) {
+    .names_container{
+      width: 110px;
+    }
+   
+  }

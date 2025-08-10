@@ -1,0 +1,59 @@
+.note {
+  display: flex;
+  align-items: center;
+  font-size: 1.5rem;
+  border: 1px solid gainsboro;
+  color: grey;
+  background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border-radius: 5px;
+  opacity: 1;
+  height: 7rem;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.note > p {
+  width: 71%;
+  margin-right: auto;
+  font-size: 14px;
+}
+.notes_margin {
+  margin: 0px 16px;
+}
+.text_secondary {
+  color: #47cacc;
+}
+.font_bold {
+  font-weight: 500;
+}
+.container {
+  max-width: 1250px;
+  margin: auto;
+}
+.notes_content {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  color: #a2a2a2;
+  font-weight: 500;
+  margin: 20px 0px;
+}
+.notes_test {
+  margin: 0px 20px;
+  width: 80%;
+}
+
+@media (max-width: 780px) {
+  .notes_content {
+    font-size: 12px;
+  }
+  .notes_test{
+    font-size: 12px;
+  }
+  .note > p {
+    width: 75%;
+    margin-right: auto;
+    font-size: 12px;
+  }
+}

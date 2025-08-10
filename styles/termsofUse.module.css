@@ -1,0 +1,35 @@
+ 
+.TermsOfUseWrapper .research-details-desc {
+    margin-top: 50px;
+    margin-bottom: 3rem;
+}
+.TermsOfUseWrapper p {
+    margin-bottom: 15px;
+    color: #666;
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: justify;
+}
+.TermsOfUseWrapper p:last-child {
+    margin-bottom: 0;
+}
+.TermsOfUseWrapper .research-details-desc h3:not(:first-child) {
+    margin-top: 20px;
+}
+@media only screen and (max-width: 991px) {
+    .TermsOfUseWrapper .research-details-desc h3, .research-details-features .features-box h3 {
+        font-size: 19px;
+    }
+    .TermsOfUseWrapper p {
+        font-size: 13px;
+    }
+}
+.TermsOfUseWrapper .research-details-desc h3 {
+    margin-bottom: 12px;
+    font-size: 20px;
+    font-weight: 700;
+}
+.TermsOfUseWrapper ul, ol {
+    padding-left: 2rem;
+    margin-bottom: 1rem;
+}

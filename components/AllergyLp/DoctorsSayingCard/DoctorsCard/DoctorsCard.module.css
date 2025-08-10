@@ -1,0 +1,132 @@
+.doctorReviewCard {
+  background: linear-gradient(
+    223.23deg,
+    rgba(255, 255, 255, 0.5) -39.74%,
+    rgba(219, 245, 249, 0.5) 94.44%
+  );
+  border-radius: 15px;
+  padding: 23px 15px 25px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  row-gap: 19px;
+  width: 298px;
+  min-width: 298px;
+  height: 250px;
+}
+
+.doctorReviewCard__about {
+  display: flex;
+  justify-content: flex-start;
+  height: max-content;
+  width: 100%;
+}
+
+.doctorReviewCard__aboutDetails {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  row-gap: 4px;
+  flex-direction: column;
+  height: 100%;
+  flex: 1;
+}
+
+.doctorReviewCard__aboutName {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  color: #2a2a2a;
+}
+
+.doctorReviewCard__aboutEdu {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #2a2a2a;
+  text-transform: uppercase;
+}
+
+.doctorReviewCard__aboutWork {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 18px;
+  color: #2a2a2a;
+}
+
+.doctorReviewCard__aboutWork span {
+  color: #659ac9;
+  /* margin-left: 5px; */
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.doctorReviewCard__review {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #2b2b2b;
+  flex: 1;
+}
+.doctorReviewCard_image{
+  width: 110px;
+  height: 100px;
+  flex: 1;
+}
+
+@media (min-width: 601px) {
+  .doctorReviewCard {
+    row-gap: 20px;
+    width: 360px;
+    min-width: 360px;
+    height: auto;
+    padding: 17px 16px 28px 16px;
+    height: 270px;
+    justify-content: space-between;
+  }
+  .doctorReviewCard__about {
+    column-gap: 17px;
+    width: auto;
+  }
+  .doctorReviewCard__aboutDetails {
+    font-size: 18px;
+  }
+  .doctorReviewCard__aboutName {
+    font-size: 18px;
+    line-height: 27px;
+    font-weight: 500;
+  }
+
+  .doctorReviewCard__aboutEdu {
+    font-size: 14px;
+    line-height: 21px;
+    font-weight: 400;
+  }
+
+  .doctorReviewCard__aboutWork {
+    font-size: 14px;
+    line-height: 21px;
+    font-family: 'Poppins';
+  }
+
+  .doctorReviewCard__review {
+    line-height: 21px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    flex: 1;
+  }
+  .doctorReviewCard_image{
+    width: 100px;
+    height: 100px;
+    flex:inherit;
+  }
+}

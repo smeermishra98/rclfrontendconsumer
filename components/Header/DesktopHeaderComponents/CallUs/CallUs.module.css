@@ -1,0 +1,27 @@
+.container {
+  width: auto;
+  height: auto;
+  padding: 5px;
+}
+.content {
+  display: inline-flex;
+  flex-direction: column;
+}
+.text {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #707070;
+}
+.number {
+  font-weight: 600;
+  font-size: 1.6rem;
+  color: #31ccb0;
+}
+@media (max-width:1050px){
+  .container{
+    padding: 0;
+  }
+  .number{
+    font-size: 1.4rem;
+  }
+}

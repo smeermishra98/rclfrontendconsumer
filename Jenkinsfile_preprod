@@ -1,0 +1,64 @@
+pipeline {
+    agent any
+    environment {
+        REPO="redcliffelabs-frontend-preprod"
+        IMAGE_NAME="redcliffelabs-frontend-preprod"
+        IMAGE_TAG="${env.GIT_COMMIT}"
+        CONTEXT_2="gke_prj-rlabs-devops-prod-k8s-01_asia-south1_cluster-5-prod"
+        CLUSTER_5="cluster-5-prod"
+        REPOSITORY_URI="gcr.io/prj-rlabs-devops-prod-k8s-01/redcliffelabs-frontend-preprod"
+        PROJECT="prj-rlabs-devops-prod-k8s-01"
+    }
+
+    stages {
+
+        // REPLACE KEY
+            stage('Replace credentials') {
+              steps{
+                script {
+                  sh 'sed -i -e "s/devf.redcliffelabs.com/preprod.redcliffelabs.com/g" config/Axios.js'
+                  sh 'sed -i -e "s/apidev.redcliffelabs.com/apipreprod.redcliffelabs.com/g" next.config.js'
+                  sh 'sed -i -e "s/a.redcliffelabs.com/preprod.redcliffelabs.com/g" next.config.js'
+                  sh 'sed -i -e "s/devf.redcliffelabs.com/preprod.redcliffelabs.com/g" next.config.js'
+                  sh 'sed -i -e "s/api.redcliffelabs.com/apipreprod.redcliffelabs.com/g" .env.production'
+                  sh 'sed -i -e "s/NEXT_PUBLIC_MOENGAGE_DEBUG=true/NEXT_PUBLIC_MOENGAGE_DEBUG=false/g" .env.production'
+                  sh 'sed -i -e "s/NEXT_PUBLIC_SHOW_PREVIOUS_READINGS=false/NEXT_PUBLIC_SHOW_PREVIOUS_READINGS=true/g" .env.production'
+                  sh 'sed -i -e "s/NEXT_PUBLIC_CLARITY_RANDOM_NUMBER=100/NEXT_PUBLIC_CLARITY_RANDOM_NUMBER=1/g" .env.production'
+                  sh 'sed -i -e "s/cmsdev.redcliffelabs.com/lpcms.redcliffelabs.com/g" next.config.js'
+                  sh 'sed -i -e "s/5e6dae3556d1fafe77e54ffd84f5c4fcab1f01bebbf285444aa7db1d742a7e0e262209196b50ccb5078f9672bc7a955a013f1674c1a37a57148a240454f0fd8507db40024a0d758ed79de903643ffa907a95361284f2fa320e256c2ea2e081135362dc45087a9fefc627b0eaa168bfe2d947271a5af64bd1763942aa1bd26b24/4bbe8742d8d2094e14c25adf5d4c1d42f0fcb559771a704d6d28e3a396c9daeab5d01f78ec65f044a64d30ed75a66a7e89ae20c04fa0be70f7b2cf3cf8b2d354ae33cf6beb1ae2a2d5cf68bea4c43b2637ebb19dffb13e345d90f16c141dc3b829848773dfb79bebfda615da5256196e4acf4c5f3addb2b86210f9744ca626a2/g" next.config.js'
+                  sh 'sed -i -e "s/leaddev.redcliffelabs.com/lead.redcliffelabs.com/g" next.config.js'
+                  sh 'sed -i -e "s/googlemapkey/AIzaSyAmgrEtH_LwLOPMEFRZM3BqK1dDc9aGLEw/g" .env.production'
+                  sh 'sed -i -e "s/googlemapkey/AIzaSyAmgrEtH_LwLOPMEFRZM3BqK1dDc9aGLEw/g" .env.development'
+                }
+              }
+            }
+
+        // Building Docker images
+        stage('Building') {
+            steps {
+                withCredentials([file(credentialsId: 'gcp-secret', variable: 'GC_KEY')]) {
+                    script {
+                        sh 'gcloud auth activate-service-account --key-file=${GC_KEY}'
+                        sh 'gcloud auth configure-docker'
+                        sh 'docker build . -t ${REPOSITORY_URI}:${IMAGE_TAG} -f Dockerfile'
+                        sh "docker push ${REPOSITORY_URI}:${IMAGE_TAG}"
+                    }
+                }
+            }
+        }
+
+        // Deploying
+        stage('Deploy') {
+            steps {
+                withCredentials([file(credentialsId: 'gcp-secret', variable: 'GC_KEY')]) {
+                    script {
+                        sh 'gcloud auth activate-service-account --key-file=${GC_KEY}'
+                        sh 'gcloud container clusters get-credentials ${CLUSTER_5} --region asia-south1 --project ${PROJECT}'
+                        sh 'kubectl --context=${CONTEXT_2} set image deployment/redcliffelabs-frontend-preprod redcliffelabs-frontend-preprod=$REPOSITORY_URI:$IMAGE_TAG -n redcliffelabs-preproduction'
+                        sh 'kubectl --context=${CONTEXT_2} rollout status deployment redcliffelabs-frontend-preprod -n redcliffelabs-preproduction'
+                    }
+                }
+            }
+        }
+    }
+}

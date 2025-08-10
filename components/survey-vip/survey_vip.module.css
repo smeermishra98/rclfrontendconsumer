@@ -1,0 +1,162 @@
+.survey_container {
+  max-width: 650px;
+  margin: auto;
+  max-height: 100vh;
+  height: auto;
+}
+
+.survey_container_top {
+  margin: 24px auto 32px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  width: 100%;
+}
+
+.survey_container_top > h1 {
+  color: #2f3032;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.survey_container_top > p {
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 22.457px;
+  color: #000;
+  text-align: center;
+}
+
+.survey_container_top > p > span {
+  font-weight: 700;
+}
+
+.successMessageContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+  max-width: 700px;
+}
+
+.survey_container_vip {
+  width: max-content;
+
+  background: linear-gradient(226deg, #0e3f6c 0%, #235b8e 101.63%);
+  box-shadow: 0px 2px 20px 0px rgba(18, 68, 114, 0.04);
+  border-radius: 12px;
+  border: 1px solid var(--FFFFFF, #fff);
+
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.survey_container_vip > p {
+  font-size: 11px;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 3.584px;
+  background: var(
+    --ek-aur-gold,
+    linear-gradient(90deg, #e5c58c 0.24%, #ffe9c0 39.14%, #c19c58 99.83%)
+  );
+  background-clip: text;
+  color: transparent;
+}
+
+.survey_container_vip_crown {
+  width: 18.67px;
+  height: 17.75px;
+}
+
+.successMessageContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-top: 23vh;
+  gap: 32px;
+}
+
+.successMessageContainer > p {
+  color: #000;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 36px; /* 150% */
+}
+
+@media screen and (max-width: 600px) {
+  .survey_container_top > h1 {
+    color: #2f3032;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    width: 250px;
+  }
+
+  .survey_container_vip {
+    width: auto;
+    background: linear-gradient(226deg, #0e3f6c 0%, #235b8e 101.63%);
+    box-shadow: 0px 2px 20px 0px rgba(18, 68, 114, 0.04);
+    border-radius: 12px;
+    border: 1px solid var(--FFFFFF, #fff);
+
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .survey_container_vip > img {
+    width: 75px;
+    height: 35px;
+    aspect-ratio: 16/9 !important;
+  }
+  .survey_container_top > p {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22.457px;
+    color: #000;
+    text-align: center;
+    width: 217px;
+  }
+
+  .survey_container_top > p > span {
+    font-weight: 700;
+  }
+  .successMessageContainer{
+    width: 100%;
+    max-width: 217px;
+    gap: 23px;
+    margin: 40% auto;
+  }
+
+
+  .successMessageContainer > p {
+    color: #000;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal; /* 150% */
+  }
+  
+}

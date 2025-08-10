@@ -1,0 +1,469 @@
+.mainDiv {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  /* justify-content: space-around; */
+  background: linear-gradient(166.65deg, #0e3f6c 0%, #1b5081 100%);
+}
+
+.backgroundImageContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 45%;
+  position: relative;
+  /* background-color: #0e3f6c; */
+}
+
+.backgroundBottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* background-color: #0e3f6c; */
+  width: 100%;
+  height: 55%;
+}
+
+.QuestionCardContainer {
+  /* position: absolute; */
+  width: 85%;
+
+  z-index: 1;
+  min-height: 570px;
+  height: 50vh;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+
+}
+
+.QuestionCardContainerCount {
+  /* position: absolute; */
+  width: 90%;
+  display: flex;
+  align-items: center;
+  top: 15px;
+  z-index: 1;
+  justify-content: space-between;
+  margin: 20px 0px;
+}
+
+.QuestionCardContainerCount > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 79%;
+  margin: 0px 10px;
+}
+
+.QuestionCardContainerCount > p {
+  font-style: normal;
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 20px;
+  text-align: right;
+
+  color: #ffffff;
+}
+
+.QuestionCardArrowButton {
+  width: 260%;
+  height: 40px;
+  color: #ffffff;
+  background: #e00646;
+  border-radius: 10px;
+  outline: none;
+  border: none;
+
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.QuestionCardContainerCount > div > progress::-moz-progress-bar {
+  background: white;
+}
+
+.QuestionCardContainerCount > div > progress::-webkit-progress-value {
+  background: white;
+}
+.QuestionCardContainerCount > div > progress {
+  height: 4px;
+  border-radius: 10px;
+  width: 100%;
+  color: white;
+}
+.QuestionCardContainerImage {
+  position: relative;
+  width: 100%;
+  height: 345px;
+}
+
+.QuestionCardContainerQuestion {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+
+  height: 30%;
+  justify-content: space-between;
+}
+
+.QuestionCardContainerQuestion > h3,
+.question__gender > h3,
+.question__age > h3 {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 15px;
+
+  color: #000000;
+  margin: 20px auto;
+
+  width: 90%;
+  min-height: 50px;
+  height: max-content;
+}
+
+.QuestionCardContainerQuestion > div {
+  margin: 10px auto;
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.QuestionCardContainerQuestion > div > button {
+  display: flex;
+  width: 100%;
+  /* background: #e00646; */
+  background-color: #f6f6f6;
+  border-radius: 10px;
+  height: 49px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 20px;
+  outline: none;
+  border: 0.5px solid #707070;
+  cursor: pointer;
+}
+
+.QuestionCardContainerQuestion > div > button > p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  display: flex;
+  align-items: center;
+
+  color: #707070;
+}
+
+.QuestionCardArrowContainer {
+  /* position: absolute; */
+  /* top: 90vh; */
+
+  width: 84%;
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  z-index: 1;
+}
+
+.question__gender--container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  gap: 12px;
+}
+
+.question__gender--box {
+  width: 100%;
+  background-color: #f6f6f6;
+  height: 95px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  justify-content: center;
+
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.question__gender--img {
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background-color: #fff;
+}
+
+.question__gender--box p {
+  text-align: center;
+  color: #2f3032;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 23px;
+  font-family: "Jost";
+  font-style: normal;
+}
+
+.question__age {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 20px;
+}
+
+.question__age > h3 {
+  font-size: 13.2px;
+  min-height: fit-content;
+}
+
+.question__age--container {
+  width: 90%;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  row-gap: 16px;
+  column-gap: 20px;
+}
+
+.question__age--box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 0.5px solid #707070;
+  background: #f6f6f6;
+
+  padding: 16px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.question__age--box p {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #707070;
+}
+
+@media screen and (max-width: 450px) {
+  .QuestionCardContainerCount > p {
+    font-style: normal;
+    font-weight: 600;
+    font-size: 1rem;
+    line-height: 20px;
+    text-align: right;
+
+    color: #ffffff;
+  }
+  .QuestionCardContainerImage {
+    position: relative;
+    width: 100%;
+    height: 61%;
+  }
+  .QuestionCardContainer {
+    width: 85%;
+    min-height: 470px;
+    height: 73vh;
+    z-index: 1;
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  .QuestionCardArrowContainer {
+    margin-top: 30px;
+    height: 40px;
+    width: 84%;
+    display: flex;
+    align-items: center;
+    align-self: center;
+    z-index: 1;
+  }
+
+  .QuestionCardContainerQuestion > h3,
+  .question__gender > h3,
+  .question__age > h3 {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+
+    color: #000000;
+    margin: 0px auto;
+
+    width: 90%;
+    min-height: 80px;
+    height: max-content;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  .QuestionCardContainerQuestion > div {
+    margin: 0px auto;
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .QuestionCardContainerQuestion > div > button {
+    display: flex;
+    width: 100%;
+    /* background: #e00646; */
+    background-color: #f6f6f6;
+    border-radius: 10px;
+    height: 39px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 20px;
+    outline: none;
+    border: 0.5px solid #707070;
+  }
+
+  .QuestionCardContainerQuestion > div > button > p {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    display: flex;
+    align-items: center;
+
+    color: #707070;
+  }
+
+  .question__gender--container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    gap: 12px;
+  }
+
+  .question__gender--box {
+    width: 100%;
+    background-color: #f6f6f6;
+    height: 95px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    justify-content: center;
+
+    border-radius: 10px;
+  }
+
+  .question__gender--img {
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background-color: #fff;
+  }
+
+  .question__gender--box p {
+    text-align: center;
+    color: #2f3032;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 23px;
+    font-family: "Jost";
+    font-style: normal;
+  }
+
+  .question__age {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 20px;
+  }
+
+  .question__age > h3 {
+    font-size: 13.2px;
+    min-height: fit-content;
+  }
+
+  .question__age--container {
+    width: 90%;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 16px;
+    column-gap: 20px;
+  }
+
+  .question__age--box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 0.5px solid #707070;
+    background: #f6f6f6;
+
+    padding: 16px 12px;
+    border-radius: 10px;
+  }
+
+  .question__age--box p {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    color: #707070;
+  }
+}
+
+/* .mainDiv > span {
+  font-size: 1.6rem;
+  color: #707070;
+}
+.mainDiv > p {
+  font-size: 1.8rem;
+  margin: 0 1.5rem;
+}
+.ansBtns {
+  width: 36rem;
+  display: flex;
+  justify-content: space-around;
+}
+.ansBtns > button {
+  width: 15rem;
+  height: 5rem;
+  background: #f6f6f6;
+  border: 1px solid #3c4d4d;
+  border-radius: 5px;
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.ansBtns > button > svg {
+  font-size: 3rem;
+  margin-right: 1rem;
+  cursor: pointer;
+} */

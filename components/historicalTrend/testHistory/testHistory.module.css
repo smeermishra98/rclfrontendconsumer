@@ -1,0 +1,9 @@
+.chartsContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  row-gap: 2.5rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}

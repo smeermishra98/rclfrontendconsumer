@@ -1,0 +1,897 @@
+.aboutUsContainer {
+  max-width: 1250px;
+  margin: auto;
+  width: 100%;
+}
+.aboutUsBanner {
+  /* opacity: 0.8; */
+  border-radius: 20px;
+  background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/7e6a6285-b6c0-4c08-9fd7-9a78c7c10536.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 440px;
+  /* width: 1250px; */
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+  justify-content: center;
+  align-items: center;
+  margin: 40px 0 0 0;
+}
+.aboutUsBanner > h1 {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 32px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+.aboutUsBanner > p {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 35px;
+  color: #ffffff;
+}
+.aboutUsContent {
+  margin-top: 40px;
+  padding: 0 80px;
+}
+.aboutUsContent1 {
+  display: flex;
+  flex-direction: row;
+  column-gap: 60px;
+}
+.aboutUsContent1 .part1 {
+  width: 45%;
+}
+.aboutUsContent1 .part2 {
+  display: flex;
+  flex-direction: column;
+  row-gap: 24px;
+  justify-content: center;
+  width: 50%;
+}
+.aboutUsContent1 .part2 h3 {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 35px;
+  color: #2b2b2b;
+}
+.aboutUsContent1 .part2 p {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  color: #2b2b2b;
+}
+.GlucoseToGenetics {
+  background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/92cd4aa2-6304-4392-9fed-e7faf295fb25.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 543px;
+  /* width: 1250px; */
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 45px;
+  justify-content: space-evenly;
+  padding: 0 80px;
+  margin-top: 40px;
+}
+.GlucoseToGenetics .GlucoseToGeneticsData {
+  display: flex;
+  flex-direction: column;
+  row-gap: 45px;
+  justify-content: center;
+  align-items: center;
+}
+.GlucoseToGenetics h3 {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 32px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+.GlucoseToGenetics p {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 35px;
+  color: #ffffff;
+  text-align: center;
+}
+.GlucoseToGenetics .Div {
+  display: flex;
+  flex-direction: column;
+  row-gap: 18px;
+  align-items: center;
+}
+.GlucoseToGenetics .Image3Div {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.GlucoseToGenetics .ImageDiv {
+  background-color: #ffffff;
+  border-radius: 50px;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.GlucoseToGenetics .Div span {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 35px;
+  text-align: center;
+  color: #ffffff;
+}
+.GlucoseToGenetics .Div p {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  text-align: center;
+  color: #ffffff;
+}
+/* --------------------Our Imapacts------------------------ */
+.OurImpacts {
+  background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/7dfee90c-d9b1-412b-b1ba-396f0fc80009.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 478px;
+  /* width: 1250px; */
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 45px;
+  justify-content: space-evenly;
+  padding: 0 80px;
+}
+
+.OurImpacts h3 {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 32px;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-align: center;
+}
+.OurImpacts p {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 35px;
+  color: #ffffff;
+}
+.OurImpacts .Div {
+  display: flex;
+  flex-direction: column;
+  row-gap: 18px;
+  align-items: center;
+}
+.OurImpacts .Image3Div {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  column-gap: 100px;
+}
+
+.OurImpacts .ImageDiv {
+  background-color: #ffffff;
+  border-radius: 50px;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.OurImpacts .Div span {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 35px;
+  text-align: center;
+  color: #ffffff;
+}
+.OurImpacts .Div p {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  text-align: center;
+  color: #ffffff;
+}
+
+/* -------------------Founder & MD--------------------- */
+
+.FounderDiv {
+  display: flex;
+  flex-direction: row;
+  column-gap: 80px;
+  padding: 66px 80px;
+}
+.FounderDivpart2 {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 36px;
+  justify-content: center;
+}
+.FounderDiv .dataDiv {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+.FounderDivpart2 h2 {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 32px;
+  text-transform: uppercase;
+  color: #2b2b2b;
+}
+.FounderDivpart2 span {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  color: #2b2b2b;
+}
+.FounderDiv .paraDiv {
+  display: flex;
+  flex-direction: column;
+  row-gap: 30px;
+}
+.FounderDivpart2 p {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  color: #2b2b2b;
+}
+
+/* -------------------Our Vision And Mission--------------------- */
+
+.OurVisionMissionDiv {
+  display: flex;
+  flex-direction: row;
+  column-gap: 80px;
+  padding: 66px 80px 66px 80px;
+}
+.OurVisionMissionDivDivpart2 {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 44px;
+  justify-content: center;
+}
+.OurVisionMissionDiv .dataDiv {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+.OurVisionMissionDiv h2 {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 32px;
+  text-transform: uppercase;
+  color: #2b2b2b;
+}
+.OurVisionMissionDiv span {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 32px;
+  color: #2b2b2b;
+}
+/* -------------------Redcliffe Labs Quality Assure-------------------- */
+.LabsQualityAssureDiv {
+  background: #f6f6f6;
+  height: auto;
+  width: 100%;
+  margin-top: 60px;
+  padding: 80px 0;
+}
+.mainDiv {
+  display: flex;
+  flex-direction: column;
+  row-gap: 40px;
+}
+.headingdiv {
+  font-family: "Poppins";
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+.headingdiv h2 {
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 46px;
+  text-transform: uppercase;
+  color: #2f3032;
+}
+.headingdiv p {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 35px;
+  color: #2f3032;
+  width: 90%;
+}
+.cardsMainDiv {
+  display: flex;
+  flex-direction: row;
+  column-gap: 60px;
+  justify-content: space-evenly;
+}
+.LabsQualityAssureCard {
+  width: 403px;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 30px 24px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  font-family: "Poppins";
+  font-style: normal;
+}
+
+.LabsQualityAssureCard h2 {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 35px;
+  text-transform: capitalize;
+  color: #2f3032;
+  width: 70%;
+}
+.LabsQualityAssureCard p {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  color: #2f3032;
+}
+.LabsQualityAssureCardPart1 {
+  width: 100px;
+  min-height: 100px;
+  background: #f6f6f6;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.imageDiv {
+  width: 85px;
+  height: auto;
+}
+
+/* -----------------our Core Values----------------- */
+.OurCoreValuesDiv {
+  display: flex;
+  flex-direction: column;
+  row-gap: 40px;
+  padding: 66px 80px;
+}
+.Qdiv h2 {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 32px;
+  text-align: center;
+  text-transform: uppercase;
+  color: #2b2b2b;
+}
+.CoreValues {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.CoreValuesCard {
+  border: 1px solid #a7a7a7;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  row-gap: 45px;
+  width: 200px;
+  height: 268px;
+}
+.CoreValuesCardPart1 {
+  width: 80px;
+  height: auto;
+}
+.CoreValuesCardPart2 span {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 32px;
+  text-align: center;
+  text-transform: uppercase;
+  color: #2b2b2b;
+}
+
+@media (max-width: 601px) {
+  .aboutUsBanner {
+    height: 250px;
+  }
+  .aboutUsBanner h1 {
+    font-size: 36px;
+  }
+  .aboutUsBanner p {
+    font-size: 20px;
+  }
+
+  .aboutUsContent {
+    padding: 0 40px;
+  }
+
+  /* --------------------Our Imapacts------------------------ */
+  .OurImpacts {
+    padding: 0 40px;
+    height: auto;
+  }
+  .OurImpacts h3 {
+    font-size: 26px;
+    line-height: 32px;
+  }
+  .OurImpacts .Image3Div {
+    column-gap: 20px;
+  }
+  .OurImpacts .Div span {
+    font-size: 20px;
+  }
+  .OurImpacts .Div p {
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .GlucoseToGenetics {
+    padding: 0 40px;
+  }
+  .GlucoseToGenetics h3 {
+    font-size: 26px;
+  }
+  .GlucoseToGenetics p {
+    font-size: 20px;
+  }
+  .GlucoseToGenetics .Div span {
+    line-height: 25px;
+    font-size: 20px;
+  }
+
+  /* -------------------Founder & MD--------------------- */
+  .FounderDiv {
+    column-gap: 30px;
+    padding: 66px 16px;
+  }
+  .FounderDivpart2 h2 {
+    font-size: 20px;
+  }
+  .FounderDivpart2 span {
+    font-size: 16px;
+  }
+  .FounderDiv .dataDiv {
+    row-gap: 0;
+  }
+  .FounderDivpart2 {
+    row-gap: 10px;
+  }
+  .FounderDiv .paraDiv {
+    row-gap: 15px;
+  }
+  .FounderDivpart2 p {
+    font-size: 14px;
+    line-height: 22px;
+  }
+  /* -------------------Our Vision And Mission--------------------- */
+
+  .OurVisionMissionDiv {
+    padding: 40px;
+    column-gap: 30px;
+  }
+  .OurVisionMissionDivDivpart2 {
+    row-gap: 20px;
+  }
+  .OurVisionMissionDiv h2 {
+    font-size: 20px;
+  }
+  .OurVisionMissionDiv span {
+    font-size: 16px;
+    line-height: 25px;
+  }
+
+  /* -------------------Redcliffe Labs Quality Assure-------------------- */
+  .LabsQualityAssureDiv {
+    margin-top: 0;
+    padding: 24px;
+  }
+  .mainDiv {
+    row-gap: 20px;
+  }
+  .headingdiv {
+    row-gap: 10px;
+  }
+  .headingdiv h2 {
+    font-size: 16px;
+    line-height: 23px;
+  }
+  .headingdiv p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .cardsMainDiv {
+    flex-direction: row;
+    column-gap: 20px;
+  }
+  .LabsQualityAssureCard {
+    border-radius: 5px;
+    padding: 24px;
+    row-gap: 10px;
+    height: auto;
+    width: 400px;
+  }
+
+  .LabsQualityAssureCard h2 {
+    font-size: 14px;
+    line-height: 20px;
+    width: 100%;
+  }
+  .LabsQualityAssureCard p {
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  /* -----------------our Core Values----------------- */
+  .OurCoreValuesDiv {
+    display: flex;
+    flex-direction: column;
+    row-gap: 40px;
+    padding: 0 40px 40px;
+  }
+  .CoreValues {
+    justify-content: space-evenly;
+    row-gap: 20px;
+  }
+  .CoreValuesCard {
+    height: 200px;
+    width: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  /* --------------------banners------------------------ */
+  .aboutUsBanner {
+    background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/9a85dfe7-1676-4a42-922e-ca1f76738c9e.png");
+    height: 160px;
+    margin-top: 20px;
+    row-gap: 4px;
+    border-radius: 10px;
+  }
+  .aboutUsBanner h1 {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 23px;
+    text-transform: uppercase;
+    color: #ffffff;
+  }
+  .aboutUsBanner p {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    color: #ffffff;
+  }
+  /* --------------------content1------------------------ */
+  .aboutUsContent1 {
+    display: flex;
+    flex-direction: column;
+  }
+  .aboutUsContent1 .part1 {
+    width: 100%;
+  }
+  .aboutUsContent1 .part2 {
+    width: 100%;
+    row-gap: 16px;
+  }
+  .aboutUsContent {
+    padding: 0;
+  }
+  .aboutUsContent1 .part2 h3 {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 23px;
+  }
+  .aboutUsContent1 .part2 p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+  }
+  /* --------------------glucose to genetics------------------------ */
+  .GlucoseToGenetics {
+    background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/064733ed-18ee-4878-8cff-927c1b657251.png");
+    height: 760px;
+    padding: 30px 16px;
+    margin-top: 40px;
+    justify-content: center;
+    border-radius: 10px;
+  }
+  .GlucoseToGenetics h3 {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 32px;
+  }
+  .GlucoseToGenetics p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    text-align: left;
+  }
+  .GlucoseToGenetics .Div span {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 23px;
+  }
+  .GlucoseToGenetics .GlucoseToGeneticsData {
+    row-gap: 10px;
+    align-items: initial;
+  }
+  .GlucoseToGenetics .Image3Div {
+    flex-direction: column;
+    row-gap: 20px;
+    justify-content: unset;
+  }
+  .GlucoseToGenetics .ImageDiv {
+    width: 80px;
+    height: 80px;
+  }
+  /* --------------------FoundersDiv------------------------ */
+  .FounderDiv {
+    flex-direction: column;
+    row-gap: 45px;
+    padding: 40px 0;
+  }
+  .FounderDivpart2 {
+    width: 100%;
+    row-gap: 16px;
+  }
+  .FounderDivpart2 h2 {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 32px;
+  }
+  .FounderDivpart2 span {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 32px;
+  }
+  .FounderDiv .paraDiv {
+    row-gap: 20px;
+  }
+  .FounderDivpart2 p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+  }
+  /* --------------------Our Imapacts------------------------ */
+  .OurImpacts {
+    background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/0e6afd65-633c-426d-bbeb-122c1cf6d08a.png");
+    /* height: 806px; */
+    height: auto;
+    row-gap: 30px;
+    justify-content: initial;
+    padding: 30px 16px;
+    border-radius: 10px;
+  }
+
+  .OurImpacts h3 {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 32px;
+  }
+  .OurImpacts .Div {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    align-items: center;
+  }
+  .OurImpacts .Image3Div {
+    flex-direction: column;
+    justify-content: space-around;
+    row-gap: 30px;
+  }
+
+  .OurImpacts .ImageDiv {
+    width: 80px;
+    height: 80px;
+  }
+  .OurImpacts .Div span {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 32px;
+  }
+  .OurImpacts .Div p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+  }
+  /* -------------------Our Vision And Mission--------------------- */
+
+  .OurVisionMissionDiv {
+    flex-direction: column;
+    row-gap: 45px;
+    padding: 40px 0;
+  }
+  .OurVisionMissionDivDivpart2 {
+    width: 100%;
+    row-gap: 16px;
+  }
+  .OurVisionMissionDiv .dataDiv {
+    display: flex;
+    flex-direction: column;
+    row-gap: 16px;
+  }
+  .OurVisionMissionDiv h2 {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 32px;
+  }
+  .OurVisionMissionDiv span {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 23px;
+  }
+
+  /* -------------------Redcliffe Labs Quality Assure-------------------- */
+  .LabsQualityAssureDiv {
+    margin-top: 0;
+    padding: 24px 0;
+  }
+  .mainDiv {
+    row-gap: 20px;
+  }
+  .headingdiv {
+    row-gap: 10px;
+  }
+  .headingdiv h2 {
+    font-size: 16px;
+    line-height: 23px;
+  }
+  .headingdiv p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .cardsMainDiv {
+    display: flex;
+    flex-direction: column;
+    row-gap: 24px;
+  }
+  .LabsQualityAssureCard {
+    height: auto;
+    width: 100%;
+    border-radius: 5px;
+    padding: 24px;
+    row-gap: 10px;
+  }
+
+  .LabsQualityAssureCard h2 {
+    font-size: 16px;
+    line-height: 23px;
+    width: 100%;
+  }
+  .LabsQualityAssureCard p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .LabsQualityAssureCardPart1 {
+    width: 80px;
+    min-height: 80px;
+  }
+  .imageDiv {
+    width: 60px;
+    height: auto;
+  }
+
+  /* -----------------our Core Values----------------- */
+  .OurCoreValuesDiv {
+    row-gap: 30px;
+    padding: 40px 0;
+  }
+  .Qdiv h2 {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 32px;
+    text-align: initial;
+  }
+  .CoreValues {
+    justify-content: space-around;
+    row-gap: 20px;
+    column-gap: 20px;
+  }
+  .CoreValuesCard {
+    row-gap: 20px;
+    width: 143px;
+    height: 158px;
+    border-radius: 10px;
+  }
+  .CoreValuesCardPart1 {
+    width: 60px;
+  }
+  .CoreValuesCardPart2 span {
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 24px;
+  }
+  .aboutUsContainer {
+    width: 90%;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1100px) {
+  .aboutUsBanner {
+    margin: 40px 16px 0px 16px;
+  }
+  .headingdiv {
+    padding: 0px 16px;
+  }
+
+  .cardsMainDiv {
+    column-gap: 40px;
+    padding: 16px;
+  }
+  .OurCoreValuesDiv {
+    display: flex;
+    flex-direction: column;
+    row-gap: 40px;
+    padding: 66px 16px;
+  }
+  .CoreValues {
+    flex-wrap: nowrap;
+    column-gap: 20px;
+  }
+  .GlucoseToGenetics {
+    margin: 40px 16px;
+    width: auto;
+  }
+
+  .OurImpacts {
+    width: auto;
+    margin: 16px;
+  }
+  .OurImpacts .Image3Div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    column-gap: 40px;
+  }
+  .FounderDiv {
+    column-gap: 60px;
+  }
+}

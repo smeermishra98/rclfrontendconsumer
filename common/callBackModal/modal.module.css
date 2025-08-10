@@ -1,0 +1,246 @@
+
+
+.drowerDiv {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    row-gap: 2rem;
+    background-color: #ffffff;
+  }
+  .drowerDiv h1 {
+    color: #0e3f6c;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: initial;
+    letter-spacing: 0;
+    text-transform: capitalize;
+    font-size: 2.5rem;
+    font-weight: 500;
+    opacity: 1;
+    margin-top: -10px;
+  }
+  
+  .drowerDiv ::placeholder {
+    /* Chrome, Firefox, Opera, Safari 10.1+ */
+    color: black;
+  }
+  
+  .drowerDiv input {
+    width: 280px;
+    height: 44px;
+    background: #f6f6f6 0% 0% no-repeat padding-box;
+    border-radius: 10px;
+    border: none;
+    margin: 1rem;
+    padding: 1rem;
+  }
+  
+  .drowerDiv button {
+    background: #e00646 0% 0% no-repeat padding-box;
+    border-radius: 10px;
+    width: 280px;
+    height: 44px;
+    opacity: 1;
+    border: none;
+    margin: 1rem;
+    text-align: center;
+    font: normal normal medium 16px/23px Jost;
+    letter-spacing: 0px;
+    color: #ffffff;
+    text-transform: capitalize;
+    font-size: 1.8rem;
+  }
+  
+  .formError {
+    color: red;
+    font-size: 1.2rem;
+    margin: 1rem;
+  }
+  .cityList {
+    background: #fff 0 0 no-repeat padding-box;
+    color: #666;
+    cursor: pointer;
+    font-family: Jost;
+    font-size: 16px;
+    height: 50px;
+    height: auto;
+    opacity: 1;
+    padding: 0px;
+    width: 93.5%;
+    margin: auto;
+    margin-top: -5px;
+    /* border-radius: 5px; */
+  }
+  .displayNone {
+    display: none;
+  }
+  .cityListVal {
+    border: 1px solid gainsboro;
+    padding: 1rem;
+    text-align: start;
+    border-radius: 5px;
+  }
+  .cityListVal:hover {
+    background: #f1eeee;
+  }
+  
+  .crossIcon {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+  
+  .successMsgDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  @media (max-width: 780px) and (min-width: 480px) {
+    .container {
+      width: 100%;
+    }
+    .cardpart2 h3 {
+      font-size: 1.5rem;
+    }
+    .cardpart2 p {
+      font-size: 1.5rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .container {
+      margin: 1rem;
+    }
+    .headingDiv {
+      padding-bottom: 20px;
+    }
+    .contentDiv {
+      display: flex;
+      flex-direction: column;
+      row-gap: 3rem;
+    }
+    .cardDiv {
+      width: 100%;
+      height: auto;
+      display: flex;
+      justify-content: space-between;
+      padding: 0 0 0 1rem;
+    }
+    .cardpart1 {
+      width: 46%;
+      padding: 0;
+    }
+    .cardpart2 {
+      width: 46%;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      margin-top: 2rem;
+    }
+    .cardpart2 h3 {
+      font-size: 1.7rem;
+    }
+    .cardpart2 p {
+      font-size: 1.5rem;
+      font-weight: 400;
+      text-align: start;
+    }
+    .btndiv {
+      display: flex;
+      flex-direction: column-reverse;
+      row-gap: 2rem;
+    }
+    .btn1 button {
+      width: 100%;
+      border-radius: 5px;
+      justify-content: center;
+      column-gap: 0;
+      border: 2px solid #d6d6d6;
+      cursor: pointer;
+      background: #fff;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .btn3 button {
+      width: 100%;
+      border-radius: 5px;
+      justify-content: center;
+      column-gap: 1;
+      border: 2px solid #d6d6d6;
+    }
+    .arrowdiv1 {
+      background: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 30px;
+      padding: 0;
+    }
+    .arrowdiv1 svg {
+      font-size: 4rem;
+    }
+    .btn2 button {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      background: transparent
+        linear-gradient(264deg, #659ac9 0%, #386b99 51%, #0e3f6c 100%) 0% 0%
+        no-repeat padding-box;
+      border-radius: 4px;
+      opacity: 1;
+      cursor: pointer;
+      padding: 0px;
+      font-size: 16px;
+      font-weight: 500;
+    }
+    .arrowdiv2 {
+      display: none;
+    }
+    .cityList {
+      width: 230px;
+    }
+    .drowerDiv h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0;
+      margin-left: 2px;
+    }
+    .cardDiv:hover {
+      transition: all 0.3s ease;
+      background-color: #ffffff;
+    }
+  }
+  
+  
+  .formContainer > h3{
+    font-size: 2rem;
+    padding: 1rem;
+  }
+  @media (max-width: 480px) {
+    .drowerDiv {
+      display: flex;
+      justify-content: center;
+    }
+  
+   
+  
+    .drowerDiv h1 {
+      font-size: 18px;
+    }
+    .drowerDiv input {
+      width: 230px;
+      height: 35px;
+    }
+  
+    .drowerDiv button {
+      width: 230px;
+      height: 35px;
+    }
+    .drowerDiv ::placeholder {
+      /* Chrome, Firefox, Opera, Safari 10.1+ */
+      font-size: 14px;
+    }
+  }

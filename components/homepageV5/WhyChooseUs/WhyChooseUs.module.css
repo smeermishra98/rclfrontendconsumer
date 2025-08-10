@@ -1,0 +1,199 @@
+.whyChooseUs_Container {
+  background: linear-gradient(267.39deg, #ffffff -26.71%, #dbf5f9 94.46%);
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
+
+.cardpart2SVG {
+  font-size: 48px;
+}
+
+.contentDiv {
+  display: flex;
+  max-width: 817px;
+  flex-wrap: wrap;
+  margin: 0 auto;
+  align-items: center;
+  justify-content: flex-start;
+  row-gap: 40px;
+  column-gap: 100px;
+  margin-top: 40px;
+  width: auto;
+}
+
+.headingDiv > h2 {
+  text-align: center;
+}
+
+.cardDiv {
+  text-align: center;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  row-gap: 2rem;
+  column-gap: 10px;
+}
+
+.cardDiv:hover {
+  transition: all 0.3s ease;
+}
+
+.cardpart1 {
+  height: 40%;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.cardpart2 {
+  height: 40%;
+  font-size: 16px;
+  font-weight: 500;
+  color: #2e2e2e;
+  width: 136px;
+  text-align: left;
+}
+
+.hpParentContainer {
+  max-width: 100%;
+  margin: auto;
+  width: 100%;
+  padding: 36px 0px;
+}
+
+.hpHeading {
+  text-align: center;
+  font-weight: 600;
+  line-height: 36px;
+  color: #0e3f6c;
+  font-size: 24px;
+}
+
+@media screen and (min-width: 601px) and (max-width: 1100px) {
+  .whyChooseUs_Container__inDrawer {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+
+  .contentDiv {
+    column-gap: 40px;
+    justify-content: center;
+  }
+
+  .contentDiv__inDrawer {
+    column-gap: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .cardpart2SVG {
+    font-size: 30px;
+    margin-left: 10px;
+  }
+
+  .whyChooseUs_Container {
+    background: linear-gradient(223.23deg, #ffffff -39.74%, #dbf5f9 94.44%);
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .hpParentContainer {
+    max-width: 1250px;
+    margin: auto;
+    width: 100%;
+    padding: 0px;
+  }
+
+  .mainContainer {
+    padding: 24px 16px;
+  }
+
+  .contentDiv {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+    column-gap: 14px;
+    padding-bottom: 8px;
+    width: 100%;
+    margin-top: 16px;
+    row-gap: 17px;
+  }
+
+  .headingDiv > h2 {
+    font-size: 16px;
+    font-weight: 600;
+    font-family: "Poppins";
+    line-height: 24px;
+    color: #235b8e;
+    text-align: left;
+  }
+  .cardDiv {
+    width: 47%;
+    height: max-content;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    column-gap: 12px;
+  }
+
+  .cardDiv > svg {
+    min-width: 37px;
+    height: 37px;
+  }
+
+  .cardpart1 {
+    width: auto;
+    height: auto;
+    margin: 0 1rem;
+  }
+
+  .cardpart1 span {
+    margin: 2.2rem 1.5rem 2.2rem 1rem;
+  }
+
+  .cardpart2 {
+    width: 72%;
+    height: auto;
+    font-size: 12px;
+    font-weight: 500;
+    color: #2e2e2e;
+    text-align: left;
+  }
+
+  @media (max-width: 375px) {
+    .cardpart2 {
+      font-size: 12px;
+    }
+  }
+
+  @media (max-width: 345px) {
+    .cardDiv {
+      height: 70px;
+    }
+
+    .cardpart1 {
+      padding: 2rem 0.6rem;
+    }
+
+    .cardpart2 {
+      font-size: 12px;
+    }
+  }
+
+  @media (max-width: 319px) {
+    .cardDiv {
+      height: 70px;
+    }
+
+    .cardpart1 {
+      padding: 2rem 0.7rem;
+    }
+
+    .cardpart2 {
+      font-size: 12px;
+    }
+  }
+}

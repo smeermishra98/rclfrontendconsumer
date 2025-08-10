@@ -1,0 +1,373 @@
+@keyframes highlight {
+  from {
+    background-position: -70px 0%;
+  }
+
+  to {
+    background-position: calc(100% + 70px) 0%;
+  }
+}
+
+.bill__summary__container {
+  width: 100%;
+  margin: 0px auto 25px auto;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 14px 21px 18px 21px;
+  border-radius: 5px;
+}
+
+.bill__summary__container>h2 {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 2.1rem;
+  line-height: 3rem;
+  color: #2e2e2e;
+  /* padding: 0 18px; */
+}
+
+.bill__summary__container>p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 2.2rem;
+  color: #707070;
+  /* padding: 0 18px; */
+}
+
+.bill__summary__items__wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.bill__summary__mono__item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #e1ebed;
+}
+
+.bill__summary__mono__item:first-child>.bill__summary__mono__item__title {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 22px;
+
+  color: #2e2e2e;
+}
+
+.bill__summary__mono__item>.bill__summary__mono__item__title {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22px;
+
+  color: #2b2b2b;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.bill__summary__mono__item__subtitle {
+  font-weight: 500;
+  color: #31ccb0;
+  margin-top: 0;
+  font-size: 14px;
+}
+
+.bill__summary__mono__item__subtitle>em {
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Bebas Neue";
+  font-style: normal;
+}
+
+.bill__summary__item__price {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 5px;
+  /* padding: 0 0 11px 0; */
+}
+
+.bill__summary__item__price>span {
+  font-family: "Bebas Neue";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 21px;
+  color: #2e2e2e;
+}
+
+.bill__summary__item__price__strike_through {
+  text-decoration: line-through !important;
+  color: #a2a2a2 !important;
+  font-weight: 400 !important;
+  font-size: 14px;
+}
+
+.bill__summary__item__price>h5 {
+  font-family: "Bebas Neue";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 21px;
+
+  color: #2e2e2e;
+}
+
+.bill__summary__item__price>p {
+  font-family: "Bebas Neue";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+
+  color: #31ccb0;
+}
+
+.bill__summary__final__amount {
+  height: 48px;
+  width: calc(100% + 42px);
+  position: relative;
+  left: -21px;
+  top: -1px;
+  background: #e6f3ff;
+  padding: 10px 21px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #2e2e2e;
+}
+
+.bill__summary__final__amount>p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  /* line-height: 100%; */
+
+  color: #2e2e2e;
+}
+
+.bill__summary__final__amount>span {
+  font-family: "Bebas Neue";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 23px;
+
+  color: #2e2e2e;
+}
+
+.cardSubFooterHighlight {
+  background-image: linear-gradient(45deg,
+      transparent,
+      transparent 55%,
+      rgba(255, 255, 255, 0) 0,
+      rgba(255, 255, 255, 1) 70%,
+      rgba(255, 255, 255, 0) 0,
+      transparent);
+  animation: highlight 1.75s linear infinite;
+  background-size: 70px;
+  background-repeat: no-repeat;
+}
+
+.bill__summary__container>span {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.4rem;
+  line-height: 2.2rem;
+
+  color: #a2a2a2;
+  margin: 18px 0 0 0;
+}
+
+@media screen and (max-width: 768px) {
+  .bill__summary__container {
+    width: calc(90% + 4px);
+    margin: 0 auto 20px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    /* padding: 20px 0 15px 0px; */
+    padding: 20px 18px 15px 18px;
+    border-radius: 10px;
+    border: 2px solid #f6f6f6;
+  }
+
+  .bill__summary__container>h2 {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 23px;
+    color: #2e2e2e;
+    /* padding: 0 18px; */
+  }
+
+  .bill__summary__container>p {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 17px;
+    color: #707070;
+    /* padding: 0 18px; */
+  }
+
+  .bill__summary__items__wrapper {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .bill__summary__mono__item {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #e1ebed;
+  }
+
+  .bill__summary__mono__item:first-child>.bill__summary__mono__item__title {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 17px;
+
+    color: #2e2e2e;
+  }
+
+  .bill__summary__mono__item>.bill__summary__mono__item__title {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 17px;
+
+    color: #2b2b2b;
+  }
+
+  .bill__summary__mono__item__subtitle {
+    font-weight: 500;
+    color: #31ccb0;
+    margin-top: 2px;
+    font-size: 12px;
+  }
+
+  .bill__summary__mono__item__subtitle>em {
+    font-size: 14px;
+    font-weight: 400;
+    font-family: "Bebas Neue";
+    font-style: normal;
+  }
+
+  .bill__summary__item__price {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 5px;
+    /* padding: 0 0 11px 0; */
+  }
+
+  .bill__summary__item__price>span {
+    font-family: "Bebas Neue";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 16px;
+    color: #2e2e2e;
+  }
+
+  .bill__summary__item__price__strike_through {
+    font-size: 14px !important;
+  }
+
+  .bill__summary__item__price>h5 {
+    font-family: "Bebas Neue";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 18px;
+
+    color: #2e2e2e;
+  }
+
+  .bill__summary__item__price>p {
+    font-family: 'Bebas Neue';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 16px;
+
+    color: #31ccb0;
+  }
+
+  .bill__summary__final__amount {
+    height: 40px;
+    width: calc(100% + 36px);
+    position: relative;
+    left: -18px;
+    top: -1px;
+    background: #e6f3ff;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #2e2e2e;
+  }
+
+  .bill__summary__final__amount>p {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 20px;
+
+    color: #2e2e2e;
+  }
+
+  .bill__summary__final__amount>span {
+    font-family: "Bebas Neue";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+
+    color: #2e2e2e;
+  }
+
+  .cardSubFooterHighlight {
+    background-image: linear-gradient(45deg,
+        transparent,
+        transparent 55%,
+        rgba(255, 255, 255, 0) 0,
+        rgba(255, 255, 255, 1) 70%,
+        rgba(255, 255, 255, 0) 0,
+        transparent);
+    animation: highlight 1.75s linear infinite;
+    background-size: 70px;
+    background-repeat: no-repeat;
+  }
+
+  .bill__summary__container>span {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 10px;
+    line-height: 14px;
+
+    color: #a2a2a2;
+    margin: 12px 0 0 0;
+  }
+
+  /* .bill__summary__container>ul>li::marker {
+    margin-top: 2px;
+  } */
+}

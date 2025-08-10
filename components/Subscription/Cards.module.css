@@ -1,0 +1,156 @@
+.cardbody {
+    width: 28rem;
+    min-height: 43rem;
+    background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    box-shadow: 5px 5px 10px #00000029;
+    border: 1px solid #D6D6D6;
+    border-radius: 6px;
+    opacity: 1;
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 45rem;
+    margin: 3rem auto;
+}
+
+.topBadge {
+    background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    box-shadow: 5px 5px 10px #00000029;
+     
+    border-radius: 6px;
+    opacity: 1;
+    background: #FF9100 0% 0% no-repeat padding-box;
+    border-radius: 16px;
+    opacity: 1;
+    position: absolute;
+    width: 45%;
+    top: -2rem;
+    height: 3.4rem;
+    left: 50%;
+    display: flex;
+    transform: translateX(-50%);
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    color: #fff;
+}
+
+.MainCard {
+    width: 82%;
+    margin: auto;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.cardName {
+    
+    font-size: 1.6rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+}
+
+.benefit {
+    background: #31CCB0 0% 0% no-repeat padding-box;
+    border-radius: 2px;
+    opacity: 1;
+    border: 1px solid;
+    width: 85%;
+    font-size: 1.2rem;
+    text-align: center;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    border-radius: 5px;
+}
+
+
+.cardTopInfoSection{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+   
+    min-height: 20rem;
+     
+}
+
+.cardBottomInfo{
+    flex: 1;
+    margin: 1rem 0;
+}
+
+.premiumBenefit{
+     
+    border-radius: 2px;
+    opacity: 1;
+    
+    width: 85%;
+    font-size: 1.2rem;
+    text-align: center;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    border-radius: 5px;
+    background: #659AC9;
+}
+
+.expand{
+
+    
+    height: 55rem;
+}
+
+@media(max-width:1200px){
+    .cardbody {
+        width: 26rem;
+        
+        background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+        background: #FFFFFF 0% 0% no-repeat padding-box;
+        box-shadow: 5px 5px 10px #00000029;
+        border: 1px solid #D6D6D6;
+        border-radius: 6px;
+        opacity: 1;
+        position: relative;
+        display: flex;
+        align-items: center;
+        height: 46rem;
+        margin: 3rem auto;
+    }
+    .expand{
+
+    
+        height: 55rem;
+    }
+}
+
+@media(max-width:780px){
+    .cardbody {
+        width: 30rem;
+        min-height: 48rem;
+        
+    }
+
+    .cardName {
+    
+        font-size: 2rem;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+    }
+    .MainCard {
+        width: 90%;
+        margin: auto;
+        height: 80%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+}

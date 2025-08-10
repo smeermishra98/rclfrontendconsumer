@@ -1,0 +1,45 @@
+.searchContainerMobile {
+  display: flex;
+  align-items: center;
+  position: relative;
+  justify-content: flex-start;
+  height: 40px;
+  background: #f6f6f6 0% 0% no-repeat padding-box;
+  /* border: 1px solid #ccc; */
+  border-radius: 10px;
+  opacity: 1;
+  cursor: pointer;
+  padding: 1rem;
+}
+.searchIcon {
+  font-size: 2.5rem !important;
+  margin-left: 4px !important;
+  fill: black !important;
+}
+.searchTxt{
+  margin-left: 1.2rem;
+  color: #a7a7a7;
+  font-size: 16px;
+  line-height: 20px;
+}
+.searchCarouselContainer {
+  display: block;
+  overflow: hidden;
+  text-align: left;
+  height: 20px;
+  color: #a7a7a7;
+  margin-left: 0.6rem;
+}
+.searchCarousel {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.searchCarouselRotate {
+  transition: all 0.8s ease-in-out;
+  transform: translateY(-100%);
+}
+.searchCarouselTxt{
+  font-size: 16px;
+  line-height: 20px;
+}

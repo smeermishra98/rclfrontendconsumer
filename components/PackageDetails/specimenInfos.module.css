@@ -1,0 +1,65 @@
+.specimenInfo {
+  margin: 0 15px 30px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px 16px;
+  background: #f5f5f5;
+  border-radius: 10px;
+  flex-direction: column;
+}
+
+.specimenInfo__heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #000000;
+  margin-bottom: 10px;
+  column-gap: 2rem;
+}
+
+.specimenInfo__description {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #2b2b2b;
+}
+
+.specimenInfo__description ol,
+.specimenInfo__description ul {
+  padding-left: 16px;
+  line-height: 1.5;
+}
+
+.show_more_btn {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #2b2b2b;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+@media screen and (min-width: 480px) {
+  .specimenInfo {
+    margin: 0 25px 30px 25px;
+    padding: 20px 24px;
+  }
+
+  .specimenInfo__heading {
+    font-size: 20px;
+  }
+
+  .specimenInfo__description {
+    font-size: 18px;
+    line-height: inherit;
+  }
+
+  .specimenInfo__description ol,
+  .specimenInfo__description ul {
+    padding-left: 20px;
+  }
+}

@@ -1,0 +1,12 @@
+.mobileOnly {
+  display: block;
+  position: fixed;
+  width: 100vw;
+  top: 0;
+}
+
+@media screen and (min-width:601px) {
+  .mobileOnly {
+    display: none;
+  }
+}

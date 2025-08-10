@@ -1,0 +1,58 @@
+@keyframes slideInBottom {
+  from {
+    transform: translate3d(0, 100%, 0);
+    visibility: visible;
+  }
+
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.slideInBottom {
+  animation-name: slideInBottom;
+  animation-duration: 0.25s;
+}
+
+@keyframes slideOutBottom {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    visibility: hidden;
+    transform: translate3d(0, 100%, 0);
+  }
+}
+
+.slideOutBottom {
+  animation-name: slideOutBottom;
+  animation-duration: 0.25s;
+}
+
+.container {
+  width: 100%;
+  position: fixed;
+  top: 12.5rem;
+  left: 0;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  z-index: 1001;
+  height: calc(100vh - 12rem);
+  will-change: auto;
+  overflow-y: scroll;
+}
+.mainContent {
+  width: 91rem;
+  margin: auto;
+}
+
+@media screen and (max-width: 480px) {
+  .container {
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+  }
+  .mainContent {
+    width: 90vw;
+  }
+}

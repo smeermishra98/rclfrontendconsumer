@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="581.682" height="702.9" viewBox="0 0 581.682 702.9">
+  <defs>
+    <radialGradient id="radial-gradient" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="Ellipse_524" x="0" y="0" width="581.682" height="702.9" filterUnits="userSpaceOnUse">
+      <feOffset dx="20" dy="20" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="25" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g transform="matrix(1, 0, 0, 1, 0, 0)" filter="url(#Ellipse_524)">
+    <ellipse id="Ellipse_524-2" data-name="Ellipse 524" cx="211.112" cy="272.807" rx="211.112" ry="272.807" transform="matrix(1, -0.02, 0.02, 1, 55, 62.37)" opacity="0.39" fill="url(#radial-gradient)"/>
+  </g>
+</svg>

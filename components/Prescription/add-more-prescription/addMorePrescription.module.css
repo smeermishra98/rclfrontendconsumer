@@ -1,0 +1,224 @@
+.addMorePrescription {
+  display: flex;
+  flex-direction: column;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.addMorePrescription__heading {
+  font-weight: 500;
+  font-size: 16px;
+  text-align: center;
+  color: #2b2b2b;
+  margin-bottom: 24px;
+}
+
+.addMorePrescription__yourPres {
+  /* border: 1px dashed #707070; */
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.addMorePrescription__subHeading {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  color: #2b2b2b;
+  margin-bottom: 24px;
+  user-select: none;
+}
+
+.addMorePrescription__files {
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  align-items: center;
+  row-gap: 2.5rem;
+}
+
+.addMorePrescription__file {
+  /* width: 65px;
+  height: 65px; */
+  position: relative;
+}
+
+.addMorePrescription__crossIcon {
+  position: absolute;
+  z-index: 1;
+  right: -8px;
+  top: -8px;
+  font-size: 18px;
+}
+
+.addMorePrescription__filePreview {
+  /* width: max-content; */
+  min-width: 80px;
+  height: 11rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  overflow-y: scroll;
+}
+
+.addMorePrescription_mono__file__wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1.2rem;
+  row-gap: 20px;
+  height: 100%;
+  width: max-content;
+}
+
+.addMorePrescription__file__mono {
+  width: 425px;
+  height: 425px;
+  position: relative;
+  background-color: #fff;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #d9d9d9;
+  background-color: #f5f5f5;
+}
+
+.addMorePrescription__file__mono > img {
+  height: 100% !important;
+}
+
+.addMorePrescription__addNewFile {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+  width: 425px;
+  height: 425px;
+  border: 1px dashed #0e3f6c;
+  background: #f5f5f5;
+  border-radius: 10px;
+}
+
+.addMorePrescription__addNewFile_text {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 17px;
+  row-gap: 1rem;
+
+  /* position: relative; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(225.9deg, #0e3f6c 0%, #235b8e 101.63%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.addMorePrescription__addNewFile_text > input {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0;
+}
+
+.addMorePrescription__continueBtn {
+  background: #0e3f6c;
+  border-radius: 15px;
+  font-weight: 500;
+  font-size: 16px;
+  color: #ffffff;
+  padding: 10px;
+  width: 91%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  left: 5%;
+  right: 5%;
+  bottom: 5%;
+  user-select: none;
+  z-index: 2;
+  height: 44px;
+  cursor: pointer;
+}
+
+.carousel__container {
+  width: 95%;
+  margin: 0 auto;
+}
+
+.carousal__mono__slide {
+  position: relative;
+  max-height: 68vh;
+}
+
+.carousal__mono__slide > img {
+  position: static !important;
+  height: 100% !important;
+  width: 100% !important;
+  object-position: center !important;
+  object-fit: contain !important;
+  max-height: 75vh !important;
+  /* margin: 1rem !important; */
+}
+
+/* Screen Above 720px */
+
+@media (min-width: 720px) {
+  .addMorePrescription__heading {
+    font-weight: 600;
+    font-size: 24px;
+  }
+
+  .addMorePrescription__continueBtn {
+    max-width: 640px;
+    font-size: 18px;
+    line-height: 26px;
+    height: 48px;
+    position: unset;
+    margin: 20px auto;
+  }
+
+  .addMorePrescription__subHeading {
+    font-size: 24px;
+  }
+
+  .addMorePrescription__addNewFile_text {
+    row-gap: 2rem;
+    font-size: 24px;
+    line-height: 26px;
+  }
+
+  .addMorePrescription_mono__file__wrapper {
+    gap: 40px;
+  }
+
+  .addMorePrescription__crossIcon {
+    cursor: pointer;
+  }
+
+  .addMorePrescription__yourPres {
+    margin: 0 1px 20px 1px;
+  }
+}
+
+@media screen and (max-width: 720px) {
+  .addMorePrescription__addNewFile {
+    width: 140px;
+    height: 130px;
+  }
+
+  .addMorePrescription__file__mono {
+    width: 140px;
+    height: 130px;
+  }
+}

@@ -1,0 +1,86 @@
+.confirmModal {
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  row-gap: 2rem;
+  padding:30px 30px;
+  border-radius: 10px;
+}
+
+.confirmModal__crossIcon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 3rem;
+}
+
+.confirmModal__msg {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #000000;
+}
+
+.confirmModal__msg>em{
+  font-weight: 600;
+  font-style: normal;
+}
+
+.confirmModal__btnGroup {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  /* column-gap: 1rem; */
+  width: 100%;
+}
+
+.confirmModal__btn_no,
+.confirmModal__btn_yes {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  border: 1px solid #a7a7a7;
+  border-radius: 10px;
+  padding: 10px;
+  width: 100px;
+  height: 42px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.confirmModal__btn_yes {
+  background: #e00646;
+  color: #ffffff;
+  border: 1px solid #e00646;
+}
+
+/* Screen Above 720px */
+@media (min-width: 720px) {
+  .confirmModal__btnGroup {
+    column-gap: 3rem;
+  }
+
+  .confirmModal__btn_no,
+  .confirmModal__btn_yes {
+    cursor: pointer;
+    width: 140px;
+  }
+
+  .confirmModal__crossIcon {
+    cursor: pointer;
+    top: 8px;
+    right: 8px;
+    font-size: 2.5rem;
+
+  }
+
+  .confirmModal__btn_no,
+  .confirmModal__btn_yes,
+  .confirmModal__msg {
+    font-size: 16px;
+    line-height: 20px;
+  }
+}

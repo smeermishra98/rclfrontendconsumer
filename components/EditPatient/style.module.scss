@@ -1,0 +1,186 @@
+@import "/styles/responsive";
+
+.edit {
+  margin-top: 24px;
+  padding: 0 16px;
+  padding-bottom: 16px;
+
+  &__text {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+
+    height: 105px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    span {
+      font-weight: 600;
+    }
+  }
+
+  &__info {
+    margin-top: 44px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    &__genderAge {
+      display: flex;
+      justify-content: space-between;
+      gap: 29px;
+
+      & > div:last-child {
+        flex: 1.5;
+      }
+    }
+
+    &__gender {
+      flex: 1;
+    }
+
+    &__buttons {
+      display: flex;
+      gap: 20px;
+
+      button {
+        flex: 1;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 600;
+        padding: 6px 20px;
+        border-radius: 15px;
+        height: 48px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        &:first-child {
+          background: linear-gradient(226deg, #0e3f6c 0%, #235b8e 100%);
+          background-clip: text;
+          color: transparent;
+          border: 1px solid #0e3f6c;
+        }
+
+        &:last-child {
+          color: #fff;
+          background: linear-gradient(226deg, #0e3f6c 0%, #235b8e 100%);
+        }
+      }
+    }
+  }
+
+  &__input {
+    &__label {
+      margin-bottom: 1px;
+      color: #000;
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: normal;
+      text-transform: capitalize;
+    }
+
+    input {
+      display: block;
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: 15px;
+      border: 1px solid #d9d9d9;
+    }
+  }
+}
+
+.consent {
+  &__modal {
+    padding: 20px;
+    border-radius: 10px;
+
+    p {
+      color: #000;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 500;
+    }
+
+    &__buttons {
+      display: flex;
+      gap: 8px;
+      margin-top: 20px;
+
+      button {
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 500;
+        border-radius: 10px;
+        border: 1px solid #a7a7a7;
+        flex: 1;
+        height: 40px;
+        background: #fff;
+      }
+    }
+  }
+}
+
+@include respond(desktop) {
+  .edit {
+    &__head {
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      border-bottom: 1px solid #d9d9d9;
+
+      p {
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 16px;
+      }
+    }
+
+    &__text {
+      font-size: 16px;
+      height: 120px;
+    }
+
+    &__info {
+      gap: 24px;
+
+      &__buttons {
+        button {
+          cursor: pointer;
+        }
+      }
+    }
+
+    &__input {
+      input {
+        font-size: 15px;
+      }
+
+      &__label {
+        display: block;
+        font-size: 16px;
+        margin-bottom: 3px;
+      }
+    }
+  }
+
+  .consent {
+    &__modal {
+      & > p {
+        font-size: 16px;
+      }
+
+      &__buttons {
+        button {
+          font-size: 14px;
+          cursor: pointer;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,503 @@
+.dashboard_contentRight44{
+  width: 75%;
+  
+}
+.uppGift > svg {
+  cursor: pointer;
+}
+.dashboard_contentLeft{
+  width: 25%;
+  height: auto;
+  margin: 4rem;
+  display: block;
+
+}
+.fleex_rows{
+  width: 100%;
+  height: auto;
+  display: flex;
+}
+.Copied{
+  display: flex;
+  justify-content: center;
+}
+.copy2 {
+  display: flex;
+}
+
+.copy2 > sub {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+  font-size: 16px;
+  border: 1px solid #e6e7e8;
+  border-radius: 7px;
+  width: 25rem;
+  align-items: center;
+  height: 38px;
+  border-left-style: solid;
+  border-left-color: red;
+  border-left-width: 7px;
+}
+
+.GiftIcons_ReactIcoons > p > img:hover {
+  background-color: rgb(228, 225, 220);
+  cursor: pointer;
+}
+.GiftIcons_ReactIcoons > p > svg:hover {
+  background-color: rgb(228, 225, 220);
+}
+.GiftIcons_ReactIcoons > p > svg {
+  /* margin-left: 15px; */
+  cursor: pointer;
+}
+
+.gridForGiftCard {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  width: 100%;
+  grid-gap: 8rem;
+  margin-top: 20px;
+}
+
+.dashboard_contentRight {
+border: 0.5px solid #e6e7e8;
+height: auto;
+width: 85%;
+margin-top: 4rem;
+border-radius: 10px;
+}
+.GiftCard_span {
+margin-top: 25px;
+}
+
+.GiftCard_Main {
+margin: 3rem;
+/* border: 1px solid; */
+height: 100%;
+}
+.uppGift {
+flex: 3;
+background: #fefefe;
+border-radius: 5px;
+padding: 0 10px;
+position: relative;
+border: 1px solid gainsboro;
+box-shadow: 0px 3px 6px #00000014;
+/* border-bottom-right-radius: 0px; */
+width: 100%;
+height: 6vh;
+margin-right: 15rem;
+}
+.uppGift > input {
+height: 5vh;
+font-size: 1.6rem;
+width: 80%;
+border: none;
+margin-left: 20px;
+}
+
+.uppGift > img {
+width: 16px;
+height: 16px;
+margin: -3px;
+margin-left: 4px;
+}
+.btnGift {
+flex: 1;
+}
+
+.btnGift > button {
+border-radius: 4px;
+color: red;
+border-color: red;
+background: white;
+width: 100%;
+height: 5.9vh;
+border: 0.5px solid #e5184e;
+cursor: pointer;
+}
+
+.GiftCardSearchInput > img {
+width: 13px;
+height: 13px;
+}
+.giftcartSearchDiv {
+display: flex;
+justify-content: space-between;
+width: 100%;
+}
+
+.GiftCard_ViewCard > button {
+display: flex;
+justify-content: centere;
+width: 42%;
+height: 32px;
+/* UI Properties */
+background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+border: 0.5px solid var(--unnamed-color-e5184e);
+background: #ffffff 0% 0% no-repeat padding-box;
+border: 0.5px solid #e5184e;
+border-radius: 5px;
+opacity: 1;
+color: #e5184e;
+}
+
+.GiftCard_SearchBar {
+background: #fefefe;
+border-radius: 5px;
+padding: 0 10px;
+position: relative;
+border: 1px solid gainsboro;
+box-shadow: 0px 3px 6px #00000014;
+/* border-bottom-right-radius: 0px; */
+width: 102%;
+height: 6vh;
+}
+
+.GiftCardSearchInput {
+width: 100%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+.GiftCardSearchInput > input {
+color: #353535;
+font-size: 1.6rem;
+width: 34rem;
+height: 5vh;
+border: none;
+}
+/* .GiftCardSearchinput > input{
+  color: #353535;
+  font-size: 1.6rem;
+  width: 34rem;
+  height: 6vh;
+} */
+
+.GiftCardSearchInput svg {
+color: #e74756;
+}
+
+.GiftCard_hr {
+margin-top: 2rem;
+color: #e6e7e8;
+}
+
+  .GiftCard_Main {
+      /* margin: 3rem; */
+      /* border: 1px solid; */
+      height: 100%;
+      width: 90%;
+      margin-left: auto;
+      margin-right: auto;
+}
+.GiftCard_Card1 {
+  /* width: 21rem; */
+  /* width: 100%; */
+  display: flex;
+  height: 12rem;
+  width: 18rem;
+  /* margin-top: 30px; */
+  background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 6px #00000029;
+  border-radius: 5px;
+  opacity: 1;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 14px;
+  margin-top: 20px;
+  margin: 0 auto;
+}
+.GiftCard_Card2 {
+top: 567px;
+left: 785px;
+width: 252px;
+height: 199px;
+/* UI Properties */
+background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+background: #ffffff 0% 0% no-repeat padding-box;
+box-shadow: 0px 3px 6px #00000029;
+border-radius: 5px;
+opacity: 1;
+}
+.GiftCard_Card3 {
+top: 567px;
+left: 785px;
+width: 252px;
+height: 199px;
+/* UI Properties */
+background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+background: #ffffff 0% 0% no-repeat padding-box;
+box-shadow: 0px 3px 6px #00000029;
+border-radius: 5px;
+opacity: 1;
+}
+.GiftCard_2000 {
+/* margin-left: 12px; */
+padding: 6px;
+font-size: 13px;
+display: flex;
+justify-content: space-around;
+flex-direction: column;
+}
+.GiftCard_2000_1 > p {
+font-size: 15px;
+font-weight: 500;
+}
+
+
+
+.GiftCard_2000_1 > p > span {
+  margin-left: 5px;
+color: #31ccb0;
+}
+
+.GiftIcons_ReactIcoons {
+display: flex;
+justify-content: space-between;
+width: 100%;
+margin-top: 5px;
+}
+
+.GiftIcons_ReactIcoons > p > img {
+height: 15px;
+width: 15px;
+margin-left: 10px;
+
+}
+.GiftIcons_ReactIcoons > p > svg {
+margin-left: 15px;
+}
+
+.GiftCard_hr_1 {
+
+margin-top: 5px;
+
+}
+.GiftCard_2000_2{
+  margin-top: 5px;
+}
+.GiftCard_2000_2 > p {
+font-size: 12px;
+}
+
+.GiftCard_2000_2 > p > span {
+color: #ff763e;
+}
+.GiftCard_2000_3{
+  margin-top: 5px;
+}
+.GiftCard_2000_3 > p {
+font-size: 12px;
+}
+.GiftCard_2000_3 > p > span {
+color: #ff763e;
+}
+
+.GiftCard_Card1_Mobile{
+  display: none;
+}
+@media (max-width:1024px){
+  .dashboard_contentRight {
+    border: 0.5px solid #e6e7e8;
+    height: auto;
+    width: 99%;
+    margin-top: 4rem;
+    border-radius: 10px;
+    }
+    .gridForGiftCard {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      width: 100%;
+      grid-gap: 6rem;
+    }
+}
+@media (max-width: 480px) {
+  .dashboard_contentRight44{
+    width: 100%;
+    
+  }
+  .GiftCard_span{
+    margin-left: 0.5rem;
+  }
+  .GiftCard_2000{
+    padding: 6px;
+    font-size: 13px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+  }
+
+  .dashboard_contentLeft{
+    display: none;
+  }
+.dashboard_contentRight {
+ border: none;
+    height: auto;
+    width: 100%;
+    border-radius: 10px;
+}
+.GiftCard_Card1{
+    display: none;
+}
+.GiftCard_CardMain {
+  display: flex;
+    justify-content: center;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+   
+}
+.btnGift {
+  flex: 1;
+  display: none;
+}
+.uppGift {
+  flex: 3;
+  background: #fefefe;
+  border-radius: 5px;
+  padding: 0 10px;
+  position: relative;
+  border: 1px solid gainsboro;
+  box-shadow: 0px 3px 6px #00000014;
+  /* border-bottom-right-radius: 0px; */
+  width: 100%;
+  height: 6vh;
+  margin-right: 7rem;
+}
+.uppGift > input {
+  height: 5vh;
+  font-size: 1.6rem;
+  width: 80%;
+  border: none;
+  margin-left: 20px;
+  }
+  
+  .uppGift > img {
+  width: 16px;
+  height: 16px;
+  margin: -3px;
+  margin-left: 4px;
+  }
+
+.GiftCard_hr_1 {
+  margin-right: 44px;
+  margin-top: 3px;
+  margin-bottom: 4px;
+  display: none;
+}
+.GiftCard_Card1 {
+  width: 65vh;
+  height: auto;
+  margin-top: 30px;
+  /* UI Properties */
+  background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 6px #00000029;
+  border-radius: 5px;
+  opacity: 1;
+}
+.giftcartSearchDiv {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-left: 3rem;
+}
+.GiftCard_2000_1_Mobile {
+  display: flex;
+    justify-content: space-between;
+    margin-top: 16px;
+    margin-bottom: 1rem;
+}
+.GiftCard_2000_1_Mobile > p {
+  font-weight: 500;
+  width: 48%;
+  margin: 0 1rem;
+}
+
+.GiftCard_2000_1_Mobile > p > span {
+  color: #31ccb0;
+}
+.GiftCard_2000_2_Mobile > p > span {
+  color: #ff763e;
+}
+.GiftCard_2000_1_Mobile > p > span > img{
+  background-color: rgb(228, 225, 220);
+ 
+ }
+ .GiftCard_2000_1_Mobile > p > span > svg{
+  background-color: rgb(228, 225, 220);
+ 
+ }
+.qwerty {
+  width: 110px;
+  display: flex;
+  justify-content: space-between;
+
+}
+.qwerty1 {
+  width: 110px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.GiftCard_2000_2_Mobile {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  margin-bottom: 1rem;
+}
+.GiftCard_2000_2_Mobile > p {
+  font-weight: 500;
+  width: 50%;
+  margin: 0 2rem;
+}
+.vertical_line {
+  border-right: 1px solid black;
+}
+.vertical_line1 {
+  border-right: 1px solid black;
+  height: 2.8vh;
+  /* margin-left: 30px; */
+}
+
+.GiftCard_Card1_Mobile {
+  margin-top: 30px;
+    background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+    background: #ffffff 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 6px #00000029;
+    border-radius: 5px;
+    opacity: 1;
+    display: block;
+    width: 32rem;
+}
+.GiftCard_hr_1_Mobile {
+  margin-top: 8px;
+}
+.GiftCard_hr{
+    display: none;
+}
+.GiftCard_Main {
+  margin: 3rem 1rem;
+  /* border: 1px solid; */
+  height: 100%
+}
+.currentWindow{
+  display: none;
+    }
+}
+
+/* @media (max-width: 780px) and (max-width: 481px){
+
+  .currentWindow{
+      display: none;
+        }
+  .dashboard_contentRight {
+          border: 0.5px solid #e6e7e8;
+          height: 70vh;
+          width: 84%;
+          border-radius: 10px;
+      }
+} */

@@ -1,0 +1,552 @@
+.redPlus__container {
+  background-color: #0e3f6c;
+}
+
+.redPlus__nav {
+  display: flex;
+  padding: 16px;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.redPlus__body {
+  padding: 0 16px 20px 16px;
+}
+
+.redPlus__heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  row-gap: 10px;
+}
+
+.redPlus__crownIcon {
+  width: 32.32px;
+  height: 30.72px;
+}
+
+.redPlus__vipLogo {
+  width: 131px;
+  height: 60px;
+}
+
+.redPlus__vip,
+.redPlus__notVip {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0 30px 0;
+  flex-direction: column;
+}
+
+.redPlus__notVip {
+  margin: 10px 0 30px 0;
+}
+
+.redPlus__vipSubheading {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  text-transform: uppercase;
+  color: #fff;
+  padding: 10px 0;
+  min-width: 246px;
+  border-width: 1px;
+  border-style: solid;
+  border-image: linear-gradient(to right, #e5c58c, #ffe9c0, #c19c58) 1;
+  border-left: none;
+  border-right: none;
+}
+
+.redPlus__vipDate {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 18px;
+  color: #ffffff;
+  margin-top: 10px;
+  margin-bottom: 22px;
+}
+
+.redPlus__vipPrice {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #ffffff;
+  margin: 25px 0 22px 0;
+}
+
+.redPlus__vipShare__wrapper {
+  width: 100%;
+}
+
+.redPlus__vipShare {
+  background: linear-gradient(225.9deg, #0e3f6c 0%, #235b8e 101.63%);
+  border: 1px solid #d9d9d9;
+  border-radius: 15px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 15px 14px 12px;
+  cursor: pointer;
+}
+
+.redPlus__vipShareText {
+  font-family: "Poppins";
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  color: #ffffff;
+}
+
+.redPlus__notVip_subheading {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 27px;
+  text-align: center;
+  letter-spacing: 0.1em;
+  background: linear-gradient(89.77deg,
+      #e5c58c 0.24%,
+      #ffe9c0 39.14%,
+      #c19c58 99.83%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.redPlus__notVip_desc {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  text-align: center;
+  color: #ffffff;
+  margin: 10px 0 40px 0;
+}
+
+.redPlus__plan {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  flex-direction: column;
+  row-gap: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #c19c58;
+  background: rgba(47, 48, 50, 0.2);
+  border-radius: 15px;
+  position: relative;
+  padding: 18px 13px 12px 13px;
+}
+
+.redPlus__plan_head {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 18px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  text-transform: uppercase;
+  color: #ffffff;
+  background: linear-gradient(93.68deg, #d79b49 29.67%, #e2be78 89.33%);
+  border-radius: 30px;
+  padding: 2px 8px;
+  position: absolute;
+  top: -11px;
+}
+
+.redPlus__plan__price {
+  display: flex;
+  column-gap: 20px;
+}
+
+.redPlus__plan__offerPrice {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 48px;
+  background: linear-gradient(89.77deg,
+      #e5c58c 0.24%,
+      #ffe9c0 39.14%,
+      #c19c58 99.83%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.redPlus__plan__duration {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.redPlus__plan__mainPrice {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  text-decoration-line: line-through;
+  color: #9d9fa1;
+}
+
+.redPlus__plan__durationText {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  background: linear-gradient(89.77deg,
+      #e5c58c 0.24%,
+      #ffe9c0 39.14%,
+      #c19c58 99.83%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.redPlus__plan_buyBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  text-align: center;
+  background: linear-gradient(89.77deg,
+      #e5c58c 0.24%,
+      #ffe9c0 39.14%,
+      #c19c58 99.83%);
+  border-radius: 15px;
+  padding: 10px 20px;
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 21px;
+  color: #2f3032;
+  cursor: pointer;
+}
+
+.redPlus__benefits {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.redPlus__benefits__head {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* width: 90%; */
+  margin-bottom: 20px;
+}
+
+.redPlus__benefits__heading {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  letter-spacing: 0.3em;
+  color: #ffffff;
+  margin: 0 20px;
+}
+
+.redPlus__benefits_items {
+  display: flex;
+  flex-direction: column;
+  row-gap: 24px;
+  background: linear-gradient(225.9deg, #0E3F6C 0%, #235B8E 101.63%);
+  border-radius: 15px;
+  padding: 26px 16px;
+  margin-bottom: 26px;
+  width: 100%;
+}
+
+.redPlus__benefits_item {
+  display: flex;
+  align-items: flex-start;
+  /* justify-content: space-between; */
+  column-gap: 10px;
+}
+
+.redPlus__benefits__itemIcon {
+  min-width: 38px;
+  height: 38px;
+}
+
+.redPlus__benefits_text {
+  display: flex;
+  row-gap: 5px;
+  flex-direction: column;
+}
+
+.redPlus__benefits_itemHeading {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 18px;
+  color: #ffffff;
+}
+
+.redPlus__benefits_itemDesc {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #ffffff;
+}
+
+.redPlus__wcu__container {
+  padding-bottom: 26px;
+}
+
+.redPlus__plan__bottom {
+  background: #0e3f6c;
+  border: none;
+  margin: 25px 0 0px 0;
+  padding-bottom: 63px;
+}
+
+.redPlus__plan_buyBtnSticky__container {
+  position: fixed;
+  bottom: 0px;
+  padding: 6px 16px;
+  width: 100%;
+  background: linear-gradient(225.9deg, #0e3f6c 0%, #235b8e 101.63%);
+  max-width: 650px;
+}
+
+.redPlus__plan_buyBtnSticky {
+  height: 48px;
+}
+
+/* BounceInDown Entry Effect for any button or div */
+/* @keyframes bounceInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-1000px);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(30px);
+  }
+  80% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.bounceInDown {
+  animation-name: bounceInDown;
+  animation-duration: 1s;
+} */
+
+/* BounceInUp Entry Effect for any button or div */
+@keyframes bounceInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(1000px);
+  }
+
+  60% {
+    opacity: 1;
+    transform: translateY(-30px);
+  }
+
+  80% {
+    transform: translateY(10px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.bounceInUp {
+  animation-name: bounceInUp;
+  animation-duration: 1s;
+}
+
+/* fadeOut Entry Effect for any button or div */
+/* @keyframes fadeOut {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.fadeOut {
+  animation-name: fadeOut;
+  animation-duration: 1s;
+} */
+
+.redPlus__TC {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 12px;
+  height: 53px;
+  padding: 16px 21px 16px 16px;
+  cursor: pointer;
+}
+
+.redPlus__TC__left {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  column-gap: 9px;
+}
+
+.redPlus__TC__text {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  color: #2b2b2b;
+}
+
+/* Success Modal Styles */
+
+.modalDiv {
+  /* margin-bottom: auto; */
+  outline: none;
+  width: 90%;
+  max-width: 650px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sucessDiv {
+  height: 10rem;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/b7c73e9f-0baa-4cd2-8574-36be58dee4c0.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.congratsSpan {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  column-gap: 10px;
+}
+
+.congratsSpan>svg {
+  font-size: 2.5rem;
+}
+
+.flipImage {
+  transform: scaleX(-1);
+}
+
+.bottomCongrats {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.cart__membership__head {
+  padding: 24px 16px;
+  border-bottom: 1px solid #D9D9D9;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  background: #0e3f6c;
+  z-index: 1;
+}
+
+.cart__membership__head>h6 {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  color: #FFFFFF;
+}
+
+.cart__membership__head>svg {
+  font-size: 2.5rem;
+  color: white;
+}
+
+.vip__terms {
+  width: 100%;
+  text-align: right;
+}
+
+.vip__terms > a {
+  color: #fff;
+  font-size: 9px;
+  font-weight: lighter;
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+}
+
+.vip__terms > a:visited {
+  color: #fff;
+}
+
+@media screen and (min-width:600px) {
+  .redPlus__container {
+    max-width: 450px;
+  }
+
+  .vip__container {
+    max-width: 650px;
+  }
+
+  .vip__terms > a {
+    font-size: 10px;
+  }
+}

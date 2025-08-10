@@ -1,0 +1,428 @@
+/* ALL MEMBERS */
+.member__card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 1px solid #d9d9d9;
+  padding-bottom: 10px;
+  cursor: pointer;
+}
+
+.member__card:not(:first-child) {
+  margin-top: 10px;
+}
+
+.member__info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.member__name,
+.member__genderAge,
+.member__relation {
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.member__name {
+  font-weight: 500;
+  color: #2f3032;
+}
+
+.member__genderAge,
+.member__relation {
+  font-weight: 400;
+  color: #ada4a5;
+}
+
+/* SELECTED MEMBER */
+
+.selectedMember__name {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  color: #2f3032;
+}
+
+.selectedMember__actions {
+  display: flex;
+  gap: 14px;
+}
+
+.selectedMember__actions > * {
+  cursor: pointer;
+}
+
+.selectedMember__delete,
+.selectedMember__edit {
+  width: 20px;
+  height: 20px;
+}
+
+.selectedMember__testPrescription {
+  margin-top: 24px;
+  display: flex;
+  gap: 20px;
+  border-bottom: 1px solid #d9d9d9;
+}
+
+.selectedMember__testPrescription p {
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 500;
+  color: #2f3032;
+  border-bottom: 1px solid transparent;
+}
+
+.selectedMember__testPrescription--active {
+  border-bottom: 1px solid #0e3f6c !important;
+  color: #0e3f6c !important;
+}
+
+.selectedMember__noData {
+  margin-top: 24px;
+}
+
+.selectedMember__noData p {
+  text-align: center;
+  margin-top: 24px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.selectedMember__img {
+  position: relative;
+  width: 246px;
+  height: 210px;
+  margin: auto;
+  margin-top: 90px;
+}
+
+.selectedMember__details {
+  margin-top: 24px;
+}
+
+.selectedMember__test {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  border: 1px solid #d9d9d9;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.selectedMember__test--container,
+.selectedMember__prescription--container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.selectedMember__test--user,
+.selectedMember__test--actions {
+  display: flex;
+}
+
+span.selectedMember__line {
+  width: 0.5px;
+  background-color: #7b7b7b;
+  margin: 0 5px;
+}
+
+.selectedMember__test--user {
+  justify-content: space-between;
+}
+
+.selectedMember__test--user p:first-child {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 23px;
+  color: #2b2b2b;
+}
+
+.selectedMember__test--user p:last-child {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #a7a7a7;
+}
+
+.selectedMember__test--package {
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 20px;
+  gap: 5px;
+}
+
+.selectedMember__test--package span:not(:first-child) {
+  color: #7b7b7b;
+  padding-left: 2px;
+}
+
+.selectedMember__test--status {
+  padding: 3px 11px;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+  background: #fff7e9;
+  width: fit-content;
+}
+
+.selectedMember__test--actions {
+  align-items: center;
+  justify-content: space-between;
+}
+
+.selectedMember__test--actions > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.selectedMember__test--icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  background: #f6f6f6;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.selectedMember__test--icon:last-child {
+  padding: 10px;
+}
+
+.selectedMember__test--icon:last-child > a {
+  font-size: 10px;
+  width: 100%;
+  height: 100%;
+}
+
+.selectedMember__test--actions button {
+  border: none;
+  padding: 7px 14px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #fff;
+  background: linear-gradient(263.87deg, #0e3f6c 0.29%, #235b8e 104.19%);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Delete member modal */
+.deleteMember {
+  width: 100%;
+  padding: 20px;
+  position: relative;
+}
+
+.deleteMember__close {
+  display: block;
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  right: 0;
+  top: 0;
+  transform: translateY(-120%);
+}
+
+.deleteMember p {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.deleteMember__buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.reportCard__actions__view {
+  background: linear-gradient(225.9deg, #0e3f6c 0%, #235b8e 101.63%);
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #ffffff;
+  padding: 7px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.fmPrescrition__uploadPresBtn {
+  background: #0e3f6c;
+  border-radius: 10px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 23px;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+  position: fixed;
+  bottom: 5rem;
+  z-index: 10;
+  left: 2rem;
+  right: 2rem;
+}
+
+@media screen and (min-width: 768px) {
+  .member__card {
+    padding-bottom: 16px;
+    border-bottom: 2px solid #d9d9d9;
+  }
+
+  .member__card:not(:first-child) {
+    margin-top: 16px;
+  }
+
+  .member__info {
+    gap: 8px;
+  }
+
+  .selectedMember__name,
+  .member__name {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+  }
+
+  .member__genderAge,
+  .member__relation {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .selectedMember__actions {
+    gap: 32px;
+  }
+
+  .selectedMember__edit,
+  .selectedMember__delete {
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+  }
+
+  .selectedMember__testPrescription {
+    gap: 32px;
+    border-bottom: 2px solid #d9d9d9;
+  }
+
+  .selectedMember__testPrescription p {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 36px;
+    cursor: pointer;
+  }
+
+  .selectedMember__testPrescription--active {
+    border-bottom: 2px solid #0e3f6c !important;
+  }
+
+  .selectedMember__test--user p:first-child {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+  }
+
+  .selectedMember__test--user p:last-child {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .selectedMember__test--package {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .selectedMember__test--package span:not(:first-child) {
+    color: #7b7b7b;
+    padding-left: 2px;
+  }
+
+  .selectedMember__test--status {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .selectedMember__test--actions {
+    margin-top: 16px;
+  }
+
+  .selectedMember__test--actions > div {
+    gap: 12px;
+  }
+
+  .selectedMember__test--icon {
+    width: 48px;
+    height: 48px;
+    padding: 0;
+  }
+
+  .selectedMember__test--icon:last-child {
+    padding: 0;
+  }
+
+  .selectedMember__test--icon:last-child > a {
+    font-size: 22px;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    padding: 12px;
+  }
+
+  .selectedMember__test--actions button {
+    font-size: 16px;
+    line-height: 24px;
+    width: 198px;
+  }
+
+  .deleteMember__close {
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+    background-color: #fff;
+    border-radius: 100%;
+  }
+
+  .deleteMember p {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .deleteMember__buttons {
+    gap: 28px;
+    margin-top: 24px;
+  }
+
+  .reportCard__actions__view {
+    font-size: 16px;
+    line-height: 23px;
+    padding: 10.5px 53px;
+  }
+
+  .report__copy {
+    width: 100%;
+    height: 100%;
+    padding: 6px;
+  }
+
+  .fmPrescrition__uploadPresBtn {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 26px;
+    cursor: pointer;
+    position: unset;
+    margin-top: 50px;
+  }
+}

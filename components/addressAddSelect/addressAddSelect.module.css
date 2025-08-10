@@ -1,0 +1,32 @@
+.cont {
+  padding: 2rem;
+  width: 100vw;
+}
+.divider {
+  margin: 1.4rem 0;
+}
+.addButton {
+  background: none;
+  border: 1px solid #659ac9;
+  color: #659ac9;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: center;
+  padding: 1rem;
+  border-radius: 5px;
+}
+.addIcon {
+  font-size: 2rem !important;
+}
+.addText {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+}
+@media screen and (min-width:780px) {
+  .cont {
+    width: 40rem;
+  }
+}

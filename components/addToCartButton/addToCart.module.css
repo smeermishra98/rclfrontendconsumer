@@ -1,0 +1,23 @@
+.packageAdd {
+  background-color: #e00646;
+  border-radius: 4px;
+  padding: 1rem 2rem;
+  border: none;
+  font: normal normal 600 14px/20px Jost;
+  color: #ffffff;
+  min-width: 7.5rem;
+}
+
+.packageAdded {
+  background-color: #31ccb0 !important;
+}
+.addingToCart {
+  font-size: 0.5rem !important;
+  color: white !important;
+}
+
+@media screen and(min-width:780px) {
+  .packageAdd {
+    cursor: pointer;
+  }
+}

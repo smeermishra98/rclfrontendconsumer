@@ -1,0 +1,60 @@
+.container {
+  width: 100%;
+  background: #fafafa;
+  height: 64rem;
+}
+.card {
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid #c5c5c5;
+  width: 33rem;
+  height: 45rem;
+  margin: auto;
+}
+.cardImage {
+  height: 48%;
+}
+.cardBottom {
+  padding: 1rem;
+  padding-inline: 1.3rem;
+  display: flex;
+  flex-direction: column;
+  height: 52%;
+  justify-content: space-evenly;
+}
+.cardTitle {
+  text-align: left;
+  font-size: 1.8rem;
+  font-weight: 600;
+  height: 4rem;
+}
+.desc {
+  font-size: 1.6rem;
+  color: #948888;
+}
+.authorNdate {
+  font-size: 1.5rem;
+  color: #aaa;
+  display: flex;
+  justify-content: flex-start;
+}
+.readMore {
+  color: #e5184e;
+  display: flex;
+  align-items: center;
+  cursor: pointer !important;
+  font-size: 1.6rem;
+}
+.author {
+  margin-right: 5rem;
+}
+.cards {
+  margin-block: 3rem;
+  width: 90%;
+  margin-inline: auto;
+}
+@media (max-width: 720px) {
+  .cards > div > button {
+    display: none;
+  }
+}

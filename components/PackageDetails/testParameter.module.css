@@ -1,0 +1,82 @@
+.accordionDiv {
+  width: 100%;
+  padding: 24px 20px;
+  background: #f5f5f5;
+  border-radius: 10px;
+}
+
+.topAccordion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.toolIMg {
+  width: 2.5rem;
+  margin-right: 2rem;
+}
+
+.AccordionHeading {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  color: #000000;
+  flex: 1 1;
+  padding-left: 0rem;
+  cursor: pointer;
+}
+
+.topAccordion > svg {
+  font-size: 3rem;
+  color: gray;
+  cursor: pointer;
+}
+
+.bottomAccrodion {
+  display: flex;
+  align-items: center;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  color: #2b2b2b;
+  width: 75%;
+  padding-left: 30px;
+}
+
+.AccordionUL > li {
+  list-style-type: decimal;
+  line-height: 3.5rem;
+}
+
+@media (max-width: 780px) {
+  .AccordionUL > li {
+    margin-left: 3rem;
+  }
+  .bottomAccrodion {
+    width: 100%;
+    margin: 1rem auto;
+    font-size: 14px;
+    line-height: 18px;
+    padding-left: 0px;
+  }
+  .accordionDiv {
+    background: #f6f6f6;
+    border-radius: 10px;
+    padding: 20px 17px;
+  }
+  .topAccordion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin: auto;
+  }
+  .AccordionHeading {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    color: #000000;
+  }
+}

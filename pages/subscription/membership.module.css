@@ -1,0 +1,20 @@
+.membershipMainDiv__header__wrapper {
+  display: none;
+}
+
+.membershipMainDiv {
+  max-width: 650px;
+  margin: auto;
+  background: #0e3f6c;
+  min-height: 100vh;
+  height: auto;
+}
+
+@media (min-width: 768px) {
+  .membershipMainDiv__header__wrapper {
+    display: block;
+    position: sticky;
+    top: 0;
+    z-index: 1002;
+  }
+}

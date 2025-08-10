@@ -1,0 +1,247 @@
+.MapWrapper {
+  background: white;
+}
+.MapWrapper iframe {
+  width: 100% !important;
+  height: 500px;
+}
+.successDiv {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ContactUsWrapper {
+  padding: 3rem 0;
+}
+.ContactUsWrapper .section {
+  position: relative;
+  margin: 0 auto 0.7rem auto;
+  width: 117px;
+}
+.ContactUsWrapper .head {
+  font-size: 1.4rem;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #0a406b;
+  text-transform: uppercase;
+  margin: auto;
+}
+.ContactUsWrapper .head::before {
+  content: "";
+  position: absolute;
+  left: -1rem;
+  top: 0;
+  height: 100%;
+  width: 50px;
+  background: #0a406b;
+  opacity: 0.2;
+}
+.ContactUsWrapper .color {
+  color: grey;
+  display: flex;
+}
+.ContactUsWrapper .contentContainer {
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+.ContactUsWrapper .title {
+  text-align: center;
+  color: #e91e63;
+  font-weight: 500;
+  text-transform: capitalize;
+  font-size: 38px;
+  margin: 2rem auto;
+  max-width: 665px;
+}
+.ContactUsWrapper .content p {
+  text-align: center;
+  line-height: 1.5;
+  margin: auto;
+  margin-bottom: 2rem;
+  max-width: 665px;
+  color: #666;
+  font-size: 15px;
+}
+.ContactUsWrapper .formContainer {
+  margin-bottom: 3rem;
+}
+.ContactUsWrapper .form {
+  width: 100%;
+}
+.ContactUsWrapper .inputContainer {
+  padding: 0 0.5rem;
+  margin-bottom: 2rem;
+}
+.queryTwoDiv {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+.formContainer .opt_Div {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin-bottom: 4px;
+  padding-left: 50.6%;
+  margin-top: -15px;
+}
+.formContainer .watsap {
+  width: fit-content;
+  margin-left: 1.5rem;
+  margin-right: 5px;
+  height: fit-content;
+  margin-top: 5px;
+}
+.formContainer .textt {
+  font-size: 15px;
+  margin-top: 3px;
+  font-family: "Jost";
+  color: #858585;
+}
+.query2Div {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+.ContactUsWrapper .opt_Div {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin-bottom: 0px;
+  padding-left: 5px;
+  margin-top: -5px;
+}
+.Qureyy .opt_Div {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin-bottom: 0px;
+  padding-left: 0.5%;
+  margin-top: -5px;
+}
+.ContactUsWrapper .form input,
+.form textarea {
+  background-color: #f9f9f9;
+  height: 50px;
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+  padding-left: 15px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: normal;
+  color: #323232;
+  border: 1px solid #eee;
+  border-radius: 0;
+  transition: 0.5s;
+  font-family: "Jost";
+}
+.ContactUsWrapper .form textarea {
+  height: auto;
+}
+.ContactUsWrapper .cityList {
+  width: calc(100% - 1rem);
+  max-height: 200px;
+  overflow: auto;
+  box-shadow: 0 14px 28px rgb(0 0 0 / 10%), 0 10px 10px rgb(0 0 0 / 5%);
+  margin-bottom: 1rem;
+  position: absolute;
+}
+.ContactUsWrapper .cityItem {
+  padding: 0.8rem 1rem;
+  text-align: left;
+  font-weight: normal;
+  background: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.ContactUsWrapper .cityItem:hover {
+  background: #ccc;
+}
+.cityItem > span {
+  font-size: 1.5rem;
+}
+.ContactUsWrapper .subHead {
+  font-weight: 700;
+  color: black !important;
+  font-size: 2rem !important;
+}
+.ContactUsWrapper .social-icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ContactUsWrapper .social-icons > div {
+  width: 35px;
+  height: 35px;
+  line-height: 35px;
+  border: 1px solid #dadada;
+  border-radius: 50%;
+  color: #aba5a5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 2px;
+  transition: all 0.5s ease-in-out;
+}
+.ContactUsWrapper .social-icons > div:hover {
+  background: #0a406b;
+  color: white;
+  cursor: pointer;
+  transition: all 0.5s ease-in-out;
+}
+.Two__div {
+  width: 100%;
+  display: flex;
+}
+@media (max-width: 991px) {
+  .ContactUsWrapper {
+    padding: 3rem 0;
+  }
+  .ContactUsWrapper .title {
+    font-size: 30px;
+  }
+  .ContactUsWrapper .content p {
+    font-size: 14px;
+  }
+}
+@media (max-width: 767px) {
+  .ContactUsWrapper .opt_Div {
+    margin-bottom: 5px;
+    padding-left: 5px;
+    margin-top: -6px;
+  }
+  .ContactUsWrapper {
+    padding: 2rem 0;
+  }
+  .ContactUsWrapper .title {
+    font-size: 26px;
+  }
+  .ContactUsWrapper .content p {
+    font-size: 13px;
+  }
+  .queryTwoDiv {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .Qureyy .opt_Div {
+    padding-left: 5px;
+  }
+  .ContactUsWrapper .inputContainer {
+    margin-bottom: 2rem;
+  }
+  .queryTwoDiv .opt_Div {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-bottom: 5 px;
+    margin-top: -10px;
+    padding-left: 6px;
+  }
+  .textt {
+    font-size: 15px;
+  }
+}

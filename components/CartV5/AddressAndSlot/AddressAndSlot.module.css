@@ -1,0 +1,32 @@
+.head {
+  padding: 0 16px;
+  margin-bottom: 30px;
+}
+
+.head>h6 {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: #2F3032;
+}
+
+.head>p {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #2F3032;
+}
+
+@media screen and (min-width:601px) {
+  .head {
+    padding: 0;
+  }
+  .head>h6 {
+    font-size: 21px;
+    line-height: 31px;
+  }
+  .head>p {
+    font-size: 14px;
+    line-height: 21px;
+  }
+}

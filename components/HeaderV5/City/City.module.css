@@ -1,0 +1,66 @@
+.city_mobile {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #f5f5f5;
+  padding: 8px 16px;
+  background: #fff;
+}
+
+
+
+.city_mobile>p {
+  color: #666666;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3px;
+}
+
+.city_mobile>p>span {
+  color: #0e3f6c;
+  font-weight: 600;
+}
+
+.city_mobile>svg {
+  font-size: 18px !important;
+  margin-left: 1px !important;
+}
+
+.city_desktop {
+  display: none;
+}
+
+@media screen and (min-width:601px) {
+  .city_mobile {
+    display: none;
+  }
+
+  .city_desktop {
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    gap: 6px;
+    border: 1px solid #d9d9d9;
+    background: #fff;
+    border-radius: 15px;
+    padding:10px;
+    cursor: pointer;
+    flex-shrink: 0;
+    /* width: 131px; */
+    height: 48px;
+    max-width: fit-content;
+  }
+
+  .city_desktop>p {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 14px;
+  }
+
+  .city_desktop svg {
+    font-size: 24px !important;
+  }
+}

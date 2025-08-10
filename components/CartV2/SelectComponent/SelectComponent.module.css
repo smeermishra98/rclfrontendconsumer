@@ -1,0 +1,101 @@
+.cont {
+  display: flex;
+  flex-direction: column;
+  /* height: 48px; */
+  /* transition: all 200ms linear; */
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  font-family: jost;
+  color: grey;
+  font-weight: 400;
+  /* margin-top: 200px; */
+  position: relative;
+  overflow: visible;
+
+  color: #2e2e2e;
+  font-weight: 500;
+}
+
+.selected {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  /* height: 48px; */
+  flex-shrink: 0;
+  padding: 0 10px;
+  font-size: 12px;
+  background: #fff !important;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1;
+  border: 1px solid #d9d9d9;
+  border-radius: 15px;
+  margin: 0 0 1px 0;
+}
+
+.selected > svg {
+  font-size: 2.5rem !important;
+  color: black !important;
+  /* transition: all 200ms linear; */
+}
+
+.optionsCont {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  left: 0;
+  width: 100%;
+  z-index: 2;
+  /* transition: all 200ms linear; */
+  /* height: 0px; */
+  /* transform: scaleY(0); */
+  /* will-change: transform, height, top, bottom; */
+  /* top: 0px; */
+  overflow: hidden;
+  /* background: #fafafa;
+  padding: 0 10px;
+  font-size: 14px; */
+}
+
+.option {
+  height: 0;
+  flex-shrink: 0;
+  transform: scaleY(0);
+  overflow: hidden;
+
+  /* background: #fafafa; */
+  background: #f6f6f6;
+  padding: 0 10px;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.option:last-child {
+  border-bottom: none;
+}
+
+.optionselected {
+  font-weight: 600;
+}
+
+@media screen and (min-width: 600px) {
+  .cont {
+    font-weight: 400;
+  }
+
+  .selected {
+    padding: 0 18px;
+    font-size: 15px;
+    cursor: pointer;
+  }
+
+  .option {
+    padding: 0 18px;
+    font-size: 15px;
+    cursor: pointer;
+  }
+}

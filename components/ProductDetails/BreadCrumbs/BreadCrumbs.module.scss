@@ -1,0 +1,36 @@
+.breadcrumbs__wrapper {
+  background-color: #f5f5f5;
+  padding: 7px;
+}
+
+.breadcrumbs__container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  a {
+    color: #2f3032;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: capitalize;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &:not(:last-child)::after {
+      content: "\003E";
+      font-size: 16px;
+      color: #9d9fa1;
+      margin: 0 4px;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .breadcrumbs__container {
+    justify-content: flex-start;
+    a {
+      font-size: 10px;
+    }
+  }
+}

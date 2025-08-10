@@ -1,0 +1,123 @@
+.topNav {
+    display: flex;
+    height: 6rem;
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 6px #00000029;
+    opacity: 1;
+    align-items: center;
+}
+.topNav > svg {
+    margin: 0 2rem;
+    font-size: 3rem;
+}
+.topNav > span {
+    font-size: 1.9rem;
+    font-weight: 500;
+}
+.btnDiv {
+    position: fixed;
+    bottom: 5rem;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    left: 0;
+    gap: 4rem;
+}
+
+.btnDiv > button {
+    font-size: 1.6rem;
+    padding: 1.5rem 6rem;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.backBtn {
+    border: 1px solid #2B2B2B;
+    background-color: #FFFFFF;
+    color: #000000;
+}
+.nextBtn {
+    background-color: #E5184E;
+    color: white;
+    border: 1px solid #E5184E;
+}
+.modalOuterDiv {
+    background-color: #fff;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px;
+    align-items: center;
+    margin-bottom: 2rem;
+    border: none;
+}
+
+.boxModal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 340px;
+    background-color: #fff;
+    box-shadow: 0px 3px 6px #00000029;
+    padding: 4rem 0;
+    border-radius: 5px;
+    border: none;
+}
+
+.modalHead {
+    display: flex;
+    flex-direction: column;
+}
+.modalHead > h4 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+.modalHead > p {
+    font-size: 1.6rem;
+    color: #A7A7A7;
+}
+.closeBtn {
+    position: absolute;
+    right: 4%;
+    top: 7%;
+    cursor: pointer;
+}
+.closeBtn > svg {
+    font-size: 2.4rem;
+}
+.btnModal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+}
+.btnModal > button {
+    padding: 10px 15px;
+    outline: none;
+    border: 1px solid #e5184e;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.yesBtn {
+    background-color: #e5184e;
+    color: #fff;
+}
+.noBtn {
+    background-color: #fff;
+    color: #e5184e;
+}
+
+.recomendHeading {
+    margin: 2rem 1rem;
+    font-size: 1.8rem;
+    font-weight: 500;
+}
+.mobileContainer {
+    max-width: 480px;
+    margin: auto;
+    height: 100vh;
+    box-shadow: 0px 3px 6px #00000029;
+    padding: 0 1rem;
+}

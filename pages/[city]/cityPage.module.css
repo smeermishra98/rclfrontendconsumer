@@ -1,0 +1,569 @@
+.citypage_container {
+  padding: 0px;
+}
+.citypage_container_div {
+  padding: 16px;
+}
+.citypage_text {
+  margin-top: 20px;
+  background: linear-gradient(223.23deg, #ffffff -39.74%, #dbf5f9 94.44%);
+}
+
+.citypage_heading_h1 {
+  font-weight: 600;
+  font-size: 16px;
+  color: #0e3f6c;
+}
+.citypage_heading_h2 {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 24px;
+  color: #2f3032;
+}
+.citypage_lab_container {
+  display: flex;
+  justify-content: space-between;
+}
+.city_page_ourLabs_p {
+  font-weight: 600;
+  font-size: 16px;
+  color: #0e3f6c;
+  width: 260px;
+}
+
+.carouselDiv_lab {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: scroll;
+  justify-content: flex-start;
+  scroll-behavior: smooth;
+  margin-left: 0;
+  width: 100%;
+  column-gap: 10px;
+  margin-top: 20px;
+  padding-right: 16px;
+}
+.citypage_package_container {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 16px 10px  16px;
+}
+.citypage_package_container_lab {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 16px 0px 16px;
+}
+.carouselDiv_lab::-webkit-scrollbar {
+  width: 0px !important;
+}
+.carouselDiv::-webkit-scrollbar {
+  width: 0px !important;
+}
+.carouselDiv {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: scroll;
+  justify-content: flex-start;
+  scroll-behavior: smooth;
+  margin-left: 0;
+  width: 100%;
+  column-gap: 10px;
+  padding: 16px;
+}
+.citypages_content_background {
+  background: #dbf5f9;
+  padding: 24px 16px;
+}
+
+.hpcw_sec6Heading {
+  font-weight: 600;
+  font-size: 16px;
+  color: #0e3f6c;
+}
+.hpcw_sec6Para {
+  padding-top: 10px;
+  font-weight: 400;
+  font-size: 12px;
+  color: #000000;
+  font-family: "Poppins";
+}
+.readMoreDiv {
+  position: relative;
+  margin: auto;
+  padding: 16px;
+}
+.readMoreDiv p {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #000000;
+}
+.readMoreDiv h2,
+.readMoreDiv h3,
+.readMoreDiv h4 {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  color: #0e3f6c;
+  margin: 10px 0px;
+}
+
+.readMoreDiv ul li::before {
+  color: #3ec8c8;
+  font-weight: 700;
+  display: inline-block;
+  font-size: 2rem;
+  content: "";
+  background: #31ccb0;
+  width: 7px;
+  height: 7px;
+  border-radius: 61%;
+  margin-left: -1em;
+  margin-right: 1rem;
+}
+
+.readMoreDiv ul li {
+  list-style: none;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  padding: 0px 16px;
+  color: #2e2e2e;
+}
+.normal_text {
+  font-size: 16px !important;
+  font-family: "Poppins";
+  color: #a2a2a2;
+}
+.citypage_seeall {
+  font-size: 12px;
+  color: #2f3032;
+  font-weight: 500;
+  font-family: "Poppins";
+  margin: auto 0px;
+}
+
+.imaging__card {
+  width: 98%;
+  border-radius: 15px;
+  margin: 4px 0;
+  overflow: hidden;
+  border: 1px solid #d9d9d9;
+  background: #fff;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+.imaging__card_bikaner {
+  width: 98%;
+  border-radius: 15px;
+  margin: 4px 0;
+  overflow: hidden;
+  border: 1px solid #d9d9d9;
+  background: #fff;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.imaging__card__title {
+  padding: 16px 20px;
+  border-bottom: 1px solid #d9d9d9;
+}
+
+.imaging__card__title p {
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  color: var(--font-secondary-color);
+}
+
+.imaging__card__info {
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.imaging__card__point {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.imaging__card__point p {
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 400;
+}
+
+.imaging__card__btn {
+  padding: 16px 20px;
+  background: linear-gradient(
+    223.23deg,
+    rgba(255, 255, 255, 0.5) -39.74%,
+    rgba(249, 224, 219, 0.5) 94.44%
+  );
+}
+
+.imaging__card__btn button {
+  padding: 10px;
+  width: 100%;
+  background-color: rgb(224, 6, 70);
+  color: #fff;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  padding: 8px;
+  border-radius: 10px;
+}
+
+.carouselDiv_scan {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: scroll;
+  justify-content: flex-start;
+  scroll-behavior: smooth;
+  margin-left: 0;
+  width: 100%;
+  column-gap: 10px;
+  margin-top: 20px;
+  padding: 0px 16px;
+}
+.carouselDiv_scan::-webkit-scrollbar {
+  width: 0px !important;
+}
+
+.citypage_container_labs_container {
+  margin-bottom: 10px;
+}
+.carouselDiv_lab_collection {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: scroll;
+  justify-content: flex-start;
+  scroll-behavior: smooth;
+  margin-left: 0;
+  width: 100%;
+  column-gap: 10px;
+  margin-top: 20px;
+  padding: 0px 16px;
+}
+.carouselDiv_lab_collection::-webkit-scrollbar {
+  width: 0px !important;
+}
+.citypage_container_package_tests {
+  padding: 16px;
+}
+.readMoreDiv table{
+  border: 1px solid black;
+}
+.readMoreDiv table tr td{
+  border: 1px solid black;
+  padding: 5px;
+  font-size: 14px;
+  width: auto;
+}
+.citypage_labs{
+  margin-top: 24px;
+}
+
+@media (min-width: 601px) {
+  .citypage_container_package_tests {
+    max-width: 1250px;
+    margin: auto;
+    padding: 16px 0px;
+  }
+  .citypage_container {
+    max-width: 1250px;
+    margin: auto;
+    padding: 0px;
+    /* position: relative; */
+  }
+  .citypage_container_div {
+    padding: 16px 0px;
+    max-width: 1250px;
+    margin: auto;
+  }
+  .citypage_package_container {
+    max-width: 1250px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 0px 16px 0px;
+  }
+  .citypage_package_container_lab {
+    max-width: 1250px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 16px 16px 0px;
+  }
+  .citypage_text {
+    margin: 25px 0px;
+    background: linear-gradient(223.23deg, #ffffff -39.74%, #dbf5f9 94.44%);
+  }
+
+  .citypage_heading_h1 {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 36px;
+    color: #0e3f6c;
+  }
+  .citypage_heading_h2 {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #2f3032;
+  }
+  .citypage_lab_container {
+    display: flex;
+    justify-content: space-between;
+  }
+  .city_page_ourLabs_p {
+    font-weight: 600;
+    font-size: 24px;
+    width: auto;
+  }
+  .carouselDiv_lab {
+    margin-top: 4px;
+    width: 100%;
+    position: relative;
+  }
+  .carouselDiv {
+    margin-top: 4px;
+    width: 100%;
+    position: relative;
+  }
+  .hpcw_sec6Heading {
+    font-weight: 600;
+    font-size: 24px;
+    color: #0e3f6c;
+  }
+  .hpcw_sec6Para {
+    padding-top: 15px;
+    font-weight: 400;
+    font-size: 18px;
+    color: #000000;
+    font-family: "Poppins";
+  }
+  .readMoreDiv {
+    position: relative;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding-bottom: 50px;
+  }
+  .readMoreDiv p {
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    color: #000000;
+  }
+  .readMoreDiv h2,
+  .readMoreDiv h3,
+  .readMoreDiv h4 {
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 600;
+    font-size: 24px;
+    color: #0e3f6c;
+    margin: 10px 0px;
+  }
+  .readMoreDiv ul li::before {
+    color: #3ec8c8;
+    font-weight: 700;
+    display: inline-block;
+    font-size: 2rem;
+    content: "";
+    background: #31ccb0;
+    width: 7px;
+    height: 7px;
+    border-radius: 61%;
+    margin-left: -1em;
+    margin-right: 1rem;
+  }
+
+  .readMoreDiv ul li {
+    list-style: none;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    padding: 0px 16px;
+    color: #2e2e2e;
+  }
+  .readMoreDiv table{
+    border: 1px solid black;
+  }
+  .readMoreDiv table tr td{
+    border: 1px solid black;
+    padding: 5px;
+    font-size: 14px;
+  }
+  .normal_text {
+    font-size: 16px !important;
+    font-family: "Poppins";
+    color: #a2a2a2;
+  }
+  .citypage_container_faq {
+    max-width: 1250px;
+    margin: auto;
+  }
+  .citypage_seeall {
+    font-size: 18px;
+    color: #2f3032;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  .readMoreDiv {
+    padding: 0px;
+  }
+
+  /* imaging */
+  .carouselDiv_scan {
+    max-width: 1250px;
+    margin: auto;
+    display: block;
+    padding: 16px 0px;
+    /* margin-left: 16px; */
+    position: relative;
+  }
+  .carouselDiv_lab_collection {
+    max-width: 1250px;
+    margin: auto;
+    display: block;
+    padding: 16px 0px;
+    position: relative;
+    /* margin-left: 16px; */
+  }
+  .imaging__card {
+    width: 91%;
+    border-radius: 15px;
+    margin: 4px 0;
+    overflow: hidden;
+    border: 1px solid #d9d9d9;
+    background: #fff;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .imaging__card_bikaner {
+    width: 91%;
+    border-radius: 15px;
+    margin: 4px 0;
+    overflow: hidden;
+    border: 1px solid #d9d9d9;
+    background: #fff;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-left: 88px !important;
+  }
+
+  .imaging__card__title {
+    padding: 16px;
+    padding-bottom: 10px;
+  }
+
+  .imaging__card__title p {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .imaging__card__info {
+    padding: 16px;
+    padding-bottom: 10px;
+    gap: 15px;
+  }
+
+  .imaging__card__point {
+    display: flex;
+    align-items: center;
+  }
+
+  .imaging__card__point p {
+    margin-left: 8px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .imaging__card__btn button {
+    padding: 10px;
+    width: 100%;
+    background-color: rgb(224, 6, 70);
+    color: #fff;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 24px;
+    cursor: pointer;
+  }
+  .citypage_container3 {
+    position: relative;
+    max-width: 1250px;
+    margin: auto;
+  }
+}
+
+.city_page_faq_container {
+  max-width: 1250px;
+  margin: auto;
+}
+
+.carouselDiv_collection {
+  margin-block: 3rem;
+  width: 90%;
+  margin-inline: auto;
+  position: relative;
+}
+
+@media (min-width: 601px) and (max-width: 1100px) {
+  .readMoreDiv {
+    padding: 16px;
+  }
+  .citypage_container_faq {
+    padding: 16px;
+    margin: auto;
+  }
+  .citypage_container_div {
+    padding: 16px;
+    margin: auto;
+  }
+  .citypage_package_container .citypage_package_container_lab {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px;
+  }
+  .citypage_container {
+    padding: 16px;
+  }
+  .citypage_container3 {
+   padding: 16px;
+  }
+  .imaging__card_bikaner {
+    margin-left: 160px !important;
+  }
+  .carouselDiv_lab_collection{
+    padding: 12px;
+  }
+  .citypage_heading_h1 {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 36px;
+    color: #0e3f6c;
+    padding: 0px 16px;
+  }
+}

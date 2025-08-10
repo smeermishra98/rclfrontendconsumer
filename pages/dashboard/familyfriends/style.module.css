@@ -1,0 +1,24 @@
+.member__main__section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1050px;
+  width: 100%;
+  margin: 0 auto;
+}
+.member__header{
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+@media (max-width: 480px) {
+  .member__header {
+    display: none;
+  }
+
+  .member__main__section {
+    display: unset;
+  }
+}

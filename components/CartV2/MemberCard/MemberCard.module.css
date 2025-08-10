@@ -1,0 +1,67 @@
+.memberCardCont {
+  display: flex;
+  align-items: center;
+  background: #F6F6F6;
+  border-radius: 10px;
+  border: none;
+  padding: 2px 4px;
+  position: relative;
+  cursor: none;
+}
+
+.memberNameAgeGender {
+  font-family: 'Jost';
+  font-weight: 400;
+  font-size: 14px;
+  display: flex;
+}
+
+.memberName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: calc(90vw - 32px - 200px);
+  white-space: nowrap;
+  display: block;
+  text-transform: capitalize;
+}
+
+.memberEdit {
+  position: absolute;
+  right: 20px;
+  padding: 0 2rem;
+  background: white;
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 19px;
+  text-decoration-line: underline;
+  color: #2E2E2E;
+  border-radius: 4px;
+}
+
+@media screen and (min-width:901px) {
+  .memberCardCont {
+    border-radius: 5px;
+    border: none;
+    padding: 2px 4px;
+    cursor: pointer;
+  }
+
+  .memberNameAgeGender {
+    font-weight: 500;
+    font-size: 1.5rem;
+  }
+
+  .memberName {
+    max-width: 300px;
+  }
+
+  .memberEdit {
+    font-size: 1.4rem;
+    font-weight: 500;
+    right: 12px;
+    padding: 0.4rem 2rem;
+    cursor: pointer;
+  }
+}

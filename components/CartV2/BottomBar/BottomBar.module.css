@@ -1,0 +1,84 @@
+  .bottom__bar__main__cont {
+    position: fixed;
+    z-index: 10;
+    bottom: 0;
+    left: 0;
+    right: 0;
+  }
+
+  .bottom__bar__payment__container {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff;
+    border-radius: 10px 10px 0 0;
+    padding: 10px 16px;
+  }
+
+  .bottom__bar__left {
+    display: flex;
+    flex-direction: column;
+    /* gap: 6px; */
+  }
+
+  .bottom__bar__left>h2 {
+    font-family: "Bebas Neue";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+
+    color: #2e2e2e;
+  }
+
+  .bottom__bar__left>div {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    /* gap: 7px; */
+
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 20px;
+
+    color: #a7a7a7 !important;
+  }
+
+  .bottom__bar__right>button {
+    padding: 10px 18px;
+    border-radius: 10px;
+    background: #e5184e;
+    color: #fff;
+    cursor: none;
+    border: 0;
+    outline: none;
+
+    font-weight: 500;
+    font-size: 14px;
+    width: 130px;
+  }
+
+  .bill__summary__highlight {
+    animation: highlight-border 2s linear 0ms backwards;
+    border: 2px solid #f6f6f6;
+  }
+
+  @keyframes highlight-border {
+    50% {
+      border-color: #FFB452;
+      /* border-color: #FFD02F; */
+      /* border-color: #fde6bc; */
+    }
+
+    100% {
+      border-color: #f6f6f6;
+    }
+  }
+
+  @media screen and (min-width:769px) {
+    .bottom__bar__main__cont {
+      display: none;
+    }
+  }

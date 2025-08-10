@@ -1,0 +1,85 @@
+.container {
+  width: 100%;
+  height: auto;
+  margin: 2.4rem 0;
+}
+.headingDiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.heading {
+  /* font: normal normal 600 24px/35px Jost; */
+  font-weight: 600;
+  font-size: 1.6rem;
+  line-height: 1.8rem;
+  color: #2e2e2e;
+  margin-bottom: 1.2rem;
+  width: 100%;
+}
+.clearAll {
+  text-decoration: underline;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #707070;
+  margin-right: 2.7rem;
+  min-width: max-content;
+  cursor: pointer;
+  margin-bottom: 1.2rem;
+}
+.resultBar {
+  height: 4.2rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  /* border: 1px solid #a7a7a7; */
+  border-width: 0;
+  border-style: dotted;
+  border-color: rgba(0, 0, 0, 0.12);
+  border-width: thin;
+  border-bottom: none;
+  border-radius: 2px;
+}
+.resultBar:hover {
+  background: #efefef 0% 0% no-repeat padding-box;
+}
+.resultBarLeftIcon {
+  margin-left: 1rem;
+  margin-right: 1rem;
+  color: #a7a7a7;
+  font-size: 2rem;
+}
+.resultBarName {
+  font-size: 1.6rem;
+  color: #a7a7a7;
+  width: 100%;
+  cursor: grab;
+}
+.resultBarRemove {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: #e5184e;
+  margin: 0 1.2rem;
+  cursor: pointer;
+}
+.resultBarRightIcon {
+  color: #707070;
+  font-size: 2.5rem;
+  margin-right: 2rem;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 480px) {
+  .clearAll {
+    margin-right: 1.5rem;
+  }
+  .resultBar {
+    height: 5rem;
+    border-bottom: 1px dotted rgba(0, 0, 0, 0.12);
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+  .resultBarLeftIcon {
+    font-size: 4rem;
+  }
+}

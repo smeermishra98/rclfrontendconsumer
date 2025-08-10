@@ -1,0 +1,14 @@
+.searchDesktop {
+    max-width: 1040px;
+    margin: 0 auto;
+
+    &__results {
+        margin-bottom: 100px;
+        &__shimmerCardsContainer {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            padding-top: 40px;
+        }
+    }
+}

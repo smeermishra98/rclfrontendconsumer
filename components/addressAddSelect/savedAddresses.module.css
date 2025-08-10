@@ -1,0 +1,62 @@
+.head {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 1.8rem;
+  line-height: 2.6rem;
+  color: #2b2b2b;
+}
+.subHead {
+  font-family: "Jost";
+  font-size: 1.4rem;
+  color: #707070;
+}
+.addresses {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  row-gap: 2rem;
+  background: white;
+}
+.addressCont {
+  border: 1px solid #e1ebed;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+}
+.selectedAddress {
+  background-color: #ebf1f7;
+}
+.selectedAddressRadio {
+  color: #31ccb0;
+}
+.addressDetails {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+}
+.addressHead {
+  font-size: 1.7rem;
+  font-weight: 500;
+}
+.addressPara {
+  font-size: 1.5rem;
+  color: #a2a2a2;
+}
+.rightSide {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  row-gap: 1rem;
+}
+.addressEdit {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 1.4rem;
+  text-decoration-line: underline;
+  color: #2e2e2e;
+  text-align: center;
+}

@@ -1,0 +1,478 @@
+/* .conatactUsNew-Main_div{
+  height: 90vh;
+  margin-bottom: 9rem;
+} */
+
+.contactIconsDiv > span {
+  width: 37%;
+
+}
+
+.contactUsNew {
+  max-width: 1250px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 1rem 0 6rem 0;
+  display: flex;
+}
+.success {
+  color: green;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+.contactUsdiv1 {
+  display: flex;
+  flex-direction: column;
+  /* border: 2px solid; */
+  width: 50%;
+}
+.underdiv1 {
+  /* border:2px solid; */
+  margin: 24px;
+  width: 85%;
+}
+.contactUsdiv2 {
+  display: flex;
+  /* border: 2px solid; */
+  width: 50%;
+  justify-content: space-around;
+  /* padding-bottom: 3rem; */
+}
+.contactUsdiv2 .Login__Button {
+  outline: none;
+
+  border: none;
+
+  background: transparent;
+  color: #fff;
+}
+.contactUsdiv2 .hide {
+  display: none;
+}
+
+.contactUsdiv2 .react-responsive-modal-modal.react-responsive-modal-modal {
+  padding: 0px !important;
+}
+
+.contactUsdiv2 .show {
+  display: block;
+}
+
+.contactUsdiv2 .LoginFormDivHome {
+  display: flex;
+  flex-direction: row;
+  width: 85%;
+  border-radius: 10px;
+  border: 1px solid #e5edef;
+  /* box-shadow: 5px 5px 15px rgb(0 0 0 / 12%); */
+  height: 90%;
+  margin-top: 30px;
+  position: relative;
+}
+.contactUsdiv2 .LoginFormDivHome:hover {
+  box-shadow: 5px 5px 15px rgb(0 0 0 / 12%);
+  border: 0;
+}
+.para1 {
+  font-size: 1.5rem;
+  margin-top: -15px;
+  margin-bottom: 15px;
+  opacity: 1;
+  font-weight: 500;
+  color: #a7a7a7;
+}
+.para2 {
+  font-size: 18px;
+  /* font-family: normal; */
+  opacity: 1;
+}
+.contactUsdiv2 .LoginFormDivHome > .lpImagingFormDiv .form_div > h4 {
+  color: #0e3f6c;
+}
+
+.contactUsdiv2 .LoginFormDivHome > .lpImagingFormDiv .form_div > p {
+  color: #746e6e !important;
+}
+
+.contactUsdiv2 .LoginFormDivHome > .lpImagingFormDiv .form__div {
+  background-color: white;
+}
+
+.contactUsdiv2 .LoginFormDivHome > .lpImagingFormDiv .lastInput {
+  border: 1px solid #cbc7c7;
+}
+
+.contactUsdiv2 .LoginFormDivHome > .login-form > input {
+  margin-bottom: 1rem;
+  padding: 0.8rem 1rem !important;
+  font-size: 1.1rem;
+  width: 90%;
+  border: 1px solid #eee;
+  font-size: 14px;
+  height: 40px;
+}
+.contactUsdiv2 .LoginFormDivHome > .login-form {
+  font-family: "Jost", sans-serif;
+  display: flex;
+
+  background: #F5F5F5;
+
+  justify-content: center;
+  z-index: 0;
+  overflow: hidden !important;
+  width: 100%;
+  /* margin-left: 40px; */
+  /* outline: 1px solid #c5c5c5; */
+  border-radius: 10px;
+  box-shadow: 5px 5px 15px #00000029;
+}
+.contactUsdiv2 .login-form > h2 {
+  margin-bottom: 15px;
+  color: #0e3f6c;
+}
+.contactUsdiv2 .login-form > button {
+  background-color: #e5184e;
+  width: 90% !important;
+  height: 48px;
+  box-shadow: 0px 3px 6px #00000029;
+  border: none;
+  margin-left: 0px;
+}
+.contactUsdiv2 .btn {
+  font-size: 18px;
+  color: white;
+  font-family: "Jost", sans-serif;
+}
+
+.contactUsdiv2 .errors {
+  color: red;
+  font-size: 14px;
+  margin: 8px 3px;
+  text-transform: capitalize;
+}
+.contactUsdiv2 .disable {
+  cursor: not-allowed;
+}
+
+.contactUsdiv2.login-container {
+  width: 100%;
+  /* position:relative; */
+  display: flex;
+  flex-direction: row;
+  max-height: max-content;
+  align-items: center;
+  justify-content: center;
+}
+.contactdetails {
+  width: 100%;
+  height: fit-content;
+  border-top: 1px solid #a7a7a7;
+  margin-top: 4rem;
+}
+
+/* .userInput{
+    display: flex;
+    justify-content: center;
+  } */
+/* .contactUsdiv2 .login-container > input {
+  margin: 4px;
+  width: 100%;
+  height: 50px;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border: 1px solid #e3e3e3;
+  opacity: 1;
+  border-radius: 1px;
+  text-align: center;
+  font-family: 'Jost', sans-serif;
+  font-size: 2.1rem;
+} */
+.contactUsdiv2 .smallImage {
+  right: 42px;
+  top: 33px;
+  display: flex;
+  position: relative;
+  height: 150px;
+  width: 100px;
+  display: none;
+}
+
+.underdiv1 > h2{
+  color: black;
+  font-family: 'Jost', sans-serif;
+  font-size: 2.4rem;
+  font-weight: 600;
+}
+.underdiv1 > p {
+  font-family: "Jost", sans-serif;
+  text-align: justify;
+}
+
+.frenchiseBannerNew{
+  display: flex;
+  margin: 4rem auto;
+  max-width: 1250px;
+}
+.form__div .opt_Div {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin-bottom: 9px;
+  /* margin-top: 5px; */
+  margin: 1rem 0;
+  height: 25px;
+}
+.modal-form input {
+  margin-bottom: 1rem;
+  padding: 0 !important;
+  /* font-size: 1.1rem; */
+  width: 500px;
+  border: 1px solid #eee;
+  font-size: 14px;
+}
+.watsap {
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin-left: 1.5rem;
+  margin-right: 5px;
+  height: -webkit-fit-content;
+  height: -moz-fit-content;
+  height: fit-content;
+  margin-top: 5px;
+}
+.wtsappIcon {
+  font-size: 2.5rem;
+  color: #2bcc57;
+  margin-bottom: 0rem;
+}
+.textt {
+  font-size: 16px;
+  margin-top: 3px;
+  font-family: "Jost";
+  color: #858585;
+}
+.contactUsdiv2 .modal-form .cityList {
+top: 298px;
+}
+
+.contactUsdiv2 .modal-form .citySelect > input {
+  height: 30px;
+  margin-bottom: 0px;
+  font-size: 2rem;
+ border: none;
+  margin-left: 0rem;
+  
+}
+/* .ForMargin{
+  margin-bottom: 1rem;
+} */
+
+.contactUsdiv2 .modal-form .inputDiv > input {
+  border: none;
+  width: 90%;
+  height: 25px;
+  font-size: 2rem;
+  font-family: "Jost";
+  margin-top: 10px;
+}
+.contactUsdiv2 .modal-form .locIcon {
+  margin-bottom: 0rem;
+  font-size: 2.3rem;
+  color: gray;
+  width: 45px;
+  margin-left: 14px;
+}
+
+.contactIconsDiv {
+  display: flex;
+  /* align-items: center;
+  justify-content: sp;
+  font-size: 1.3rem; */
+  /* /* margin-bottom: 12px; */
+  margin-top: 2rem;
+  align-items: baseline !important;
+}
+.contactIconsDiv .phone{
+  font-size: 1.8rem;
+  display: flex;
+  place-items: flex-start;
+  flex-direction: row-reverse;
+  font-weight: 400;
+  color: grey;
+}
+.contactIconsDiv .phone-1 {
+  font-size: 16px;
+  color: grey;
+  font-weight: 600;
+  display: flex;
+  place-items: flex-end;
+  width: 60%;
+}
+.contactIconsDiv .spa {
+  margin-left: 2rem;
+}
+/* .contactIconsDiv>a{
+  font-size: 16px;
+  color: rgb(110, 104, 104);
+} */
+.contactIconsDiv .spa2 {
+  margin-left: 2rem;
+}
+.contactIconsDiv .spa3 {
+  margin-left: 2rem;
+}
+
+.A-tag {
+  font-size: 16px;
+  color: grey;
+  font-weight: 500;
+}
+.contactUsdiv2 .numIcon {
+  width: 45px;
+}
+.contactUsdiv2 .userIcon {
+  width: 45px;
+}
+/* .followUs__link{
+  font-size: 14px;
+  border: 1px solid;
+  display: flex;
+  width: 23px;
+  padding: 4px;
+  background: #0a406b;
+  border-radius: 50%;
+  color: #fff;
+  margin-right: 13px;
+} */
+
+
+@media(max-width: 1300px){
+  .contactUsdiv2 .modal-form .cityList {
+    top: 263px;
+  }
+}
+
+/* @media(max-width: 770px){
+  .contactUsdiv2 .modal-form .cityList {
+    top: 35rem;
+    width: 84%;
+  }
+} */
+
+@media (max-width: 780px){
+  .underdiv1 {
+    /* border: 2px solid; */
+    margin: 0px 24px;
+    width: 85%;
+}
+.contactUsdiv2 .modal-form .cityList {
+    top: 278px;
+}
+}
+
+@media (max-width: 698px) {
+  /* .contactUsdiv2 .modal-form .cityList {
+    top: 36rem;
+    width: 86%;
+  } */
+
+  .frenchiseBannerNew{
+    display: flex;
+    flex-direction: column-reverse;
+    margin-bottom: 6rem;
+  }
+.frenchiseImg{
+  display: flex;
+  justify-content: center;
+  /* border: 1px solid; */
+  margin-top: -6rem;
+  margin-bottom: 2rem;
+}
+.frenchiseImg img{
+  width: 80%;
+}
+  .frenchiseBannerNew img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0rem 0;
+    margin-bottom: 4rem;
+  }
+  .conatactUsNew-Main_div {
+    height: 100%;
+  }
+  .contactIconsDiv {
+    display: flex;
+    align-items: center;
+    justify-content: sp;
+    font-size: 1.9rem;
+    /* margin-bottom: 12px; */
+    margin-top: 2rem;
+  }
+  .contactUsNew {
+    display: flex;
+    flex-direction: column;
+    height: -webkit-fit-content;
+    height: -moz-fit-content;
+    height: fit-content;
+    width: -webkit-fit-content;
+    width: -moz-fit-content;
+    width: fit-content;
+    width: 100%;
+  }
+  .contactUsdiv1 {
+    display: flex;
+    width: 100%;
+  }
+  .contactUsdiv2 {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+  }
+  .contactUsdiv2 .LoginFormDivHome {
+    width: 90%;
+  }
+  .contactUsdiv2 .smallImage {
+    display: none;
+  }
+
+  .contactUsdiv2 .LoginFormDivHome > .login-form > input {
+    height: 50px;
+  }
+
+  .para1 {
+    font-size: 2.5rem;
+    font-size: 17px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  /* .contactUsdiv2 .modal-form .cityList {
+    top: 39rem;
+    width: 84%;
+  } */
+  .underdiv1 > h2 {
+    font-size: 20px;
+  }
+  .contactIconsDiv .phone {
+    font-size: 16px;
+  }
+  .form__div > h2{
+    font-size: 20px;
+    margin: 2rem 0;
+    color: black !important
+  }
+  .para1 {
+    font-size: 16px;
+  }
+  .contactUsNew {
+    padding: 24px 0 24px 0;
+  }
+}
+
+@media(max-width:540px) {
+  .contactUsdiv2 .modal-form .cityList {
+    top: 310px;
+    }
+  
+}

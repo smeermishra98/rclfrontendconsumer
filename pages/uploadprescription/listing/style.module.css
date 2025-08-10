@@ -1,0 +1,24 @@
+.prescription__main__section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1050px;
+  width: 100%;
+  margin: 0 auto;
+}
+.prescription___header{
+  position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+@media screen and (max-width: 600px) {
+  .prescription___header {
+    display: none;
+  }
+
+  .prescription__main__section {
+    display: unset;
+  }
+}

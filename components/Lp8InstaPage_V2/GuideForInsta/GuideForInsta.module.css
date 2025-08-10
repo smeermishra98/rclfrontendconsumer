@@ -1,0 +1,102 @@
+.GuideForInsta_container {
+  background: #fafafa;
+}
+.GuideForInsta_container_box {
+  /* display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 2rem; */
+  max-width: 1250px;
+  padding: 24px;
+  margin: auto;
+}
+.GuideForInsta_heading {
+  font-weight: 700;
+  font-size: 29px;
+  color: #2b2b2b;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.GuideForInsta_box {
+  display: flex;
+  justify-content: center;
+  column-gap: 2rem;
+}
+
+.GuideForInsta_aa {
+  border: 1px solid #d9d9d9;
+  border-radius: 10px;
+  width: 280px;
+  height: 415px;
+  padding: 16px;
+}
+
+.counts__icon {
+  min-width: 34px;
+  border-radius: 50%;
+  width: 43px;
+  height: 43px;
+  padding: 10px;
+  background: linear-gradient(223.23deg, #ffffff -39.74%, #dbf5f9 94.44%);
+  color: #000;
+  text-align: center;
+  font: 16px Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.GuideFor_access {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0e3f6c;
+  display: flex;
+  margin: auto 0px;
+}
+
+.GuideFor_content {
+  font-size: 14px;
+  font-weight: 400;
+  color: #2f3032;
+  margin-top: 10px;
+}
+
+.GuideFor_access_all_box {
+  display: flex;
+  column-gap: 10px;
+}
+
+.GuideFor_content li{
+    padding: 5px 0px;
+}
+
+@media (max-width: 780px) {
+  .GuideForInsta_container_box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .GuideForInsta_heading {
+    font-weight: 600;
+    font-size: 18px;
+    color: #2b2b2b;
+    text-align: center;
+    margin-bottom: 16px;
+  }
+  .GuideForInsta_box {
+    display: flex;
+    flex-direction: column;
+    row-gap: 3rem;
+  }
+  .GuideForInsta_aa {
+    border: 1px solid #d9d9d9;
+    border-radius: 10px;
+    width: 300px;
+    height: auto;
+    padding: 16px;
+  }
+}

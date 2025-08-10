@@ -1,0 +1,149 @@
+.docLogin {
+  width: 40rem;
+}
+
+.formParent {
+  margin: 3rem auto;
+  width: 87%;
+}
+
+.disabled {
+  background: #76b4ec !important;
+  cursor: not-allowed !important;
+}
+.form_input {
+  height: 4.5rem;
+  background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border: 0.5px solid #a2a2a2;
+  border-radius: 5px;
+  opacity: 1;
+  font-size: 16px;
+  padding-left: 2rem;
+  font-family: 'Poppins';
+  color: #050505;
+}
+
+.form_input::placeholder,
+.grey {
+  color: #9e9696;
+  font-size: 16px;
+}
+
+.cityList {
+  border: 1px solid gainsboro;
+  position: absolute;
+  width: 100%;
+  font-variant: JIS04;
+  width: 1;
+  top: 6.5rem;
+  background: #fbf9f9;
+  z-index: 1;
+  border-radius: 0px 0px 5px 5px;
+}
+
+.cityLIstLP {
+  padding: 1rem;
+  cursor: pointer;
+}
+
+.cityLIstLP:hover {
+  background-color: #f2ebeb;
+}
+
+.form_header {
+  display: flex;
+  text-align: center;
+  align-items: center;
+  font-size: 24px;
+  font-weight: 500;
+  margin: 16px 0px;
+  column-gap: 10px;
+}
+.form_header_desktop{
+  display: flex;
+  text-align: center;
+  align-items: center;
+  font-size: 24px;
+  font-weight: 500;
+  margin: 16px 0px;
+  column-gap: 10px;
+  font-style: normal;
+  justify-content: space-between;
+}
+.cur_pointer {
+  cursor: pointer;
+}
+.text_dark {
+  color: #050505;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+}
+.form_name_text {
+  font-size: 14px;
+  color: #050505;
+}
+.form_inputfield {
+  font-size: 16px;
+  color: #a2a2a2;
+  display: flex;
+  flex-direction: column;
+  margin-top: 2rem;
+}
+
+.button_enable {
+  width: 100%;
+  height: 4.5rem;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  background: #0e416b;
+  border-radius: 10px;
+  margin-top: 2rem;
+  cursor: pointer;
+}
+.form_error {
+  color: #ff0000;
+  font-weight: 500;
+}
+
+.normal_text {
+  font-size: 16px !important;
+  font-family: 'Poppins';
+  color: #050505;
+  height: 4.5rem;
+}
+@media (max-width: 480px) {
+  .docLogin {
+    width: 100vw;
+  }
+
+  .formParent {
+    margin: 3rem auto;
+    width: 91%;
+    position: relative;
+    top: 0;
+    left: 0;
+    transform: none;
+  }
+  .cur_pointer {
+    cursor: none;
+    font-size: 14px;
+  }
+  .form_header {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 16px 0px;
+    column-gap: 10px;
+  }
+  .text_dark {
+    color: #050505;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+  }
+}

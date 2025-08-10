@@ -1,0 +1,193 @@
+
+.rightside_section .lpForm {
+  position: sticky;
+  top: 7rem;
+}
+
+.rightside_section {
+  width: 100%;
+  position: sticky;
+  align-self: self-start;
+  top: 12rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.booking_Razordiv {
+  width: 90%;
+  padding: 17px;
+  margin: 1rem auto;
+  background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+  border: 0.5px solid var(--unnamed-color-a7a7a7);
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border: 0.5px solid #e6e7e8;
+  opacity: 1;
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  border-radius: 5px;
+  flex-direction: column;
+}
+
+.booking_RazordivM {
+  width: 90%;
+  padding: 17px;
+  margin: 1rem auto;
+  background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+  border: 0.5px solid var(--unnamed-color-a7a7a7);
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border: 0.5px solid #e6e7e8;
+  opacity: 1;
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  border-radius: 5px;
+  flex-direction: column;
+}
+.topRazor {
+  display: flex;
+  justify-content: space-between;
+  font-size: 2rem;
+  align-items: center;
+}
+
+.offerprice {
+  font-size: 3.5rem;
+  font-weight: 600;
+}
+
+.textblueBold {
+  color: #0e3f6c;
+  font-weight: 600;
+}
+
+.textblackBold {
+  color: #2e2e2e;
+}
+
+.textSecondary {
+  color: #31ccb0;
+}
+
+.sellingPrice {
+  text-decoration: line-through;
+  color: #a7a7a7;
+}
+
+.guidelines {
+  font-size: 1.3rem;
+  color: #827878;
+}
+
+.note {
+  text-align: left;
+  /* font: normal normal normal 20px/29px Jost; */
+  letter-spacing: 0px;
+  color: #31ccb0;
+  opacity: 1;
+
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.btn_neon {
+  background: #47cacc;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 1rem;
+  border-radius: 5px;
+}
+
+.btn_neon2 {
+  border-radius: 0 !important;
+}
+.borderBook {
+  border: 1px solid #eee;
+  margin: 1rem 0;
+}
+.priceBreakParent {
+  color: #707070;
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.priceBreakParent2 {
+  font-weight: 400 !important;
+}
+
+.pbpMargin {
+  margin: 10px 0;
+}
+
+.rightSidediv_booking {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  justify-content: flex-end;
+  font-weight: 500;
+}
+
+.booking_Razordiv {
+  width: 90%;
+  padding: 17px;
+  margin: 1rem auto;
+  background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+  border: 0.5px solid var(--unnamed-color-a7a7a7);
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border: 0.5px solid #e6e7e8;
+  opacity: 1;
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  border-radius: 5px;
+  flex-direction: column;
+}
+.price_Break {
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  justify-content: space-between;
+  background: #f8f7f7e7;
+  padding: 6px;
+}
+
+.price_Break > svg {
+  color: rgb(0, 255, 255);
+}
+
+.nav_list {
+  width: 1250px !important;
+  display: flex;
+  margin: auto;
+}
+
+.nav_list > li {
+  list-style: none;
+}
+
+.textpink {
+  color: #e5184e;
+  margin: 1rem;
+  font-weight: 600;
+}
+
+.add_tocart {
+  border: 1px solid;
+  font-size: 2rem;
+  padding: 1rem 5rem;
+  color: #ffff;
+  cursor: pointer;
+  border-radius: 5px;
+  text-align: center;
+  background: #e5184e;
+}
+
+.couponCodeError {
+  font-size: 14px;
+  color: red;
+}

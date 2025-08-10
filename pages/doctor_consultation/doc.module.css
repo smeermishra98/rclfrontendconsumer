@@ -1,0 +1,213 @@
+.textThank {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #f5f5f5;
+  padding: 50px 0;
+  width: 97.9vw;
+  margin: auto;
+}
+
+.textThank p {
+  color: black;
+  font-size: 2.4rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.logoDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  /* margin-top: -37px; */
+}
+
+.logoDiv img {
+  margin: 50px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  max-width: 150px;
+  height: auto;
+}
+
+.errorMsg {
+  color: red !important;
+}
+
+.container {
+  width: 100%;
+  padding: 40px 0;
+}
+
+.drContainer {
+  width: 426px;
+  height: 168px;
+  margin: auto;
+  padding: 24px;
+  background-color: #fff;
+  border-radius: 10px;
+}
+
+.drContainer p {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 26.01px;
+}
+
+.drContainer > p > b {
+  font-weight: 500;
+}
+
+.drContainer__btns {
+  margin-top: 24px;
+  display: flex;
+  gap: 28px;
+}
+
+.drContainer__btns button {
+  flex: 1;
+  width: 176px;
+  height: 44px;
+  border: 1px solid #A7A7A7;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 400;
+}
+
+.drContainer__btns button:first-child {
+  background-color: #fff;
+  color: #000;
+}
+
+.drContainer__btns button:last-child {
+  background-color: #E00646;
+  color: #fff;
+}
+
+.dr__confirm {
+  width: 426px;
+  height: 274px;
+  margin: auto;
+  padding: 24px;
+}
+
+.dr__confirm-img {
+  width: 218px;
+  height: 116px;
+  margin: auto;
+  position: relative;
+}
+
+.dr__confirm-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: auto;
+}
+
+.dr__message {
+  text-align: center;
+  margin-top: 24px;
+}
+
+.dr__message p {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+}
+
+.drThanks {
+  width: 426px;
+  height: 216px;
+  margin: auto;
+  padding: 24px;
+}
+
+.dr__thanks {
+  width: 126.24px;
+  height: 118px;
+  margin: auto;
+  position: relative;
+}
+
+.dr__loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media screen and (max-width: 768px) {
+  .container {
+    width: 100%;
+    /* padding: 30px 0; */
+  }
+
+  .drContainer {
+    width: 266px;
+    height: 139px;
+    padding: 20px;
+  }
+
+  .drContainer p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .drContainer__btns {
+    margin-top: 20px;
+    gap: 9px
+  }
+
+  .drContainer__btns button {
+    width: 108px;
+    height: 40px;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+  }
+
+  .dr__confirm {
+    width: 261px;
+    height: auto;
+    margin: auto;
+    padding: 20px;
+  }
+
+  .dr__confirm-img {
+    width: 109.38px;
+    height: 58px;
+    margin: auto;
+    position: relative;
+  }
+
+  .dr__message {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  
+  .dr__message p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .drThanks {
+    width: 261px;
+    height: 147px;
+    padding: 20px;
+  }
+
+  .dr__thanks {
+    width: 71px;
+    height: 66.37px;
+    position: relative;
+  }
+}

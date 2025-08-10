@@ -1,0 +1,364 @@
+.checkout__offers__container {
+  width: 90%;
+  margin: 25px auto;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 6px #00000014;
+  border-radius: 5px;
+  opacity: 1;
+  padding: 20px 0 0px 0;
+}
+
+.checkout__offers__container > h4 {
+  font-size: 24px;
+  color: #2e2e2e;
+  padding: 0 16px;
+}
+
+.checkout__offers__container > p {
+  font-size: 18px;
+  color: #707070;
+  padding: 0 16px 20px 16px;
+}
+
+.chekout__offers__mono__slide {
+  border-top: 1px solid #a39f9f;
+}
+
+.checkout__inner__coupon__slide {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 16px;
+}
+
+.checkout__coupon__left__panel {
+  display: flex;
+  align-items: center;
+}
+
+.checkout__coupon__image {
+  width: 16px;
+  height: 16px;
+}
+
+.checkout__coupon__image > img {
+  height: 100%;
+  width: 100%;
+}
+
+.checkout__coupon__head__text {
+  display: flex;
+  flex-direction: column;
+  margin: 0 0 0 20px;
+}
+
+.checkout__coupon__head__text > p {
+  font-size: 18px;
+  font-family: jost;
+  color: #2e2e2e;
+}
+
+.checkout__coupon__input {
+  font-size: 16px;
+  font-family: jost;
+  color: #2e2e2e;
+  cursor: pointer;
+}
+.checkout__coupon__remove {
+  color: #e5184e;
+  font-weight: 500;
+  font-size: 1.5rem;
+}
+
+.checkout__max__discount__entries {
+  display: flex;
+  flex-direction: column;
+}
+
+.checkout__disc__input__parent {
+  display: flex;
+  align-items: unset;
+  justify-content: space-between;
+  padding-left: 32px;
+  margin-top: 10px;
+}
+
+.checkout__max__disc_mono {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.checkout__max__disc_mono > div {
+  display: flex;
+  align-items: center;
+  width: 240px;
+}
+
+.checkout__max__disc_mono > div > p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+  /* identical to box height */
+
+  color: #2e2e2e;
+  margin-left: 10px;
+}
+
+.checkout__max__disc_mono:first-child {
+  border-bottom: 1px solid #e1ebed;
+}
+
+.checkout__max__disc_mono > p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 17px;
+  margin-left: 12px;
+  color: #31ccb0;
+  padding: 5px 0px;
+  width: 200px;
+}
+
+.checkout__max__disc_mono {
+  font-size: 13px;
+  font-family: jost;
+  color: #2e2e2e;
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.checkout__max__disc_mono > span {
+  font-size: 13px;
+  font-family: jost;
+  color: #31ccb0;
+}
+
+.checkout__max__discount__entries {
+  display: flex;
+  flex-direction: column;
+}
+
+.checkout__max__discount__wrapper {
+  width: 100%;
+  padding: 10px 5%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid #a39f9f;
+}
+
+.checkout__max__discount__wrapper > p {
+  font-size: 15px;
+  font-family: jost;
+  color: #2e2e2e;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+  /* identical to box height */
+  padding-top: 10px;
+  color: #2e2e2e;
+}
+
+.checkout__max__discount__wrapper > p > span {
+  display: flex;
+  align-items: center;
+}
+.checkout__max__discount__wrapper > p > span > p {
+  padding-left: 16px;
+}
+
+@media screen and (max-width: 768px) {
+  .checkout__offers__container {
+    width: 90%;
+    margin: 0 auto;
+    background: #ffffff 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 6px #00000014;
+    border-radius: 5px;
+    opacity: 1;
+    padding: 20px 0 0px 0;
+  }
+
+  .checkout__offers__container > h4 {
+    font-size: 16px;
+    color: #2e2e2e;
+    padding: 0 16px;
+  }
+
+  .checkout__offers__container > p {
+    font-size: 12px;
+    color: #707070;
+    padding: 0 16px 20px 16px;
+  }
+
+  .chekout__offers__mono__slide {
+    border-top: 1px solid #a39f9f;
+  }
+
+  .checkout__inner__coupon__slide {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 16px;
+  }
+
+  .checkout__coupon__left__panel {
+    display: flex;
+    align-items: center;
+  }
+
+  .checkout__coupon__image {
+    width: 16px;
+    height: 16px;
+  }
+
+  .checkout__coupon__image > img {
+    height: 100%;
+    width: 100%;
+  }
+
+  .checkout__coupon__head__text {
+    display: flex;
+    flex-direction: column;
+    margin: 0 0 0 20px;
+  }
+
+  .checkout__coupon__head__text > p {
+    font-size: 14px;
+    font-family: jost;
+    color: #2e2e2e;
+  }
+
+  .checkout__coupon__input {
+    font-size: 12px;
+    font-family: jost;
+    color: #2e2e2e;
+    cursor: pointer;
+  }
+  .checkout__coupon__remove {
+    color: #e5184e;
+    font-weight: 500;
+    font-size: 1.5rem;
+  }
+
+  .checkout__max__discount__wrapper {
+    width: 100%;
+    padding: 10px 5%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid #a39f9f;
+  }
+
+  .checkout__max__discount__wrapper > p {
+    font-size: 15px;
+    font-family: jost;
+    color: #2e2e2e;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 22px;
+    /* identical to box height */
+    padding-top: 10px;
+    color: #2e2e2e;
+  }
+
+  .checkout__max__discount__wrapper > p > span {
+    display: flex;
+    align-items: center;
+  }
+  .checkout__max__discount__wrapper > p > span > p {
+    padding-left: 16px;
+  }
+
+  .checkout__max__discount__entries {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .checkout__disc__input__parent {
+    display: flex;
+    align-items: unset;
+    justify-content: space-between;
+    padding-left: 32px;
+    margin-top: 22px;
+  }
+
+  .checkout__max__disc_mono {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 10px;
+  }
+
+  .checkout__max__disc_mono > div {
+    display: flex;
+    align-items: center;
+    width: 240px;
+  }
+
+  .checkout__max__disc_mono > div > p {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 22px;
+    /* identical to box height */
+
+    color: #2e2e2e;
+    margin-left: 10px;
+  }
+
+  .checkout__max__disc_mono:first-child {
+    border-bottom: 1px solid #e1ebed;
+  }
+
+  .checkout__max__disc_mono > p {
+    font-family: "Jost";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 17px;
+    margin-left: 12px;
+    color: #31ccb0;
+    padding: 5px 0px;
+    width: 200px;
+  }
+
+  .checkout__max__disc_mono {
+    font-size: 13px;
+    font-family: jost;
+    color: #2e2e2e;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    width: 100%;
+  }
+
+  .checkout__max__disc_mono > span {
+    font-size: 13px;
+    font-family: jost;
+    color: #31ccb0;
+  }
+}

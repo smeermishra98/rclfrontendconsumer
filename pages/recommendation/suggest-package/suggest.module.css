@@ -1,0 +1,471 @@
+.container_for_sugested_package {
+  display: flex;
+  flex-direction: column;
+}
+
+.user__details {
+  height: 88px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 5px;
+  justify-content: center;
+  align-items: flex-start;
+  margin: 22px 0 30px;
+  padding: 0 16px;
+}
+
+.user__details > span {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: #2f3032;
+}
+
+.para {
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 18px;
+  color: #2f3032;
+}
+
+.edit_ans {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 18px;
+  color: #0e3f6c;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.forwardarrow {
+  font-size: 18px;
+}
+
+.rec_pack_div {
+  background: #f5f5f5;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.alternate_pack_div {
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.heading_for_packages {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 140%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.alternate_pack {
+  margin-left: 0;
+}
+
+.alternate_pack_wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.arrow {
+  font-size: 26px;
+}
+
+.table {
+  padding: 0 16px;
+  margin: 10px 0 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+/*------------------for table---------------------*/
+.table table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  background: linear-gradient(90deg, #dbf5f9, #edfafc);
+  border-radius: 15px;
+}
+.table table tr th,
+.table table tr td {
+  border-right: 1px solid #d9d9d9;
+  border-bottom: 1px solid #d9d9d9;
+  padding: 10px 16px;
+}
+.table table tr th:first-child,
+.table table tr td:first-child {
+  border-left: 1px solid #d9d9d9;
+}
+.table table tr th {
+  border-top: 1px solid #d9d9d9;
+  text-align: left;
+}
+
+.table td:first-child {
+  width: 70%;
+}
+.table td:nth-child(2),
+.table td:nth-child(3) {
+  width: 15%;
+}
+
+/* top-left border-radius */
+.table table tr:first-child th:first-child {
+  border-top-left-radius: 15px;
+}
+
+/* top-right border-radius */
+.table table tr:first-child th:last-child {
+  border-top-right-radius: 15px;
+}
+
+/* bottom-left border-radius */
+.table table tr:last-child td:first-child {
+  border-bottom-left-radius: 15px;
+}
+
+/* bottom-right border-radius */
+.table table tr:last-child td:last-child {
+  border-bottom-right-radius: 15px;
+}
+
+.table__heading {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 140%;
+}
+
+.table__parameter {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 140%;
+}
+
+.right__check {
+  font-size: 18px;
+  color: #0e3f6c;
+}
+.wrong__check {
+  font-size: 20px;
+  color: #e00646;
+}
+
+.alternate_wrapper > div:first-child {
+  margin-left: 0;
+}
+
+.alternate_wrapper {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ----------why should you buy section css---------*/
+.why_buy_pack_con {
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 130px;
+}
+
+.why_buy_head_div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.why_buy_heading {
+  color: #0e3f6c;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 19px;
+}
+
+.why_buy_para {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #2f3032;
+}
+
+.why_buy_content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 90%;
+  gap: 30px;
+}
+
+.why_buy_points {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.why_buy_points span {
+  color: #1d1617;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 14px;
+}
+
+.why_buy_img_circle {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  background-color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (min-width: 601px) and (max-width: 1100px) {
+  .container_for_sugested_package {
+    flex-direction: row;
+    padding: 0 16px;
+    justify-content: space-between;
+  }
+
+  .rec_pack_div {
+    width: 35%;
+    gap: 24px;
+    background: none;
+    padding: 0;
+  }
+
+  .alternate_pack_div {
+    width: auto;
+    gap: 24px;
+    padding: 0;
+  }
+
+  .alternate_wrapper {
+    gap: 20px;
+  }
+
+  .user__details {
+    height: 104px;
+    margin: 40px 0;
+    gap: 10px;
+  }
+
+  .user__details > span {
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 33px;
+  }
+
+  .para {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 27px;
+  }
+
+  .edit_ans {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    cursor: pointer;
+  }
+
+  .heading_for_packages {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 140%;
+  }
+  .arrow {
+    display: none;
+  }
+  .table {
+    padding: 0;
+    margin: 40px 0;
+  }
+
+  .table__heading {
+    font-size: 20px;
+  }
+
+  .table__parameter {
+    font-size: 18px;
+  }
+
+  .right__check {
+    font-size: 22px;
+  }
+  .wrong__check {
+    font-size: 24px;
+  }
+
+  /* ----------why should you buy section css---------*/
+  .why_buy_pack_con {
+    margin-bottom: 50px;
+    padding: 40px 16px;
+  }
+
+  .why_buy_heading {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .why_buy_img_circle {
+    width: 54px;
+    height: 54px;
+  }
+
+  .why_buy_points span {
+    font-size: 16px;
+    line-height: 19px;
+  }
+
+  .why_buy_content {
+    gap: 40px;
+  }
+
+  .why_buy_head_div {
+    gap: 10px;
+  }
+  .why_buy_para {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .why_buy_points {
+    width: 20%;
+  }
+  .why_buy_points:nth-child(3) {
+    width: 25%;
+  }
+}
+
+@media (min-width: 1101px) {
+  .container_for_sugested_package {
+    flex-direction: row;
+  }
+
+  .rec_pack_div {
+    width: 35%;
+    gap: 24px;
+    background: none;
+    padding: 0;
+  }
+
+  .alternate_pack_div {
+    width: auto;
+    gap: 24px;
+    padding: 0;
+  }
+
+  .alternate_wrapper {
+    gap: 20px;
+  }
+
+  .user__details {
+    height: 104px;
+    margin: 0 0 40px 0;
+    gap: 10px;
+    padding: 0;
+  }
+
+  .user__details > span {
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 33px;
+  }
+
+  .para {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 27px;
+  }
+
+  .edit_ans {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    cursor: pointer;
+  }
+
+  .heading_for_packages {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 140%;
+  }
+  .arrow {
+    display: none;
+  }
+  .table {
+    padding: 0;
+    margin: 40px 0;
+  }
+
+  .table__heading {
+    font-size: 20px;
+  }
+
+  .table__parameter {
+    font-size: 18px;
+  }
+
+  .right__check {
+    font-size: 22px;
+  }
+  .wrong__check {
+    font-size: 24px;
+  }
+  /* ----------why should you buy section css---------*/
+  .why_buy_pack_con {
+    margin-bottom: 50px;
+    padding: 40px 0;
+  }
+
+  .why_buy_heading {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .why_buy_img_circle {
+    width: 54px;
+    height: 54px;
+  }
+
+  .why_buy_points span {
+    font-size: 16px;
+    line-height: 19px;
+  }
+
+  .why_buy_content {
+    gap: 40px;
+    width: 50%;
+  }
+
+  .why_buy_head_div {
+    gap: 10px;
+  }
+  .why_buy_para {
+    width: 74%;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .why_buy_points {
+    width: 20%;
+  }
+  .why_buy_points:nth-child(3) {
+    width: 25%;
+  }
+}

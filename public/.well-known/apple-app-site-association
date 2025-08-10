@@ -1,0 +1,11 @@
+{
+    "applinks": {
+      "apps": [],
+      "details": [
+        {
+          "appID": "5C2G544339.com.redcliffelabs.customer",
+          "paths": ["/search", "/checkout", "/dashboard/orders", "/*/tests/*", "/*/package/*", "/smart-report", "NOT *"]
+        }
+      ]
+    }
+  }

@@ -1,0 +1,132 @@
+.mainContainer {
+  max-width: 1250px;
+  margin-inline: auto;
+  margin-top: 2rem;
+  width: 100%;
+  padding-bottom: 50px;
+}
+
+
+/*css for Booking Id details on cancelledOrderDetail.js component*/
+
+.Container1 {
+  width: 40%;
+  height: auto;
+  margin: auto;
+  background: #FFFFFF 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 6px #00000029;
+  border-radius: 5px;
+  opacity: 1;
+  margin-top: 2rem;
+  /* margin-bottom: 3rem; */
+}
+
+.Container2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.bookingcancelled {
+  margin-top: 2rem;
+}
+
+.bookingHeading {
+  font-size: 3rem;
+  font-weight: 500;
+}
+
+.bookingcancelledIMG {
+  margin-top: 2rem;
+  height: auto;
+  text-align: center;
+}
+
+.BookingId {
+  margin-top: 2rem;
+  font-size: 16px;
+  color: #A2A2A2;
+}
+
+.bookingcancelledERR {
+  padding: 15px;
+  font-size: 15px;
+  color: #E5184E;
+}
+
+.BID {
+  color: #2E2E2E;
+  font-weight: 500;
+}
+
+
+/*css for patient details on cancelledOrderPatientDetail.js component*/
+
+.Container3 {
+  border: 1px solid #FFFFFF;
+  /* margin-left: 20px;
+  width: 70%; */
+  padding: 0 15px 0 10px;
+}
+
+.patientINFOHeading {
+  margin: 3rem auto -1rem;
+  width: 40%;
+}
+
+.patientINFOHeading1 {
+  font-size: 18px;
+  color: #2E2E2E;
+  font-weight: 600;
+}
+
+.patientINFO {
+  font-size: 16px;
+  color: #A2A2A2;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+  line-height: 2.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.patientInfoRow {
+  display: flex;
+  /* gap: 20px; */
+}
+
+.patientInfoRow>span:first-child {
+  width: 100px;
+  flex-shrink: 0;
+}
+
+.patientInfoRow>span:last-child {
+  color: #2E2E2E;
+}
+
+.patientInfoRow>div {
+  color: #2E2E2E;
+}
+
+.patientDetails {
+  color: #2E2E2E;
+  font-weight: 600;
+}
+
+.patientDetails22 {
+  color: #E5184E;
+  font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .Container1 {
+    width: 90vw;
+    margin-top: 2rem;
+    /* margin-bottom: 5rem; */
+  }
+
+  .patientINFOHeading {
+    width: 90%;
+  }
+}

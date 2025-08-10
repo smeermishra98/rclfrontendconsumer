@@ -1,0 +1,116 @@
+.bankButton {
+    display: flex;
+    justify-content: center;
+  }
+  .bankButton > button:hover{
+    /* box-shadow: 0px 2px 10px 5 px #9e9fa0;
+    color:white;
+    outline: 2px solid #0b406b; */
+    background-color: rgb(192, 31, 31);
+  }
+  .bankButton > button{
+        /* color: red; */
+        display: flex;
+        font-size: 20px;
+      justify-content: center;
+      align-items: red;
+      align-items: center;
+      background: red;
+      width: 25%;
+      height: 4.5rem;
+      color: white;
+      margin-top: 10px;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+     
+  }
+  .BankMain{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    /* border: 1px solid; */
+    /* position: absolute; */
+    /* height: 75vh; */
+    top: 50%;
+    /* left: 50%; */
+    transform: translate(-50%, );
+  }
+  .Bank_border{
+    box-shadow: 0px 3px 6px #00000014;
+    border: 0.5px solid #e3e3e3;
+    width: 50%;
+    border-radius: 10px;
+    height: 35rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .bank_details > h2{
+  
+    color: black;
+    padding: 1rem 1rem;
+  
+  }
+  
+  .Bank_border > h1{
+    display: flex;
+      justify-content: center;
+      font-weight: 500;
+      font-size: 3rem;
+      color: #15426d;
+    
+  }
+  
+  .horLinebank{
+    border-bottom: 1px solid gainsboro;
+    padding: 0.5px;
+  }
+  .BankAccountMain{
+    padding: 2rem 4rem;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+  }
+  .BankAcconut{
+    display: flex;
+      justify-content: space-between;
+      flex-direction: row;
+      padding: 1rem 1rem;
+    
+  }
+  
+  .BankAcconut > input{
+    display: flex;
+    justify-content: center;
+    height: 4.5rem;
+    width: 47%;
+    border-radius: 5px;
+    border: 1px solid #e3e3e3;
+    /* align-items: center; */
+    padding: 1rem;
+      
+  }
+  .BankAccount44{
+    width: 47%;
+    border: 1px solid #e3e3e3;
+    padding: 1rem;
+    color: gray;
+    border-radius: 5px;
+    background-color: white;
+  }
+  
+  
+  
+  @media (max-width: 480px) {
+    .Bank_border{
+      box-shadow: 0px 3px 6px #00000014;
+      border: 0.5px solid #e3e3e3;
+      width: 90%;
+      border-radius: 10px;
+      height: 35rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+  }

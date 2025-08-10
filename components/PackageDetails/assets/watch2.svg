@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="91" height="91" viewBox="0 0 91 91">
+  <g id="Group_10457" data-name="Group 10457" transform="translate(-590 -873)">
+    <rect id="Rectangle_2233" data-name="Rectangle 2233" width="91" height="91" transform="translate(590 873)" fill="#f5f5f5"/>
+    <g id="Icons_beat" data-name="Icons/ beat" transform="translate(619 899.5)">
+      <g id="Icons_beat-2" data-name="Icons/ beat">
+        <path id="Path" d="M0,.75H9" transform="translate(12 -0.75)" fill="none" stroke="#e5184e" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+        <path id="Path-2" data-name="Path" d="M.75,6V0" transform="translate(15.75)" fill="none" stroke="#e5184e" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+        <path id="Path-3" data-name="Path" d="M.75.75h0" transform="translate(15.75 9.75)" fill="none" stroke="#e5184e" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+        <path id="Path-4" data-name="Path" d="M.75.75h0" transform="translate(15.75 33.75)" fill="none" stroke="#e5184e" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+        <path id="Path-5" data-name="Path" d="M.75.75h0" transform="translate(27.75 21.75)" fill="none" stroke="#e5184e" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+        <path id="Path-6" data-name="Path" d="M.75.75h0" transform="translate(3.75 21.75)" fill="none" stroke="#e5184e" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+        <path id="Path-7" data-name="Path" d="M13.725,1.237h0a3.564,3.564,0,0,0-5.4,0l-.75.75c-.15.15-.15.15-.3,0l-.75-.75a3.564,3.564,0,0,0-5.4,0h0a4.171,4.171,0,0,0,0,5.7l.9.9,5.25,5.55c.15.15.15.15.3.15l5.25-5.55.9-.9A4.075,4.075,0,0,0,13.725,1.237Z" transform="translate(9.075 16.462)" fill="none" stroke="#e5184e" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+        <circle id="Oval" cx="16.5" cy="16.5" r="16.5" transform="translate(0 6)" fill="none" stroke="#e5184e" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,269 @@
+.redoForm {
+  width: 100%;
+}
+
+.redoForm > .modal_form {
+  background: #f5f5f5;
+}
+
+.redoForm > .modal_form > .redoForm__div {
+  width: 100%;
+  padding: 40px 30px 30px;
+}
+
+.redoForm__div > .redoForm_heading {
+  font-size: 3.2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.redoForm__div > .redoForm_para1 {
+  color: #707070;
+  font-size: 1.8rem;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.redoForm__input {
+  border: 1px solid #e3e3e3 !important;
+  border-radius: 5px;
+}
+
+.numIcon {
+  color: #2e2e2e;
+  font-weight: 600;
+  width: auto;
+  margin-right: 0.5rem;
+  font-size: 1.8rem;
+  margin-left: 15px;
+  margin-right: 14px;
+}
+
+.userIcon,
+.locIcon {
+  color: #a7a7a7;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  width: auto;
+  margin-left: 15px;
+  margin-right: 25px;
+}
+
+.inputDiv {
+  width: 100%;
+}
+
+.inputDiv > input {
+  border: none;
+  outline: none;
+  width: 100%;
+}
+
+.downListIcon {
+  color: #e5184e;
+  font-weight: 600;
+  width: auto;
+  margin-right: 1rem;
+  font-size: 2.8rem;
+  display: flex;
+  align-items: center;
+}
+
+.redoForm .modal_form input {
+  margin-bottom: 0;
+}
+
+.FormError {
+  color: red;
+  font-size: 19px;
+}
+
+.redoForm__div > .redoForminput_div {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4rem;
+}
+
+.form__input,
+.redoForm__input {
+  display: flex;
+  border: 1px solid #e3e3e3;
+  flex-direction: revert;
+  width: 100%;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  height: 50px;
+  background-color: #fff;
+  margin-bottom: 20px;
+}
+
+.redoForm__inputWidth {
+  width: 48% !important;
+  position: relative;
+  overflow: visible !important;
+}
+
+.citySelect > input {
+  width: 91%;
+  font-size: 2rem;
+  padding: 0px;
+  height: 100%;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border-top: 1px solid #ccc;
+  border: 1px solid #e3e3e3;
+  border: none;
+  opacity: 1;
+  font-family: "Jost";
+}
+
+.redoForm__div > button {
+  background-color: #e5184e;
+  font-size: 2.4rem;
+  border: none;
+  outline: none;
+  color: #fff;
+  width: 100%;
+  padding: 15px 0;
+  border-radius: 5px;
+}
+
+.redoForm__div > button:disabled {
+  cursor: not-allowed;
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.inputLabel {
+  display: none;
+}
+
+.redoForm__input > .ErrorPosition {
+  position: absolute;
+  bottom: -28px;
+  white-space: nowrap;
+}
+
+.newcityList {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: #ffffff;
+  margin: 0 auto;
+  position: absolute;
+  top: 5rem;
+  overflow: hidden;
+  border-radius: 5px;
+  left: 0rem;
+}
+
+.cityListVal {
+  border-bottom: 1px solid #e3e3e3;
+  border-left: 1px solid #e3e3e3;
+  border-right: 1px solid #e3e3e3;
+  border-radius: 5px;
+  padding-left: 20px;
+  padding-bottom: 2px;
+}
+
+.newcityList span {
+  font-size: 16px;
+  color: #5a5656;
+  margin-top: 0px;
+}
+
+.displayNone {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .locIcon {
+    margin: 0 10px;
+  }
+}
+
+@media (max-width: 780px) {
+  .newcityList {
+    top: 5.2rem;
+  }
+
+  .citySelect > input {
+    font-size: 2.5rem;
+  }
+
+  .redoForminput_div {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .cityContainer {
+    margin-bottom: 3rem;
+  }
+
+  .display_none {
+    display: none;
+  }
+
+  .redoForm .modal_form input {
+    font-size: 2rem;
+  }
+
+  .inputDiv,
+  .citySelect {
+    padding-left: 15px !important;
+  }
+
+  .redoForm .modal_form input::placeholder {
+    color: #dcdcdc;
+    font-weight: 300;
+  }
+
+  .redoForm__inputWidth {
+    width: 100% !important;
+  }
+
+  .redoForm__inputAge {
+    width: 50% !important;
+  }
+
+  .age_input > input {
+    font-size: 2rem;
+    border-radius: 0px 5px 5px;
+  }
+
+  .redoForm__div > .redoForminput_div {
+    margin-bottom: 0px;
+  }
+
+  .redoForm__div > .redoForminput_div > .citySelect1 {
+    margin-bottom: 3rem !important;
+  }
+
+  .redoForm > .modal_form {
+    background: #ffffff;
+  }
+
+  .inputLabel {
+    display: flex;
+    color: #707070;
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+  }
+
+  .redoForm__div > button {
+    border-radius: 0px;
+  }
+}
+
+@media (max-width: 480px) {
+  .redoForm .form__input,
+  .redoForm__input {
+    height: 40px;
+    margin-top: 5px;
+  }
+
+  .age_input input {
+    width: 90%;
+  }
+}

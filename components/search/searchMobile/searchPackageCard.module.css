@@ -1,0 +1,129 @@
+.packageCard {
+  border: 1px solid #e1ebed;
+  border-radius: 5px;
+  padding: 2rem 0;
+  display: flex;
+  column-gap: 2rem;
+  justify-content: space-between;
+  /* width: 90%; */
+  /* margin: auto; */
+  /* margin-bottom: 20px; */
+}
+.packageCardLeft {
+  /* max-width: 70%; */
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.5rem;
+  font-family: "Jost";
+}
+.packageNameArrow {
+  /* display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-content: flex-start; */
+  margin-left: 2rem;
+}
+.packageName {
+  color: #2b2b2b;
+  font-size: 2rem;
+  line-height: 2.5rem;
+  /* font-weight: 500; */
+  /* white-space: break-spaces; */
+  word-break: break-word;
+  /* width: min-content; */
+  /* margin-left: 2rem; */
+}
+.packageDownArrow {
+  /* font-size: 1.5rem !important; */
+  margin-left: 0.5rem;
+  vertical-align: sub;
+}
+.packageTests {
+  margin-left: 2rem;
+  font-size: 1.5rem;
+  line-height: 2.5rem;
+  font-weight: 500;
+  font-family: "Jost";
+  color: #2b2b2b;
+  display: flex;
+  align-items: center;
+}
+.dot {
+  font-size: 0.5rem !important;
+  color: #707070 !important;
+}
+.packageTestsCount {
+  color: #707070;
+}
+.packageBookedTimes {
+  background: #dbf5f9 0% 0% no-repeat padding-box;
+  border-radius: 0px 5px 5px 0px;
+  width: max-content;
+  padding: 0.5rem 2.5rem 0.5rem 2rem;
+  font-size: 1.2rem;
+  letter-spacing: 0px;
+  color: #2b2b2b;
+  line-height: 2.5rem;
+  font-weight: 400;
+}
+.packageBookedTimesHighlight {
+  background-image: linear-gradient(
+    45deg,
+    transparent,
+    transparent 55%,
+    #cbf0f6 55%,
+    #cbf0f6 70%,
+    transparent 70%,
+    transparent
+  );
+  /* background-image: linear-gradient(
+    45deg,
+    transparent 55%,
+    #afe9f2 55% 70%,
+    transparent 70%
+  ); */
+
+  background-size: 70px;
+  animation: highlight 1.75s linear infinite;
+}
+@keyframes highlight {
+  from {
+    background-position: -70px 0%;
+  }
+  to {
+    background-position: calc(100% + 70px) 0%;
+  }
+}
+.packageBookedCount {
+  font-weight: 500;
+}
+.packageCardRight {
+  display: flex;
+  flex-direction: column;
+  /* row-gap: 0.5rem; */
+  padding-right: 2rem;
+  justify-content: flex-start;
+  align-items: flex-end;
+  min-width: 12rem;
+}
+.packagePrice {
+  text-decoration: line-through;
+  letter-spacing: 0px;
+  color: #939393;
+  font-size: 1.5rem;
+  line-height: 2.5rem;
+  font-weight: 500;
+}
+.packageOfferPrice {
+  /* font: normal normal 600 16px/20px Jost; */
+  color: #2e2e2e;
+  font-size: 2rem;
+  line-height: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  flex-basis: 100%;
+}
+.packageOfferPrice::first-letter {
+  font-weight: 500;
+  color: #707070;
+}

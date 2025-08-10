@@ -1,0 +1,130 @@
+.bookform_box {
+  border: 1px solid #cacac8;
+  border-radius: 10px;
+}
+
+.bookform_innerDiv {
+  margin: 25px 25px 0 25px;
+}
+
+.buttonBox {
+  margin: 0px 25px 25px 25px;
+}
+
+.bookform_priceDiv {
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.offerPrice {
+  /* font-family: "Bebas Neue";
+  font-style: normal; */
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 36px;
+  color: #2e2e2e;
+}
+
+.packagePrice {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  text-decoration-line: line-through;
+  color: #707070;
+}
+
+.discount_div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 81px;
+  height: 78px;
+  background: linear-gradient(
+    180deg,
+    rgba(49, 204, 176, 0.15) 0%,
+    rgba(49, 204, 176, 0) 100%
+  );
+  border-radius: 10px;
+}
+
+.discount {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 29px;
+  color: #000000;
+}
+
+.sampleCollectionCharges_div > p {
+  padding: 15px 0;
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  color: #2b2b2b;
+}
+
+.phelboChargesFree,
+.phelboCharges {
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 26px;
+  color: #31ccb0;
+}
+
+.phelboCharges {
+  font-weight: 500;
+}
+
+.aquaColor {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 26px;
+  color: #31ccb0 !important;
+}
+
+.finalAmount {
+  background: #e6f3ff;
+  padding: 17px 24px;
+  margin: 12px 0;
+}
+
+.noted {
+  display: inline-block;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #a2a2a2;
+  margin-bottom: 25px;
+}
+
+.cardSubFooterHighlight {
+  background-image: linear-gradient(
+    45deg,
+    transparent,
+    transparent 55%,
+    rgba(255, 255, 255, 0) 0,
+    rgba(255, 255, 255, 1) 70%,
+    rgba(255, 255, 255, 0) 0,
+    transparent
+  );
+  animation: highlight 1.75s linear infinite;
+  background-size: 150px;
+  background-repeat: no-repeat;
+}
+
+@keyframes highlight {
+  from {
+    background-position: -150px 0%;
+  }
+  to {
+    background-position: calc(100% + 150px) 0%;
+  }
+}

@@ -1,0 +1,71 @@
+.search {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 1;
+}
+
+.search__inputBox {
+  display: flex;
+  padding: 16px 20px;
+  border: 1px solid #d9d9d9;
+  box-shadow: 0px 4px 10px rgba(139, 139, 139, 0.2);
+  border-radius: 15px;
+  width: 740px;
+  max-width: 90vw;
+  background: white;
+  align-items: center;
+  gap: 10px;
+}
+
+.search__inputBox > svg {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.search__inputBox > form {
+  width: 100%;
+}
+
+.search__inputBox > form > input {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  color: black;
+  width: 100%;
+  background: transparent;
+}
+
+.search__inputBox > form > input::placeholder {
+  color: #616161;
+}
+
+.search__inputBox__crossIconContainer {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+.search__suggestions {
+  position: absolute;
+  left: 0;
+  top: 48px;
+  width: 100%;
+}
+
+.search__inputBox__focused {
+  transition: all 0.3s ease;
+  background: #f5f5f5;
+  border-radius: 15px 15px 0 0;
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  .search__inputBox {
+    width: 660px;
+  }
+}

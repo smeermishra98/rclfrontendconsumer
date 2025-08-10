@@ -1,0 +1,76 @@
+pipeline {
+    agent any
+    environment {
+        CONTAINER_REGISTRY='redcliffelabsdev'
+        RESOURCE_GROUP='devk8sResourceGroup'
+        REPO="devf-frontend-ingress-nextjs"
+        IMAGE_NAME="devf-frontend-ingress-nextjs"
+        IMAGE_TAG="${env.GIT_COMMIT}"
+        KUBECONFIG="${PWD}/kubeconfig"
+        REPOSITORY_URI="redcliffelabsdev.azurecr.io/staging-frontend-ingress-nextjs"
+        registryCredential = "awsjenkins"
+    }
+
+    stages {
+
+    stage('Replace credentials') {
+      steps{
+        script {
+          sh 'sed -i -e "s/devf.redcliffelabs.com/dev.redcliffelabs.com/g" config/Axios.js'
+          sh 'sed -i -e "s/devf.redcliffelabs.com/dev.redcliffelabs.com/g" next.config.js'
+          //sh 'sed -i -e "s/apidev.redcliffelabs.com/api.redcliffelabs.com/g" next.config.js'
+          //sh 'sed -i -e "s/apidev.redcliffelabs.com/api.redcliffelabs.com/g" .env.production'
+          //sh 'sed -i -e "s/NEXT_PUBLIC_MOENGAGE_DEBUG=true/NEXT_PUBLIC_MOENGAGE_DEBUG=false/g" .env.production'
+          //sh 'sed -i -e "s/NEXT_PUBLIC_SMART_REPORT=false/NEXT_PUBLIC_SMART_REPORT=true/g" .env.production'
+          //sh 'sed -i -e "s/cmsdev.redcliffelabs.com/lpcms.redcliffelabs.com/g" next.config.js'
+          //sh 'sed -i -e "s/5e6dae3556d1fafe77e54ffd84f5c4fcab1f01bebbf285444aa7db1d742a7e0e262209196b50ccb5078f9672bc7a955a013f1674c1a37a57148a240454f0fd8507db40024a0d758ed79de903643ffa907a95361284f2fa320e256c2ea2e081135362dc45087a9fefc627b0eaa168bfe2d947271a5af64bd1763942aa1bd26b24/4bbe8742d8d2094e14c25adf5d4c1d42f0fcb559771a704d6d28e3a396c9daeab5d01f78ec65f044a64d30ed75a66a7e89ae20c04fa0be70f7b2cf3cf8b2d354ae33cf6beb1ae2a2d5cf68bea4c43b2637ebb19dffb13e345d90f16c141dc3b829848773dfb79bebfda615da5256196e4acf4c5f3addb2b86210f9744ca626a2/g" next.config.js'
+          //sh 'sed -i -e "s/leaddev.redcliffelabs.com/lead.redcliffelabs.com/g" next.config.js'
+        }
+      }
+    }
+
+        // Building Docker images
+        stage('Building image') {
+            steps {
+                withCredentials([azureServicePrincipal('jenkins-azure-service-principal')]) {
+                    sh 'az login --service-principal -u $AZURE_CLIENT_ID -p $AZURE_CLIENT_SECRET -t $AZURE_TENANT_ID'
+                    sh 'az account set -s $AZURE_SUBSCRIPTION_ID'
+                    sh 'az acr login --name $CONTAINER_REGISTRY --resource-group $RESOURCE_GROUP'
+                    sh 'az acr build --image $IMAGE_NAME:$IMAGE_TAG --registry $CONTAINER_REGISTRY --file Dockerfile . '
+                }
+            }
+        }
+
+
+        stage('Deploy') {
+            steps {
+             withCredentials([azureServicePrincipal('jenkins-azure-service-principal')]) {
+                script {
+                    sh 'az login --service-principal -u $AZURE_CLIENT_ID -p $AZURE_CLIENT_SECRET -t $AZURE_TENANT_ID'
+                    sh 'az account set -s $AZURE_SUBSCRIPTION_ID'
+                    sh 'az aks get-credentials --overwrite-existing --admin --resource-group $RESOURCE_GROUP --name devk8scluster --file kubeconfig'
+                    sh 'kubectl config use-context devk8scluster'
+                    sh 'KUBECONFIG=kubeconfig kubectl set image deployment/devf-frontend-ingress-nextjs devf-frontend-ingress-nextjs=$REPOSITORY_URI:$IMAGE_TAG -n redcliffelabs-development'
+                    sh 'KUBECONFIG=kubeconfig kubectl rollout status deployment devf-frontend-ingress-nextjs -n redcliffelabs-development'
+                    sh 'az logout'
+                }
+            }
+            }
+        }
+    }
+
+    post { 
+      success {
+            slackSend channel: "#team_consumer_website", color: "good", message: " for *${env.GIT_BRANCH}* successful in ${currentBuild.durationString.replace(' and counting', '')}."
+        }
+        aborted {
+            slackSend channel: "#team_consumer_website", color: "warning", message: " for *${env.GIT_BRANCH}* aborted in ${currentBuild.durationString.replace(' and counting', '')}."
+        }
+        failure {
+            slackSend channel: "#team_consumer_website", color: "danger", message: " for *${env.GIT_BRANCH}* failed in ${currentBuild.durationString.replace(' and counting', '')}."
+        }
+      // always {
+      //     slackSend baseUrl: "https://hooks.slack.com/services/", channel: "#team_consumer_website", color: "#439FE0", message: "Build Started: ${env.JOB_NAME} with commit id ${env.GIT_COMMIT}   ${JENKINS_URL}/job/${JOB_NAME}/lastBuild/consoleText", tokenCredentialId: 'slack-redcliffelabs-crm'
+      //   }
+      }
+}

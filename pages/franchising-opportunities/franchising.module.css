@@ -1,0 +1,1402 @@
+.padl10{padding-left: 10px;}
+.franchiseBanner {
+  height: 570px;
+  display: flex;
+  width: 100%;
+  background: url("https://staticcdn.redcliffelabs.com/media/gallary-images/None/542cb21a-4d50-4463-b09d-2639fc4f5360.png");
+  background-size: 100% 100%;
+  position: relative;
+}
+
+ .citySelect > input {
+  height: 90%;
+  border: none;
+}
+ .franchise_modal1{
+  border-radius: 10px!important;
+  margin-top:14rem!important;
+}
+ .franchise_modal1 {
+  /* padding: 0px !important; */
+  padding: 0 !important;
+  border-radius: 10px !important;
+  max-height: 95vh;
+  width: 40% !important;
+  z-index: 10005!important;
+}
+
+.franchise_modal1::-webkit-scrollbar {
+  display: none;
+}
+.form_div textarea {
+  width: 100%;
+  border: 1px solid gainsboro;
+  border-radius: 5px;
+  height: 15rem;
+  padding: 1rem 1.5rem;
+  margin: 1rem 0;
+  outline: none;
+  font-size: 1.7rem;
+}
+.frncontainer {
+  max-width: 1250px;
+  margin: auto;
+}
+.frnchiseContainer {
+  max-width: 1250px;
+  margin: auto;
+
+  display: flex;
+  width: 100%;
+}
+
+.frnLeft,
+.frnRight {
+  width: 50%;
+}
+.frnRight img {
+  width: 100%;
+}
+
+.desktopBrowser {
+  display: block;
+}
+
+.mobileBrowser {
+  display: none;
+}
+.textContent {
+  font-size: 2.3rem;
+  display: flex;
+  flex-direction: column;
+  height: 25rem;
+  justify-content: space-between;
+  width: 500px;
+  height: 489px;
+  background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  box-shadow: 5px 5px 29px #00000029;
+  border-radius: 0px 20px 20px 0px;
+  opacity: 1;
+  position: absolute;
+  top: 4rem;
+  left: 0;
+
+  justify-content: center;
+  align-items: center;
+}
+
+.frenchiseForm {
+  width: 87%;
+  margin: 0 auto;
+}
+.blue_Bold {
+  color: #0e3f6c;
+  font-weight: 400;
+  font-size: 3.4rem;
+}
+
+.boldpink {
+  font-weight: 700;
+  color: #e71850;
+}
+
+.font2_5 {
+  font-size: 2rem;
+}
+
+.fixed_querry {
+  bottom: 18rem;
+  left: 0px;
+  display: flex;
+  padding-left: 5rem;
+  width: 38%;
+  align-items: center;
+  height: 5rem;
+  background: transparent linear-gradient(270deg, #e5184e 0%, #0e3f6c 100%) 0%
+    0% no-repeat padding-box;
+  border-radius: 0px 14px 14px 0px;
+  opacity: 1;
+  justify-content: flex-end;
+  position: absolute;
+}
+
+.maxwidth {
+  display: flex;
+
+  width: 100%;
+
+  display: flex;
+  max-width: 53rem;
+  /* max-width: 425px; */
+  justify-content: flex-start;
+}
+
+/**** FRANCHISE FORM CSS***/
+.franchiseForm{
+  width: 90%;
+  margin: 0 auto;
+}
+.franchiseForm .inputField {
+  margin: 0.3rem;
+  font-weight: 500;
+  position: relative;
+  height: 5.5rem;
+  display: flex;
+  flex-direction: column;
+}
+.franchise_modal1_root{
+  z-index: 1100;
+}
+
+.frenchiseForm > p {
+  margin: 0.3rem;
+  font-weight: 500;
+  margin-left: 0px;
+  color: #666;
+}
+
+.franchiseForm .cityList {
+  /* outline: 1px solid #e3e3e3; */
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: #fefefe;
+  margin: 1rem 0;
+  position: absolute;
+  /* top: 3.3rem; */
+  /* top: 262px; */
+  border: 1px solid gainsboro;
+  overflow: hidden;
+  border-radius: 5px;
+}
+.franchiseForm .error {
+  font-size: 1.3rem;
+  color: red;
+}
+.franchiseForm button{
+  margin-bottom: 15px;
+}
+
+.inputCustom {
+  border: 1px solid;
+  height: 42px;
+  background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+  border: 1px solid var(--unnamed-color-a7a7a7);
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border: 1px solid #a7a7a7;
+  opacity: 1;
+  display: flex;
+  align-items: center;
+  border-radius: 5px;
+}
+
+.inputCustom input {
+  border: none;
+  width: 70%;
+}
+.hyperLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+  margin: 0.5rem;
+  font-size: 1.4rem;
+}
+
+.inputCustom img {
+  margin: 1rem 2rem 1rem 1rem;
+}
+.caret {
+  margin: 0;
+  /* border: 1px solid; */
+  position: relative;
+  right: -3rem;
+}
+
+.frenchiseSubmit {
+  width: 100%;
+  height: 41px;
+  background: var(--unnamed-color-e5184e) 0% 0% no-repeat padding-box;
+  background: #e5184e 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 6px #00000029;
+  border-radius: 5px;
+  opacity: 1;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1.8rem;
+}
+.frenchiseSubmit:hover {
+  background-color: #cc1042;
+}
+.hyperLink img {
+  width: 1.5rem;
+  margin-right: 1rem;
+}
+
+.vertical {
+  margin: 1rem;
+  border: 1px solid #e3e3e3;
+  height: 2rem;
+  width: 1px;
+  display: block;
+}
+.diagnosticGame {
+  max-width: 1250px;
+  height: 37rem;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  opacity: 1;
+  justify-content: space-between;
+  margin: auto;
+  align-items: center;
+  display: flex;
+  width: 100%;
+}
+
+.chil {
+  width: 100%;
+
+  height: 88%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.top_Header p {
+  font-size: 18px;
+  margin: 1.5rem 0;
+}
+
+.top_Header h2 {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.box_fran {
+  top: 742px;
+  left: 80px;
+  width: 22rem;
+  height: 13rem;
+  border: 0.5px solid var(--unnamed-color-a7a7a7);
+  background: #f8f3e8 0% 0% no-repeat padding-box;
+  border: 0.5px solid #faf4f4;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+}
+
+.bold {
+  font-weight: 600 !important;
+  color: #000;
+  font-size: 24px !important;
+}
+.box_fran p {
+  font-size: 1.5rem;
+  text-align: center;
+  margin: 0;
+}
+.main_franchise {
+  display: flex;
+  justify-content: space-between;
+}
+
+.bluedivContainer {
+  background: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/533a1a06-7831-474d-87c6-6c328ee5e416.png");
+  width: 100%;
+  background-size: 100% 100%;
+  display: flex;
+
+  align-items: center;
+  height: 45rem;
+}
+.child_Container {
+  max-width: 1250px;
+  width: 100%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+}
+
+.diagnosticCON {
+  height: 20rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-evenly;
+}
+
+.diagnosticCON h3 {
+  font-size: 2.4rem;
+  font-weight: 500;
+  color: #fff;
+}
+
+.diagnosticCON p {
+  font-size: 1.7rem;
+  color: #e3e3e3;
+  font-weight: 400;
+}
+
+.diagnosticCON button {
+  width: 22rem;
+  background: var(--unnamed-color-e5184e) 0% 0% no-repeat padding-box;
+  background: #e5184e 0% 0% no-repeat padding-box;
+  border-radius: 5px;
+  opacity: 1;
+  height: 46px;
+  font-size: 2rem;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+.disabled {
+  cursor: not-allowed!important;
+  background: #ee7e9c!important;
+}
+.diagnosticCON button:hover {
+  background-color: #ca0c3f;
+}
+.cardsForFrenchise {
+  height: 50rem;
+  border: 1px solid #fff;
+}
+
+.whypartnerWithus {
+  height: 13rem;
+  background: #dbf5f9;
+  display: flex;
+}
+
+.partner_testimonial {
+  display: flex;
+  /* border: 1px solid; */
+  margin: -5rem auto;
+  max-width: 1250px;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.whypartnerWithus h2 {
+  max-width: 1250px;
+  width: 100%;
+  margin: 3rem auto;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.partner_card {
+  width: 273px;
+  height: 37rem;
+  background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+  border: 1px solid var(--unnamed-color-a7a7a7);
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border: 1px solid #a7a7a7;
+  border-radius: 10px;
+  opacity: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contentFrenchise {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 76%;
+  /* justify-content: space-evenly; */
+  height: 88%;
+}
+
+.contentFrenchise h3 {
+  font-size: 1.6rem;
+  margin-top: 2rem;
+  height: 47px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.contentFrenchise img {
+  height: 64px;
+  margin: 0.9rem 0;
+}
+
+.contentFrenchise p {
+  font-size: 1.7rem;
+}
+
+.para1 {
+  font-size: 2.5rem;
+  font-size: 17px;
+}
+@media (min-width: 1500px) {
+  .maxwidth {
+    max-width: 46rem;
+  }
+  .fixed_querry {
+    width: 43%;
+  }
+}
+@media (max-width: 1200px) {
+  .franchiseBanner,
+  .diagnosticGame,
+  .bluedivContainer,
+  .whypartnerWithus,
+  .partner_testimonial {
+    padding: 0 2rem;
+  }
+  .partner_card {
+    width: 29rem;
+    height: 40rem;
+    background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+    border: 1px solid var(--unnamed-color-a7a7a7);
+    background: #ffffff 0% 0% no-repeat padding-box;
+    border: 1px solid #a7a7a7;
+    border-radius: 10px;
+    opacity: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 780px) {
+  .franchise_modal1 {
+    /* padding: 0px !important; */
+    padding: 1.2rem;
+    max-height: 95vh;
+    width: 90vw !important;
+    border-radius: 10px !important;
+    margin-top: 2rem!important;
+  }
+
+  @media screen and (min-width:768px) {
+    /* .franchise_modal1 {
+     width: 60%;
+     margin: 100px auto;
+      padding: 20px;
+      
+    } */
+    .franchise_modal1{
+
+    }
+  }
+  .frnLeft {
+    height: 42rem;
+    /* border: 1px solid; */
+    display: flex;
+    flex-direction: column;
+    /* justify-content: start; */
+    justify-content: space-evenly;
+  }
+  .vertical {
+    display: none;
+  }
+  .contentFrenchise {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 76%;
+    height: 88%;
+  }
+  .maxwidth {
+    display: flex;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    max-width: 53rem;
+    height: auto;
+    /* max-width: 425px; */
+    flex-direction: column;
+    align-items: center;
+  }
+  .franchiseBanner {
+   height: auto;
+    display: flex;
+    width: 100%;
+    background: url("https://staticcdn.redcliffelabs.com/media/gallary-images/None/d40a776c-393f-4875-a6d3-c4d74de55afa.png");
+    background-size: 100% 100%;
+    position: relative;
+    justify-content: center;
+  }
+
+  .frnchiseContainer {
+    max-width: 1250px;
+
+    margin: 1rem 0;
+    display: flex;
+    width: 100%;
+    flex-direction: column-reverse;
+    /* border: 1px solid; */
+    height: 80%;
+    justify-content: space-evenly;
+    /* justify-content: center; */
+  }
+  .franchise_opprtunity {
+    overflow: hidden;
+  }
+
+  .frnLeft,
+  .frnRight {
+    width: 100%;
+  }
+  .textContent {
+    font-size: 2.3rem;
+    display: flex;
+    flex-direction: column;
+    width: 92%;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    height: 100%;
+    top: -8px;
+    left: auto;
+    /* top: calc(42% - 10px); */
+    border-radius: 10px;
+    position: relative;
+  }
+  .textContent > h1 {
+    width: 100%;
+    font-size: 3.4rem;
+    /* border: 1px solid; */
+    text-align: center;
+  }
+
+  .fixed_querry {
+    left: 0px;
+    bottom: 0;
+    display: flex;
+    padding-left: 5rem;
+    width: 100%;
+    align-items: center;
+    height: auto;
+    background: none;
+    border-radius: 0px 14px 14px 0px;
+    opacity: 1;
+    position: relative;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .hyperLink {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    margin: 1rem;
+    font-size: 2rem;
+    /* background: pink; */
+    border-radius: 10px;
+    background: transparent linear-gradient(270deg, #e5184e 0%, #0e3f6c 100%) 0%
+      0% no-repeat padding-box;
+    width: 86%;
+    height: 6.5rem;
+  }
+  .hyperLink img {
+    width: 2.5rem;
+    margin-right: 2rem;
+  }
+
+  .mobileLink {
+    border: 1px solid;
+    color: #0e3f6c !important;
+    background: none;
+  }
+
+  .mobileBrowser {
+    display: block;
+  }
+
+  .desktopBrowser {
+    display: none;
+  }
+  .mobileLink a {
+    color: #0e3f6c;
+  }
+  .diagnosticGame {
+    max-width: 1250px;
+    height: auto;
+    background: #f5f5f5;
+    opacity: 1;
+    justify-content: space-between;
+    margin: auto;
+    align-items: center;
+    display: flex;
+    width: 100%;
+  }
+  .chil {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+
+    margin: auto;
+    height: 70rem;
+  }
+  .main_franchise {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    /* justify-content: center; */
+  }
+  .box_fran {
+    top: 742px;
+    left: 80px;
+    width: 48%;
+    height: 13rem;
+    border: 1px solid gainsboro;
+
+    background: #f8f3e8 0% 0% no-repeat padding-box;
+
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 5rem;
+    margin: 0.9rem auto;
+  }
+  .box_fran p {
+    font-size: 1.8rem;
+    text-align: center;
+    margin: 0;
+  }
+  .bluedivContainer {
+    background: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/a469a461-570f-4083-a681-89479b293472.png");
+    width: 100%;
+    background-size: 100% 100%;
+    display: flex;
+    align-items: center;
+    height: 70rem;
+    /* flex-direction: column; */
+  }
+  .child_Container {
+    max-width: 1250px;
+    width: 100%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .diagnosticCON p {
+    font-size: 18px;
+    color: #e3e3e3;
+    font-weight: 400;
+    text-align: center;
+    width: 41rem;
+  }
+
+  .diagnosticCON h3 {
+    font-size: 24px;
+    font-weight: 500;
+    color: #fff;
+  }
+  .diagnosticCON {
+    height: 32rem;
+    display: flex;
+    flex-direction: column;
+    /* align-items: flex-start; */
+    justify-content: space-evenly;
+    align-items: center;
+  }
+
+  .whypartnerWithus {
+    height: 145px;
+    background: #dbf5f9;
+    display: flex;
+    padding: 0rem 2rem;
+  }
+  .partner_testimonial {
+    display: flex;
+    /* border: 1px solid; */
+    margin: auto;
+    max-width: 1250px;
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    position: relative;
+    top: -5rem;
+  }
+  .partner_card {
+    width: 47%;
+    height: 40rem;
+    background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+    border: 1px solid var(--unnamed-color-a7a7a7);
+    background: #ffffff 0% 0% no-repeat padding-box;
+    border: 1px solid #a7a7a7;
+    border-radius: 10px;
+    opacity: 1;
+    display: flex;
+    margin: 1rem 0;
+    align-items: center;
+    justify-content: center;
+  }
+  .cardsForFrenchise {
+    height: auto;
+    border: 1px solid #fff;
+  }
+  .blue_Bold {
+    color: #0e3f6c;
+    font-weight: 400;
+    font-size: 2rem;
+  }
+  .frenchiseForm {
+    width: 89%;
+  }
+  .font2_5 {
+    font-size: 1.7rem;
+    margin: 1rem 0;
+  }
+  .franchiseForm .inputField {
+    margin: 0.3rem;
+    font-weight: 500;
+    position: relative;
+    height: 7rem;
+  }
+  .franchiseForm .cityList{
+    top:4.3rem
+  } 
+ 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.contactIconsDiv > span {
+  width: 37%;
+
+}
+
+.contactUsNew {
+  max-width: 1250px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 1rem 0 6rem 0;
+  display: flex;
+}
+.success {
+  color: green;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+.contactUsdiv1 {
+  display: flex;
+  flex-direction: column;
+  /* border: 2px solid; */
+  width: 50%;
+}
+.underdiv1 {
+  /* border:2px solid; */
+  margin: 24px;
+  width: 85%;
+}
+.contactUsdiv2 {
+  display: flex;
+  /* border: 2px solid; */
+  width: 50%;
+  justify-content: space-around;
+  /* padding-bottom: 3rem; */
+}
+.contactUsdiv2 .Login__Button {
+  outline: none;
+
+  border: none;
+
+  background: transparent;
+  color: #fff;
+}
+.contactUsdiv2 .hide {
+  display: none;
+}
+
+.contactUsdiv2 .show {
+  display: block;
+}
+
+.contactUsdiv2 .LoginFormDivHome {
+  display: flex;
+  flex-direction: row;
+  width: 85%;
+  border-radius: 10px;
+  border: 1px solid #e5edef;
+  /* box-shadow: 5px 5px 15px rgb(0 0 0 / 12%); */
+  height: 90%;
+  margin-top: 30px;
+  position: relative;
+}
+.contactUsdiv2 .LoginFormDivHome:hover {
+  box-shadow: 5px 5px 15px rgb(0 0 0 / 12%);
+  border: 0;
+}
+.para1 {
+  font-size: 1.5rem;
+  margin-top: -15px;
+  margin-bottom: 15px;
+  opacity: 1;
+  font-weight: 500;
+  color: #a7a7a7;
+}
+.para2 {
+  font-size: 18px;
+  /* font-family: normal; */
+  opacity: 1;
+}
+.contactUsdiv2 .LoginFormDivHome > .lpImagingFormDiv .form_div > h4 {
+  color: #0e3f6c;
+}
+
+.contactUsdiv2 .LoginFormDivHome > .lpImagingFormDiv .form_div > p {
+  color: #746e6e !important;
+}
+
+.contactUsdiv2 .LoginFormDivHome > .lpImagingFormDiv .form_div {
+  background-color: white;
+}
+
+.contactUsdiv2 .LoginFormDivHome > .lpImagingFormDiv .lastInput {
+  border: 1px solid #cbc7c7;
+}
+
+.contactUsdiv2 .LoginFormDivHome > .login-form > input {
+  margin-bottom: 1rem;
+  padding: 0.8rem 1rem !important;
+  font-size: 1.1rem;
+  width: 90%;
+  border: 1px solid #eee;
+  font-size: 14px;
+  height: 40px;
+}
+.contactUsdiv2 .LoginFormDivHome > .login-form {
+  font-family: "Jost", sans-serif;
+  display: flex;
+
+  background: #F5F5F5;
+
+  justify-content: center;
+  z-index: 0;
+  overflow: hidden !important;
+  width: 100%;
+  /* margin-left: 40px; */
+  /* outline: 1px solid #c5c5c5; */
+  border-radius: 10px;
+  box-shadow: 5px 5px 15px #00000029;
+}
+.contactUsdiv2 .login-form > h2 {
+  margin-bottom: 15px;
+  color: #0e3f6c;
+}
+.contactUsdiv2 .login-form > button {
+  background-color: #e5184e;
+  width: 90% !important;
+  height: 48px;
+  box-shadow: 0px 3px 6px #00000029;
+  border: none;
+  margin-left: 0px;
+}
+.contactUsdiv2 .btn {
+  font-size: 18px;
+  color: white;
+  font-family: "Jost", sans-serif;
+}
+
+.contactUsdiv2 .errors {
+  color: red;
+  font-size: 14px;
+  margin: 8px 3px;
+  text-transform: capitalize;
+}
+.contactUsdiv2 .disable {
+  cursor: not-allowed;
+}
+
+.contactUsdiv2.login-container {
+  width: 100%;
+  /* position:relative; */
+  display: flex;
+  flex-direction: row;
+  max-height: max-content;
+  align-items: center;
+  justify-content: center;
+}
+.contactdetails {
+  width: 100%;
+  height: fit-content;
+  border-top: 1px solid #a7a7a7;
+  margin-top: 4rem;
+}
+
+/* .userInput{
+    display: flex;
+    justify-content: center;
+  } */
+/* .contactUsdiv2 .login-container > input {
+  margin: 4px;
+  width: 100%;
+  height: 50px;
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border: 1px solid #e3e3e3;
+  opacity: 1;
+  border-radius: 1px;
+  text-align: center;
+  font-family: 'Jost', sans-serif;
+  font-size: 2.1rem;
+} */
+.contactUsdiv2 .smallImage {
+  right: 42px;
+  top: 33px;
+  display: flex;
+  position: relative;
+  height: 150px;
+  width: 100px;
+  display: none;
+}
+
+.underdiv1 > h2{
+  color: black;
+  font-family: 'Jost', sans-serif;
+  font-size: 2.4rem;
+  font-weight: 600;
+}
+.underdiv1 > p {
+  font-family: "Jost", sans-serif;
+  text-align: justify;
+}
+
+.frenchiseBannerNew{
+  display: flex;
+  margin: 4rem auto;
+  max-width: 1250px;
+}
+.form_div .opt_Div {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin-bottom: 9px;
+  /* margin-top: 5px; */
+  margin: 1rem 0;
+  height: 25px;
+}
+.modal-form{padding: 1.8rem;}
+.modal-form input {
+  margin-bottom: 1rem;
+  padding: 0 !important;
+  /* font-size: 1.1rem; */
+  width: 500px;
+  border: 1px solid #eee;
+  font-size: 14px;
+}
+.watsap {
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin-left: 1.5rem;
+  margin-right: 5px;
+  height: -webkit-fit-content;
+  height: -moz-fit-content;
+  height: fit-content;
+  margin-top: 5px;
+}
+.wtsappIcon {
+  font-size: 2.5rem;
+  color: #2bcc57;
+  margin-bottom: 0rem;
+}
+.textt {
+  font-size: 16px;
+  margin-top: 3px;
+  font-family: "Jost";
+  color: #858585;
+}
+.contactUsdiv2 .modal-form .cityList {
+top: 298px;
+}
+
+.contactUsdiv2 .modal-form .citySelect > input {
+  height: 30px;
+  margin-bottom: 0px;
+  font-size: 2rem;
+ border: none;
+  margin-left: 0rem;
+  
+}
+.ForMargin{
+  margin-bottom: 0rem;
+}
+
+.contactUsdiv2 .modal-form .inputDiv > input {
+  border: none;
+  width: 90%;
+  height: 25px;
+  font-size: 2rem;
+  font-family: "Jost";
+  margin-top: 10px;
+}
+.contactUsdiv2 .modal-form .locIcon {
+  margin-bottom: 0rem;
+  font-size: 2.3rem;
+  color: gray;
+  width: 45px;
+  margin-left: 14px;
+}
+
+.contactIconsDiv {
+  display: flex;
+  /* align-items: center;
+  justify-content: sp;
+  font-size: 1.3rem; */
+  /* /* margin-bottom: 12px; */
+  margin-top: 2rem;
+  align-items: baseline !important;
+}
+.contactIconsDiv .phone{
+  font-size: 1.8rem;
+  display: flex;
+  place-items: flex-start;
+  flex-direction: row-reverse;
+  font-weight: 400;
+  color: grey;
+  text-align: right;
+}
+.contactIconsDiv .phone_1 {
+  font-size: 16px;
+  color: gray;
+  font-weight: 600;
+  display: flex;
+  place-items: flex-start;
+}
+
+@media only screen and (max-width: 478px) {
+  .contactIconsDiv .phone_1 {
+    width: auto;
+     
+  }
+  .contactIconsDiv .spa {
+    margin-left: 0rem;
+  }
+  .contactIconsDiv > span {
+    width: 20%;
+  
+  }
+}
+
+.contactIconsDiv .spa {
+  margin-left: 2rem;
+  color: #1a0dab;
+}
+
+.contactIconsDiv .spa {
+  margin-left: 2rem;
+  text-decoration: underline;
+}
+/* .contactIconsDiv>a{
+  font-size: 16px;
+  color: rgb(110, 104, 104);
+} */
+.contactIconsDiv .spa2 {
+  margin-left: 2rem;
+  color: #1a0dab;
+  text-decoration: underline;
+}
+.contactIconsDiv .spa3 {
+  margin-left: 2rem;
+  
+}
+ 
+.A_tag {
+  font-size: 16px;
+  color:gray;
+  font-weight: 500;
+  
+}
+
+
+.contactUsdiv2 .numIcon {
+  width: 45px;
+}
+.contactUsdiv2 .userIcon {
+  width: 45px;
+}
+/* .followUs__link{
+  font-size: 14px;
+  border: 1px solid;
+  display: flex;
+  width: 23px;
+  padding: 4px;
+  background: #0a406b;
+  border-radius: 50%;
+  color: #fff;
+  margin-right: 13px;
+} */
+
+.para1 {
+  font-size: 1.5rem;
+  margin-top: -15px;
+  margin-bottom: 15px;
+  opacity: 1;
+  font-weight: 500;
+  color: #a7a7a7;
+}
+.citySelect, .form_input {
+  display: flex;
+  border: 1px solid #ccc;
+  flex-direction: revert;
+  width: 100%;
+  justify-content: space-between;
+  overflow: hidden;
+  align-items: center;
+  height: 53px;
+  border-radius: 5px;
+}
+.franchise_modal_div > .franchise_modal1 {
+  padding: 0!important;
+  border-radius: 10px;
+  max-height: 95vh;
+  width: 40%!important;
+}
+.form_div {
+  display: flex;
+  width: 95%;
+  margin-left: auto;
+  flex-direction: column;
+  margin-right: auto;
+  margin-top: 0;
+  position: relative;
+}
+.form_div > button {
+  height: 53px;
+  background: #fe4173 0 0 no-repeat padding-box;
+  box-shadow: 0 3px 6px #00000029;
+  opacity: 1;
+  border: none;
+  cursor: pointer;
+  font-size: 2.5rem;
+  font-weight: 500;
+  margin-top: 2rem;
+  font-family: Jost,sans-serif;
+  color: #ffff;
+  border-radius: 5px;
+}
+@media(max-width: 1300px){
+  .contactUsdiv2 .modal-form .cityList {
+    top: 263px;
+  }
+}
+
+/* @media(max-width: 770px){
+  .contactUsdiv2 .modal-form .cityList {
+    top: 35rem;
+    width: 84%;
+  }
+} */
+
+@media (max-width: 780px){
+  .underdiv1 {
+    /* border: 2px solid; */
+    margin: 0px 24px;
+    width: 85%;
+}
+.contactUsdiv2 .modal-form .cityList {
+    top: 278px;
+}
+.locIcon {
+  font-size: 2rem;
+  padding: 0px 5px;
+  color: gray;
+  /* margin: 12px; */
+  display: flex;
+  margin-left: 11px;
+  justify-content: center;
+  margin-right: 5px;
+}
+.padl10{padding-left: 0px;}
+}
+
+@media (max-width: 698px) {
+  /* .contactUsdiv2 .modal-form .cityList {
+    top: 36rem;
+    width: 86%;
+  } */
+
+  .frenchiseBannerNew{
+    display: flex;
+    flex-direction: column-reverse;
+    margin-bottom: 6rem;
+  }
+.frenchiseImg{
+  display: flex;
+  justify-content: center;
+  /* border: 1px solid; */
+  margin-top: -6rem;
+  margin-bottom: 2rem;
+}
+.frenchiseImg img{
+  width: 80%;
+}
+  .frenchiseBannerNew img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0rem 0;
+    margin-bottom: 4rem;
+  }
+  .conatactUsNew-Main_div {
+    height: 100%;
+  }
+  .contactIconsDiv {
+    display: flex;
+    align-items: center;
+    justify-content: sp;
+    font-size: 1.9rem;
+    /* margin-bottom: 12px; */
+    margin-top: 2rem;
+  }
+  .contactUsNew {
+    display: flex;
+    flex-direction: column;
+    height: -webkit-fit-content;
+    height: -moz-fit-content;
+    height: fit-content;
+    width: -webkit-fit-content;
+    width: -moz-fit-content;
+    width: fit-content;
+    width: 100%;
+  }
+  .contactUsdiv1 {
+    display: flex;
+    width: 100%;
+  }
+  .contactUsdiv2 {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+  }
+  .contactUsdiv2 .LoginFormDivHome {
+    width: 90%;
+  }
+  .contactUsdiv2 .smallImage {
+    display: none;
+  }
+
+  .contactUsdiv2 .LoginFormDivHome > .login-form > input {
+    height: 50px;
+  }
+
+  .para1 {
+    font-size: 2.5rem;
+    font-size: 17px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  /* .contactUsdiv2 .modal-form .cityList {
+    top: 39rem;
+    width: 84%;
+  } */
+  .underdiv1 > h2 {
+    font-size: 20px;
+  }
+  .contactIconsDiv .phone {
+    font-size: 16px;
+  }
+  .form_div > h2{
+    font-size: 20px;
+    margin: 2rem 0;
+    color: black !important
+  }
+  .para1 {
+    font-size: 16px;
+  }
+  .contactUsNew {
+    padding: 24px 0 24px 0;
+  }
+}
+
+@media(max-width:540px) {
+  .contactUsdiv2 .modal-form .cityList {
+    top: 310px;
+    }
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+.userIcon {
+  padding: 0;
+  font-size: 2.2rem;
+  display: flex;
+  width: 45px;
+  color: gray;
+  margin-left: 12px;
+}
+.inputDiv {
+  width: 100%;
+}
+
+.inputDiv > input {
+  border: none;
+  width: 90%;
+  height: 40px;
+  font-size: 2rem;
+  font-family: Jost;
+  height: 53px;
+}
+.FormError {
+  color: red;
+  margin-left: 8px;
+  font-size: 18px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+.numIcon {
+  font-size: 2rem;
+  width: 45px;
+  color: gray;
+  margin-left: 10px;
+}
+.citySelect {
+  display: flex;
+  border: 1px solid #ccc;
+  flex-direction: revert;
+  width: 100%;
+  justify-content: space-between;
+  overflow: hidden;
+  align-items: center;
+  height: 53px;
+}
+.locIcon {
+  font-size: 2rem;
+  /* padding: 0px 9px; */
+  color: gray;
+  /* margin: 12px; */
+  display: flex;
+  margin-left: 2rem;
+  justify-content: center;
+}

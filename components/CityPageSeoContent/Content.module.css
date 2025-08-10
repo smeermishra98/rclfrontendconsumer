@@ -1,0 +1,85 @@
+.city__content__wrapper {
+  max-width: 1250px;
+  margin: auto;
+  width: 100%;
+}
+
+.city__content__wrapper > h2 {
+  color: #2e2e2e;
+  font-weight: 600;
+  font-size: 24px;
+  color: #0E3F6C;
+  margin: 0 0 2rem 0;
+}
+
+.city__content__wrapper > h4 {
+  font-weight: 600;
+  font-size: 24px;
+  color: #0e3f6c;
+  margin: 1rem 0;
+}
+
+.city__content__wrapper > p,
+.city__content__wrapper > ul > li > p {
+  font-weight: 400;
+  font-size: 18px;
+  color: #000000;
+  padding: 10px 0px;
+}
+
+.city__content__wrapper > ul > li {
+  margin: 0 0 0 1rem;
+}
+.city__content__wrapper > ul {
+  margin-left: 8px;
+}
+.city__content__wrapper > ul > li > p > strong span,
+.city__content__wrapper > p > strong > span,
+.city__content__wrapper > h2 > span {
+  text-transform: capitalize;
+}
+
+
+.city__content__wrapper a {
+  color: inherit;
+}
+
+/* .city__content__wrapper > button {
+  font-size: 1.2rem;
+  padding: 0.2rem 0.5rem;
+  cursor: pointer;
+} */
+
+@media screen and (max-width: 600px) {
+  .city__content__wrapper {
+    margin: auto;
+    padding: 16px;
+  }
+  .city__content__wrapper > h2 {
+    color: #2e2e2e;
+    font-weight: 600;
+    font-size: 16px;
+    color: #0e3f6c;
+    margin: 0 0 2rem 0;
+  }
+  .city__content__wrapper > p,
+  .city__content__wrapper > ul > li > p {
+    font-weight: 400;
+    font-size: 12px;
+    color: #000000;
+    padding: 10px 0px;
+  }
+  .city__content__wrapper > h4 {
+    font-weight: 600;
+    font-size: 16px;
+    color: #0e3f6c;
+    margin: 1rem 0;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1100px) {
+  .city__content__wrapper {
+    padding: 16px;
+    width: 100%;
+  }
+}

@@ -1,0 +1,9 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.main>section:first-child {
+  margin-bottom: -12px;
+}

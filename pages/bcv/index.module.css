@@ -1,0 +1,436 @@
+
+.infoIcon {
+  font-size: 2rem !important;
+  margin-left: 5px;
+  vertical-align: text-top;
+  cursor: pointer;
+}
+
+.diagnosticChargesDrawer {
+  min-height: 180px;
+  width: 400px;
+}
+
+.diagnosticDrawerHeadCont {
+  padding: 20px 16px;
+  border: 1px solid #D9D9D9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.diagnosticDrawerHeadCont>h6 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 24px;
+  color: #2B2B2B;
+}
+
+.diagnosticDrawerHeadCont>svg {
+  font-size: 2.5rem;
+}
+.diagnosticChargesMsgCont {
+  padding: 16px;
+}
+
+.diagnosticChargesMsgCont>p {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #2B2B2B;
+}
+.diagnosticChargesMsgCont>p:nth-child(2){
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #2B2B2B;
+  padding: 15px 0 0 20px;
+}
+.success {
+  height: auto;
+}
+
+.bookingSummary {
+  padding: 2rem;
+  max-width: 1250px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.bookingDiv {
+  width: 100%;
+}
+
+.bookingHeader {
+  display: flex;
+  padding: 1rem;
+  align-items: center;
+  justify-content: space-around;
+  background: #f0f0f0f0;
+  border-radius: 10px;
+}
+
+.bookingSummary h1,
+.bookingSummary h2 {
+  font-size: 18px;
+  font-weight: 600;
+  font-family: 'Poppins';
+  margin-bottom: 1rem;
+}
+
+.bookingText {
+  font-size: 16px;
+  font-weight: 500;
+  font-family: 'Poppins';
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.bookingMain,
+.sampleCollect {
+  font-size: 16px;
+  font-weight: 400;
+  font-family: 'Poppins';
+  padding: 12px 0;
+}
+
+.bookingMainChild,
+.paymentDetails,
+.sampleCollect {
+  /* border: 1px solid; */
+  margin: 12px 0;
+  box-shadow: 1px 1px 1px solid;
+  border-radius: 5px;
+  padding: 12px;
+  /* box-shadow: 1px 0px 0px 1px; */
+  background: #fff;
+  box-shadow: 0px 3px 15px #00000029;
+}
+.report>p {
+  color:#2e2e2e;
+  font-weight: 500;
+  /* text-transform: lowercase; */
+  text-align: right;
+  padding-top: 0;
+  padding-bottom: 0;
+  font-size: 14px;
+}
+
+.sampleType>p {
+  color:#2e2e2e;
+  font-weight: 500;
+  line-height: 25px;
+  font-size: 14px;
+  text-align: left;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.sampleType>span {
+  color: gray;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.colorBlue {
+  color: gray;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+
+.twoDiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* justify-content: stretch; */
+}
+
+.orderDetails {
+  padding: 1rem 0;
+}
+
+.userInfoCont {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.userInfoCont>p {
+  font-weight: 400;
+  font-size: 16px;
+  font-family: 'Poppins';
+  color: #2e2e2e;
+  position: relative;
+  top: 15px;
+  white-space: nowrap;
+}
+
+.userName {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 2rem;
+}
+
+.userName>span {
+  font-size: 2rem;
+  font-family: 'Poppins';
+  font-weight: 600;
+  line-height: 2rem;
+  text-transform: capitalize;
+}
+
+.paymentTop {
+  /* border-style: dashed; */
+  /* border-bottom: 1px dashed; */
+  /* height: 57px; */
+  display: flex;
+  /* border-bottom: 1px cornsilk; */
+  /* border-bottom: 1px solid; */
+  flex-direction: column;
+  justify-content: space-between;
+  /* border-style: dashed; */
+  /* border-bottom: 1px solid; */
+}
+
+.paymentTop>div:first-child>span:first-child {
+  width: 150px;
+  flex-shrink: 0;
+}
+
+.child {
+  display: flex;
+  justify-content: space-between;
+  gap: 100px;
+}
+
+.child>span:last-child {
+  text-align: right;
+}
+
+.orderAmount {
+  /* border-top: 1px dashed; */
+  /* border-bottom: 1px dashed; */
+  /* height: 72px; */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  /* margin: 1rem 0; */
+  padding: 1rem 0 0 0;
+}
+
+.totalPaid {
+  /* border-bottom: 1px dashed; */
+  padding-bottom: 9px;
+}
+
+.totalFinalAmount {
+  font-weight: 500;
+  padding: 1rem 0 0 0;
+}
+
+.totalFinalAmount>h4 {
+  font-weight: 500;
+}
+
+.testCont {
+  display: flex;
+  justify-content: space-between;
+  /* padding: 0 0 0 1rem; */
+  font-weight: 400;
+  gap: 100px;
+}
+
+.testCont>h4 {
+  color: #da0044;
+  line-height: 18px;
+  font-weight: 500;
+}
+
+.patientNameAndTests {
+  /* margin-top: 10px; */
+  display: flex;
+  gap: 5px;
+  flex-direction: column;
+}
+
+.patientNameAndTests>h4 {
+  font-weight: 400;
+  margin-top: 1rem;
+}
+
+/* test instructions */
+.testInstructions {
+  width: 100%;
+  background: #F5F5F5;
+  border-radius: 15px;
+  padding: 13px 14px;
+  margin-top: 16px;
+}
+
+.testInstructions h3 {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.testInstructions__container {
+  margin-top: 9px;
+  padding-left: 20px;
+}
+
+.testInstructions__container ul {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.testInstructions__container li {
+  color: #2F3032;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 17px;
+}
+
+.showMoreLess {
+  font-weight: 500;
+  color: #2F3032;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+@media (max-width: 780px) {
+  .diagnosticChargesDrawer {
+    width: 400px;
+  }
+  .diagnosticDrawerHeadCont>h6 {
+    font-size: 18px;
+    line-height: 25px;
+  }
+
+  .diagnosticDrawerHeadCont>svg {
+    cursor: pointer;
+  }
+  .diagnosticChargesMsgCont>p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .diagnosticChargesMsgCont>p:nth-child(2){
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 20px;
+    color: #2B2B2B;
+    padding: 15px 0 0 20px;
+  }
+  .success>h1 {
+    font-size: 3rem;
+  }
+
+  /* .bookingSummary {
+    margin-top: 9rem;
+  } */
+
+  .bookingDiv {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+
+  .bookingSummary {
+    padding: 1rem 0;
+    width: 90vw;
+  }
+
+  .bookingSummary h1,
+  .bookingSummary h2 {
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  .bookingDiv {
+    margin-top: 1rem;
+  }
+
+  .userInfoCont {
+    column-gap: 20px;
+  }
+
+  .userInfoCont>p {
+    font-size: 14px;
+    font-weight: 500;
+    top: 12px;
+  }
+
+  .testCont {
+    gap: 20px;
+  }
+
+  .paymentTop>div:first-child {
+    flex-direction: column;
+  }
+
+  .paymentTop>div:first-child>span:first-child {
+    font-weight: 500;
+  }
+
+  .paymentTop>div:first-child>span:last-child {
+    padding: 0 0 1rem 2rem;
+  }
+
+  .child {
+    gap: unset;
+  }
+
+  /* .child>span:first-child {
+    font-weight: 500;
+  } */
+
+  .child>span:last-child {
+    text-align: start;
+  }
+
+  .orderDetails {
+    padding: 1rem 0 0 0;
+  }
+
+  .orderAmount {
+    padding-top: 0;
+  }
+
+  .totalFinalAmount {
+    padding: 0 0 0 0rem;
+  }
+
+  .testInstructions h3 {
+    font-size: 14px;
+  }
+
+  .testInstructions__container li {
+    font-size: 12px;
+  }
+  .bookingText{
+    font-size: 14px;
+  }
+  .orderDetails > h4{
+   font-size: 16px;
+   font-family: 'Poppins';
+   font-weight: 500;
+  }
+  .orderAmount {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 1rem 0 0 0;
+  }
+.bookingMain,
+.sampleCollect {
+  font-size: 14px;
+}
+}

@@ -1,0 +1,184 @@
+.togglesections {
+    margin: auto;
+    border-bottom: 1px solid gray;
+}
+
+.PattientBanner {
+    background: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/cb475dbb-4176-4a70-bae0-a6a1218ced12.webp");
+    background-size: cover;
+    /* background-size: 100% 100%; */
+    height: 90vh;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.ourStory {
+    font-size: 4rem;
+    color: #fff;
+    width: 92%;
+    margin: auto;
+}
+
+.ourStory>span {
+    font-weight: 400;
+}
+
+.togglelist {
+    display: flex;
+    max-width: 960px;
+    font-size: 2rem;
+    margin: auto;
+    justify-content: space-evenly;
+    list-style: none;
+}
+
+.togglelist>li {
+    /* width: 77px; */
+    cursor: pointer;
+    padding: 2rem;
+    text-align: center;
+    color: gray;
+    /* list-style-type: style none; */
+}
+
+.currentTestimonial {
+    border-bottom: 2px solid;
+    color: #e91e63 !important;
+}
+
+.testimonial_videos {
+    margin: 2rem auto;
+    max-width: 1250px;
+}
+
+.videos_section {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.videos_heading {
+    font-size: 3rem;
+    font-weight: 500;
+    color: #e91e63;
+    margin: 2rem 0;
+}
+
+.videosWidth {
+    width: 47%;
+    margin: 2rem 0;
+    height: 300px;
+}
+
+.photos_section {
+    max-width: 1250px;
+    margin: 2rem auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.photos {
+    width: 300px;
+    border: 1px solid gray;
+    margin: 1rem 0;
+}
+
+.testimonials_section {
+    max-width: 1250px;
+    display: flex;
+    margin: 3rem auto;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.testimonialImages {
+    width: 341px;
+    height: 341px;
+    /* background-color: #8a1717; */
+    display: flex;
+    background-position: center;
+    box-shadow: 0px 3px 6px #00000029;
+    border: 0.20000000298023224px solid #d3d3d3;
+    margin: 2rem 0;
+    background-size: 100%, 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.testiDesc {
+    font-size: 2rem;
+    background: #fff;
+    padding: 2rem;
+    color: #040404;
+    opacity: 0.9;
+}
+
+@media (max-width: 1024px) {
+    .PattientBanner {
+        background: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/cb475dbb-4176-4a70-bae0-a6a1218ced12.webp");
+        background-size: 100% 100%;
+        height: 50vh;
+        /* width: 105vh; */
+        align-items: center;
+        display: flex;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 780px) {
+    .PattientBanner {
+        margin-top: 7rem;
+        background: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/94bc3c95-19fc-4bd9-bc22-590ce2bb532e.webp");
+        background-size: 100% 100%;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-end;
+    }
+
+    .PattientBanner2 {
+        margin-top: 0rem !important;
+    }
+
+    .testimonialChild {
+        padding: 1rem 3rem;
+    }
+
+    .videosWidth {
+        width: 100%;
+        margin: 2rem 0;
+        height: 300px;
+    }
+
+    .ourStory {
+        font-size: 5rem;
+        color: #fff;
+        width: 56%;
+        /* margin: auto; */
+        margin-bottom: 13rem;
+        text-align: center;
+        /* border: 1px solid; */
+    }
+
+    .videos_section {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        flex-direction: column;
+    }
+
+    .right_sideTestimonial>img {
+        width: 126%;
+    }
+
+    .photos {
+        width: 100%;
+        border: 1px solid gray;
+        margin: 1rem 0;
+    }
+}

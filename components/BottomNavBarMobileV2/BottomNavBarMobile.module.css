@@ -1,0 +1,65 @@
+.bottomNav {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100vw;
+  height: 64px;
+  background: #ffffff;
+  transition: bottom 0.5s;
+  z-index: 1200;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-bottom: 10px;
+  box-shadow: 2px -6px 10px rgba(235, 235, 235, 0.48);
+}
+
+.bottomNav__item {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-direction: column;
+  min-width: 54px;
+  height: 100%;
+  row-gap: 7px;
+  padding: 0 5px;
+  border-radius: 10px;
+  width: 30vw;
+}
+
+.bottomNav__item__reports {
+  width: 40vw;
+}
+
+.bottomNav__text {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 14px;
+  text-align: center;
+  color: #2f3032;
+}
+
+.pill {
+  position: absolute;
+  border: none;
+  border-bottom: 3px solid #0e3f6c;
+  top: 0;
+  width: 12px;
+  border-radius: 0 0 4px 4px;
+  transition: left 0.15s linear;
+}
+
+.bottomNav__textActive {
+  color: #e00646;
+  font-weight: 500;
+}
+
+/* screen above 600px */
+
+@media screen and (min-width: 600px) {
+  .bottomNav {
+    display: none;
+  }
+}

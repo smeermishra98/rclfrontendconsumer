@@ -1,0 +1,109 @@
+@import "../../../styles/_responsive.scss";
+
+.bottomNav {
+  background: #ffffff;
+  box-shadow: 0px -4px 4px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  bottom: 0;
+  border-radius: 15px 15px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  width: 100vw;
+  z-index: 1300;
+
+  &__left {
+    display: flex;
+    align-items: center;
+
+    &__price {
+      display: flex;
+      flex-direction: column;
+      padding-right: 12px;
+
+      &__offerPrice {
+        font-weight: 600;
+        font-size: 18px;
+        color: #2f3032;
+      }
+
+      &__mainPrice {
+        font-weight: 400;
+        font-size: 14px;
+        text-decoration-line: line-through;
+        color: #c7c7c7;
+        margin-top: -5px;
+      }
+    }
+
+    &__discount {
+      font-weight: 500;
+      font-size: 10px;
+      line-height: 14px;
+      color: #2f3032;
+      height: 100%;
+      border-left: 1px solid #9d9fa1;
+      padding-left: 12px;
+
+      span {
+        font-weight: 700;
+      }
+    }
+  }
+
+  &__right {
+    &__btn {
+      background-color: #e00646;
+      padding: 7.5px 20px;
+      font-weight: 600;
+      font-size: 14px;
+      color: #ffffff;
+      border-radius: 15px;
+    }
+
+    &__btnV2 {
+      background-color: #31ccb0;
+      padding: 7.5px 20px;
+      font-weight: 600;
+      font-size: 14px;
+      color: #ffffff;
+      border-radius: 15px;
+    }
+  }
+}
+
+/* BounceInUp Entry Effect for any button or div */
+@keyframes bounceInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(1000px);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(-30px);
+  }
+  80% {
+    transform: translateY(10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.bounceInUp {
+  animation-name: bounceInUp;
+  animation-duration: 0.7s;
+}
+
+@include respond(tablet) {
+  .bottomNav {
+    display: none;
+  }
+}
+
+@include respond(desktop) {
+  .bottomNav {
+    display: none;
+  }
+}

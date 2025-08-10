@@ -1,0 +1,59 @@
+/* VARS ARE DEFINED IN 'globals.css' */
+.fadeOut {
+  animation: fade-out var(--back-animation-delay) linear 0ms;
+}
+
+@keyframes fade-out {
+  to {
+    opacity: 0 !important;
+  }
+}
+
+.fadeOutRight {
+  animation: fade-out-right var(--back-animation-duration) ease-in-out var(--back-animation-delay);
+  animation-fill-mode: forwards;
+}
+
+@keyframes fade-out-right {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+  to {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+.slideInRight {
+  animation-name: slide-in-right;
+  animation-duration: 250ms;
+}
+
+@keyframes slide-in-right {
+  from {
+    transform: translateX(100%);
+    visibility: visible;
+  }
+
+  to {
+    transform: translate(0, 0, 0);
+  }
+}
+
+.slideInLeft {
+  animation-name: slide-in-left;
+  animation-duration: 250ms;
+}
+
+@keyframes slide-in-left {
+  from {
+    transform: translateX(-100%);
+    visibility: visible;
+  }
+
+  to {
+    transform: translate(0, 0, 0);
+  }
+}

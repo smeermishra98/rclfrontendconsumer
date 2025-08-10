@@ -1,0 +1,369 @@
+.membershipBannerDiv {
+    /* margin-bottom: 2rem; */
+    cursor: pointer;
+}
+.membershipBannerDivMob {
+    /* margin-top: 1.5rem; */
+    /* margin-bottom: 1.5rem; */
+    display: block;
+}
+
+/* ------- Redplus ------- */
+
+.nav {
+    margin-block: 2rem;
+}
+.nav > span {
+    font-size: 2rem;
+    font-weight: 500;
+    color: #2B2B2B;
+}
+.nav > svg {
+    font-size: 3rem;
+    margin-inline: 2rem;
+    cursor: pointer;
+}
+.crownSvg {
+    position: absolute;
+    left: 41.10%;
+    /* top: -5.5%; */
+    top: -3.5rem;
+}
+.membershipMain {
+    background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/16c2a188-31a3-49af-b2dc-4818029f2d54.webp");
+    /* height: 65rem; */
+    background-repeat: round;
+    background-size: contain;
+    background-origin: padding-box;
+    margin: 4rem 1rem 2rem 1rem;
+    padding-bottom: 2rem;
+    position: relative;
+}
+.membershipMain > h3 {
+    display: flex;
+    justify-content: center;
+    font-size: 32px;
+    font-family: 'Galada';
+    /* color: #FDCA5C; */
+    background: linear-gradient(180deg, #E7A52E 0%, #FFE9BF 38.54%, #FDCA5C 100%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    padding-top: 6rem;
+    font-weight: 400;
+    line-height: 52px;
+
+}
+.membershipMain > span {
+    display: flex;
+    justify-content: center;
+    font-family: 'Galada';
+    font-size: 14px;
+    font-weight: 400;
+    color: #ffffff;
+}
+.benefitMain {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 2rem;
+}
+.benefitIcon {
+    background: linear-gradient(166.65deg, rgba(0, 96, 185, 0) 0%, #1B5081 100%);
+    border-radius: 50%;
+    width: 5.5rem;
+    height: 5.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.benefitIcon > svg {
+    margin-top: 6px;
+}
+.benefitDiv {
+    width: 6rem;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.benefitDiv > span {
+    font-family: 'Jost';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 10px;
+    line-height: 14px;
+    text-align: center;
+    color: #FFFFFF;
+    margin-top: 1rem;
+}
+
+.bulletPointDiv {
+    border: 1px solid #FFFFFF;
+    border-radius: 10px;
+    padding: 2rem;
+    margin-top: 3rem;
+    margin-inline: 2rem;
+    font-family: 'Jost';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 13px;
+    color: #FFFFFF;
+}
+
+.bulletPointDiv > ul > li {
+    margin-bottom: 1rem;
+    margin-inline: 3rem;
+    margin-top: 1rem;
+}
+.popperDiv {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+    align-items: center;
+}
+.popperDiv > svg {
+    font-size: 4rem;
+}
+.caption > p {
+    margin-inline: 2rem;
+    color: #ffffff;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+}
+.flipImage {
+    transform: scaleX(-1); 
+}
+
+.buttonDiv {
+    display: flex;
+    justify-content: center;
+    padding-inline: 2rem;
+    margin-top: 1rem;
+}
+.buyBtn {
+    font-weight: 500;
+    font-size: 16px;
+    max-width: 42rem;
+    display: flex;
+    justify-content: center;
+    margin-inline: auto;
+    margin-block: 1rem;
+    height: 5rem;
+    background: #E00646;
+    color: #ffffff;
+    align-items: center;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    cursor: pointer;
+}
+.pricingCards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 2rem 2rem 1rem 2rem;;
+    grid-gap: 1rem;
+}
+.card {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.radioBtn {
+    accent-color: #3da592;
+}
+.activeCard {
+    box-shadow: -5px 5px #31ccb0;
+    transition: all 250ms linear;
+}
+.innercontent {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 1.5rem;
+}
+.actualPrice {
+    font-size: 12px;
+    text-decoration-line: line-through;
+}
+.offerPrice {
+    font-size: 28px;
+    font-weight: 700;
+}
+.duration {
+    font-size: 12px;
+}
+.bookingTime {
+    width: 100%;
+    background-color: #659AC9;
+    font-size: 11px;
+    padding: 0.5rem 1.5rem;
+    border-radius: 0 0 10px 10px;
+    color: #ffffff;
+}
+.radio {
+    display: flex;
+    justify-content: space-between;
+}
+.tncdiv {
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 14px;
+    text-align: center;
+    text-decoration-line: underline;
+    display: flex;
+    justify-content: center;
+    color: #A7A7A7;
+    margin-bottom: 2rem;
+}
+
+/* ------- Sucess modal ------- */
+
+.sucessDiv {
+    background: url(https://staticcdn.redcliffelabs.com/media/gallary-file/None/95c8c462-f1c6-472a-ac65-7b23b985c933.webp);
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    width: 90vw;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    background-repeat: no-repeat;
+    padding: 2rem;
+    border-radius: 10px;
+}
+.congratsSpan {
+    font-size: 1.6rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    width: 21rem;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+.congratsSpan > svg {
+    font-size: 2.5rem;
+}
+.bottomCongrats {
+    font-size: 1.6rem;;
+}
+.redplusSucess {
+    font-family: 'Galada';
+    background-clip: text;
+    font-size: 2.2rem;
+    margin-inline: 0.5rem;
+    background: linear-gradient(0deg, #FFD336 0%, #CE5454 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.modalDiv {
+    /* margin-bottom: auto; */
+    outline: none;
+}
+
+/* ------- Membership saving ------- */
+.mainPremium {
+    border: 1px solid #FDE6BC;
+    border-radius: 10px;
+    margin-top: 2rem;
+    background-color: #ffffff;
+}
+.upperPremium {
+    display: flex;
+    align-items: center;
+    border-bottom: 0.5px dashed #A7A7A7;
+    padding: 2rem;
+}
+.upperPremium > svg {
+    margin-right: 2rem;
+}
+.rightUpperText {
+    display: flex;
+    flex-direction: column;
+}
+.boldTextPremium {
+    font-weight: 600;
+    font-size: 16px;
+}
+.normalTextPremium {
+    font-weight: 400;
+    font-size: 12px;
+}
+.exploreBenefit {
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.exploreBenefit > span {
+    font-size: 14px;
+    color: #659AC9;
+    margin-right: 1rem;
+}
+
+@media (min-width: 480px) {
+    .nav {
+      display: none;
+    }
+    .membershipMain {
+        background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/34a01750-ba98-4810-b5dd-a50004d2c0fc.webp");
+        font-size: 4.2rem;
+        background-size: cover;
+    }
+    .membershipMain > span {
+        font-size: 20px;
+    }
+    .crownSvg {
+        left: 45%;
+    }
+    .benefitMain {
+        justify-content: center;
+    }
+    .benefitDiv {
+        margin-inline: 2rem;
+    }
+    .bulletPointDiv {
+        margin-inline: 9rem;
+    }
+    .pricingCards {
+        margin: 3rem 3rem 1rem 3rem;
+        grid-gap: 3rem;
+    }
+    .buyBtn {
+        max-width: 57rem;
+    }
+    .actualPrice {
+        font-size: 1.6rem;
+    }
+    .offerPrice {
+        font-size: 4rem;
+        line-height: 42px;
+    }
+    .duration {
+        font-size: 2rem;
+    }
+    .bookingTime {
+        font-size: 1.4rem;
+    }
+    .bulletPointDiv {
+        margin-inline: 3rem;
+        width: 57rem;
+        padding: 1rem;
+    }
+    .bulletPointDiv > ul {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .crownSvg {
+        /* top: -4.5%; */
+        top: -3rem;
+    }
+    .sucessDiv {
+        height: 10rem;
+        width: 32.8rem;
+    }
+    .mainPremium {
+        margin-bottom: 2rem;
+    }
+    .tncdiv{
+      cursor: pointer;
+      margin-bottom: 2rem !important;
+    }
+}

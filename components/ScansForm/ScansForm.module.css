@@ -1,0 +1,259 @@
+.drowerDiv {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  row-gap: 2rem;
+  background-color: #ffffff;
+}
+.drowerDiv h1 {
+  color: #0e3f6c;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: initial;
+  letter-spacing: 0;
+  text-transform: capitalize;
+  font-size: 2.5rem;
+  font-weight: 500;
+  opacity: 1;
+  margin-top: -10px;
+}
+
+.drowerDiv ::placeholder {
+  color: black;
+}
+
+.drowerDiv input {
+  width: 100%;
+  height: 48px;
+  border-radius: 10px;
+  border: none;
+  padding: 1rem;
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 3px;
+  border: 1px solid #d9d9d9;
+}
+
+.drowerDiv button {
+  background: #e00646;
+  border-radius: 15px;
+  width: 100%;
+  height: 48px;
+  opacity: 1;
+  border: none;
+  text-align: center;
+  letter-spacing: 0px;
+  color: #ffffff;
+  text-transform: capitalize;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.formError {
+  color: red;
+  font-size: 1.2rem;
+}
+.cityList {
+  background: #fff 0 0 no-repeat padding-box;
+  cursor: pointer;
+  font-size: 16px;
+  height: auto;
+  opacity: 1;
+  padding: 0px;
+  width: 100%;
+  margin: auto;
+  margin-top: -5px;
+}
+.displayNone {
+  display: none;
+}
+.cityListVal {
+  border: 1px solid gainsboro;
+  padding: 1rem;
+  text-align: start;
+  border-radius: 10px;
+}
+.cityListVal:hover {
+  background: #f1eeee;
+}
+
+.crossIcon {
+  display: flex;
+  justify-content: flex-end;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.successMsgDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.scansform_name {
+  font-size: 12px;
+  font-weight: 500;
+}
+.scansform_input_container {
+  padding-bottom: 16px;
+}
+.scansform_checkbox p {
+  font-weight: 500;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.scansform_checkbox .wtsapIcon {
+  font-size: 2.5rem;
+  color: #2bcc57;
+  margin: 2px 5px 2px 10px;
+}
+
+@media (max-width: 780px) and (min-width: 480px) {
+  .container {
+    width: 100%;
+  }
+  .cardpart2 h3 {
+    font-size: 1.5rem;
+  }
+  .cardpart2 p {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    margin: 1rem;
+  }
+  .headingDiv {
+    padding-bottom: 20px;
+  }
+  .contentDiv {
+    display: flex;
+    flex-direction: column;
+    row-gap: 3rem;
+  }
+  .cardDiv {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 0 0 1rem;
+  }
+  .cardpart1 {
+    width: 46%;
+    padding: 0;
+  }
+  .cardpart2 {
+    width: 46%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 2rem;
+  }
+  .cardpart2 h3 {
+    font-size: 1.7rem;
+  }
+  .cardpart2 p {
+    font-size: 1.5rem;
+    font-weight: 400;
+    text-align: start;
+  }
+  .btndiv {
+    display: flex;
+    flex-direction: column-reverse;
+    row-gap: 2rem;
+  }
+  .btn1 button {
+    width: 100%;
+    border-radius: 5px;
+    justify-content: center;
+    column-gap: 0;
+    border: 2px solid #d6d6d6;
+    cursor: pointer;
+    background: #fff;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .btn3 button {
+    width: 100%;
+    border-radius: 5px;
+    justify-content: center;
+    column-gap: 1;
+    border: 2px solid #d6d6d6;
+  }
+  .arrowdiv1 {
+    background: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30px;
+    padding: 0;
+  }
+  .arrowdiv1 svg {
+    font-size: 4rem;
+  }
+  .btn2 button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background: transparent
+      linear-gradient(264deg, #659ac9 0%, #386b99 51%, #0e3f6c 100%) 0% 0%
+      no-repeat padding-box;
+    border-radius: 4px;
+    opacity: 1;
+    cursor: pointer;
+    padding: 0px;
+    font-size: 16px;
+    font-weight: 500;
+  }
+  .arrowdiv2 {
+    display: none;
+  }
+  .cityList {
+    width: 100%;
+  }
+  .drowerDiv h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0;
+    margin-left: 2px;
+  }
+  .cardDiv:hover {
+    transition: all 0.3s ease;
+    background-color: #ffffff;
+  }
+}
+
+.formContainer > h3 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #000000;
+  padding-bottom: 16px;
+}
+@media (max-width: 480px) {
+  .drowerDiv {
+    display: flex;
+    justify-content: center;
+  }
+
+  .drowerDiv h1 {
+    font-size: 18px;
+  }
+  .drowerDiv input {
+    width: 100%;
+    height: 48px;
+  }
+
+  .drowerDiv button {
+    width: 100%;
+    height: 48px;
+  }
+  .drowerDiv ::placeholder {
+    /* Chrome, Firefox, Opera, Safari 10.1+ */
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,99 @@
+.member_container {
+    width: 100%;
+    height: 224px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+  .member_container >h2 {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 36px;
+    color: #0e3f6c; 
+  }
+  
+  .members_discount {
+    width: 60%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .box {
+    width: 32%;
+    height: 100%;
+    border-radius: 15px;
+    box-shadow: 0 0 10px  #8F8F8F33; /* Add box shadow here */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .icons{
+    width: 90px;
+    height: 90px;
+    padding: 15px;
+    border-radius:  50%;
+    background-color: #F9E0DB80;
+  }
+  .box>p{
+     width:  170px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-wrap: wrap;
+    text-align: center;
+  }
+  @media only screen and (max-width: 768px) {
+    .member_container{
+      width: 100%;
+      height:  auto;
+      margin: 20px 0px 20px 0px;
+    }
+    .member_container>h2{
+     text-align: left;
+     
+    }
+    .members_discount {
+       width: 90%;
+      
+       height: 100px;
+      align-items: center;
+    }
+    .member_container > h2 {
+      
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 24px;
+      text-align: left;
+       
+    }
+    .box{
+        width: 104px;
+        height: 100px;
+    }
+    .icons {
+        width: 40px;
+        height: 40px;
+        padding: 8px;
+        
+      }
+      .icon_size>{
+        width: 24px;
+        height: 24px;
+      }
+    .box>p{
+        width: 90%;
+        font-size: 8px;
+        font-weight: 400;
+        line-height: 13px;
+    }
+  }
+  

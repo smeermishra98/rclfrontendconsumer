@@ -1,0 +1,12 @@
+.loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* position: absolute;
+  top: 0;
+  left: 0; */
+  background:
+    /* radial-gradient(closest-side, var(--loader-background-color) calc(100% - var(--loader-thickness)), transparent calc(100% - var(--loader-thickness)) 100%), */
+    conic-gradient(var(--loader-primary-color) calc(var(--loader-value) * 1%), var(--loader-secondary-color) 0);
+}

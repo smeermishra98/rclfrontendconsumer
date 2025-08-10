@@ -1,0 +1,9 @@
+.viewDetails{
+  border: 1px solid;
+}
+
+@media (max-width: 780px) {
+  .bookAgainDiv {
+      display: flex;
+  }
+}

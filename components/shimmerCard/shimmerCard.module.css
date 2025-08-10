@@ -1,0 +1,87 @@
+.shimmerNewCont {
+  position: relative;
+  width: min(1200px, 90vw);
+  margin: 2rem auto;
+}
+.logoCont {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100px;
+  height: auto;
+
+  mask: linear-gradient(-60deg, #000 30%, #0005, #000 70%) right/300% 100%;
+  /* background-repeat: no-repeat; */
+  animation-name: logoShine;
+  animation-duration: 1.5s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  /* opacity: 0.8; */
+}
+
+@keyframes logoShine {
+  0% {
+    mask-position: right;
+  }
+  100% {
+    mask-position: left;
+  }
+}
+
+.shimmerEffectNew {
+  height: 20rem;
+  border-radius: 10px;
+  background: #f5f5f5;
+  /* background:  gainsboro;
+  background-repeat: no-repeat;
+  animation-name: shimmerNew;
+  animation-duration: 2.5s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite; */
+}
+@keyframes shimmerNew {
+  0% {
+    opacity: 0.9;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 0.9;
+  }
+}
+@media screen and (min-width: 780px) {
+  .shimmerEffectNew {
+    height: 40rem;
+  }
+}
+
+.shimmerEffect {
+  height: 20rem;
+  width: min(1200px, 90vw);
+  margin: 2rem auto;
+  border-radius: 10px;
+  background: gainsboro;
+  background: linear-gradient(to right, #f6f6f6 8%, #f0f0f0 18%, #f6f6f6 33%);
+  background-size: 200% 100% !important;
+  /* background-repeat: no-repeat; */
+  animation-name: shimmer;
+  animation-duration: 1s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-fill-mode: forwards;
+}
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+@media screen and (min-width: 780px) {
+  .shimmerEffect {
+    height: 40rem;
+  }
+}

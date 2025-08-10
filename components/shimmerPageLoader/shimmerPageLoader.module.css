@@ -1,0 +1,94 @@
+.cont {
+  height: 100vh;
+  width: 100vw;
+  background: white;
+  position: fixed;
+  /* z-index: 1001; */
+  z-index: 1020;
+  top: 0;
+  left: 0;
+}
+
+.blockCont {
+  width: min(1200px, 90vw);
+  margin: 2rem auto;
+  border-radius: 10px;
+}
+
+.block1 {
+  height: 20rem;
+}
+
+.block2 {
+  height: 10rem;
+  margin: 1.5rem auto;
+}
+
+.block3 {
+  height: 2rem;
+  display: block;
+  margin: 1rem auto;
+  border-radius: 4px;
+}
+
+.sqrsCont {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto;
+  gap: 1rem;
+  width: 90vw;
+  margin: auto;
+  justify-content: space-between;
+  justify-items: center;
+}
+
+.sqrBlock {
+  width: 25vw;
+  height: 10rem;
+  border-radius: 5px;
+}
+
+.shimmerEffect {
+  background: gainsboro;
+  background: linear-gradient(to right, #f6f6f6 8%, #f0f0f0 18%, #f6f6f6 33%);
+  background-size: 200% 100% !important;
+  /* background-repeat: no-repeat; */
+  animation-name: shimmer;
+  animation-duration: 1s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-fill-mode: forwards;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+@media screen and (min-width: 780px) {
+  .cont {
+    display: none;
+  }
+}
+
+.skeleton {
+  animation-duration: 1s;
+  animation-fill-mode: forwards;
+  animation-iteration-count: infinite;
+  animation-name: Skeleton__shimmer__GLYlv;
+  animation-timing-function: linear;
+  background: #f6f7f8;
+  background-image: linear-gradient(to right,
+      #f6f7f8 0,
+      #edeef1 20%,
+      #f6f7f8 40%,
+      #f6f7f8 100%);
+  background-repeat: no-repeat;
+  background-size: 200vw 100vh;
+  border-radius: 4px;
+}

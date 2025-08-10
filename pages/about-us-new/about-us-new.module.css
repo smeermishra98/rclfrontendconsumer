@@ -1,0 +1,443 @@
+.cardCarowsel {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow: auto;
+  margin: 20px 16px;
+  column-gap: 16px;
+}
+
+.Qdiv h2 {
+  font-family: Jost;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 23px;
+  letter-spacing: 0em;
+  text-align: left;
+  color: #2B2B2B;
+}
+.Qdiv p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #2b2b2b;
+}
+
+.yerasBanner {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+.yerasBanner .Qdiv {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+
+.yearsbannerDiv {
+  border-radius: 10px;
+}
+
+.GlucoseToGeneticsDiv {
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+.GlucoseToGeneticsDiv .Qdiv {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+
+.GlucoseCardsDiv {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+
+.GlucoseCard {
+  background: #f5f5f5;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 16px;
+  width: auto;
+}
+.GlucoseCardPart1 {
+  width: 15%;
+  height: auto;
+}
+.GlucoseCardPart2 {
+  width: 70%;
+  padding: 20px 0;
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #2b2b2b;
+}
+.OurLogoDiv {
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+.OurLogoDiv .Qdiv{
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+.logoDiv {
+  width: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.LogoCardsDiv {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+.LogoCard {
+  background: #f5f5f5;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  column-gap: 20px;
+  width: auto;
+  padding: 5px 10px;
+}
+.LogoCardPart1 {
+  width: 15%;
+  height: auto;
+  padding-top: 10px;
+}
+.LogoCardPart2 {
+  width: 75%;
+  padding: 14px 0;
+}
+
+.LogoCardPart2 span {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 23px;
+  color: #2b2b2b;
+}
+
+.LogoCardPart2 p {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #2b2b2b;
+}
+.OurCoreValuesDiv {
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+.CoreValues {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 20px;
+  row-gap: 20px;
+}
+
+.CoreValuesCard {
+  background: #f5f5f5;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  row-gap: 20px;
+  column-gap: 28px;
+  width: 94px;
+  height: 125px;
+  padding: 0 14px;
+}
+.CoreValuesCardPart1 {
+  /* padding: 30px 30px 20px 30px; */
+  /* height: 50%; */
+  width: 35px;
+  height: auto;
+}
+.CoreValuesCardPart2 span {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 23px;
+  color: #2b2b2b;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+@media (min-width: 480px) {
+  .cardCarowsel {
+    margin: 60px 30px 30px;
+    column-gap: 70px;
+    overflow: unset;
+    justify-content: space-between;
+  }
+
+  .mobileBanner {
+    width: auto;
+    height: 372px;
+    background-image: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/332a3f88-d429-4ffb-83f3-1a318e9f29cc.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 8px;
+  }
+  .mobileBanner h1 {
+    color: #ffffff;
+    font-family: Jost;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 32px;
+    letter-spacing: 0em;
+    text-align: center;
+  }
+
+  .yerasBanner {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+  }
+  .Qdiv {
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+  }
+  .Qdiv h2 {
+    font-family: Jost;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 35px;
+    letter-spacing: 0em;
+    text-align: left;
+  }
+  .Qdiv p {
+    font-size: 20px;
+    line-height: 28.9px;
+  }
+  .yearsbannerDiv {
+    height: auto;
+  }
+  .GlucoseToGeneticsDiv {
+    padding: 30px;
+  }
+  .GlucoseToGeneticsDiv .Qdiv {
+    padding: 0;
+  }
+  .GlucoseCardsDiv {
+    display: flex;
+    flex-direction: row;
+    column-gap: 40px;
+    padding: 30px 0;
+  }
+
+  .GlucoseCard {
+    width: 100%;
+    height: 130px;
+    column-gap: 20px;
+    justify-content: flex-start;
+    padding: 20px 10px;
+  }
+  .GlucoseCardPart1 {
+    width: 20%;
+    height: auto;
+  }
+  .GlucoseCardPart2 {
+    width: 75%;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 24px;
+    color: #2b2b2b;
+  }
+  .GlucoseCardPart {
+    width: 390px;
+    height: 100px;
+    border-radius: 10px;
+  }
+  .OurLogoDiv {
+    padding: 30px;
+  }
+  .OurLogoDiv1 {
+    display: flex;
+    flex-direction: row;
+    column-gap: 40px;
+  }
+  .OurLogoDiv .Qdiv {
+    width: 50%;
+    padding: 0;
+  }
+  .OurLogoDiv .Qdiv p {
+    font-size: 18px;
+    font-weight: 400;
+  }
+  .logoPicDiv{
+    width: 230px;
+    height: 230px;
+  }
+  .OurLogoDiv .logoDiv {
+    width: 50%;
+    margin-bottom: 0;
+  }
+  .OurLogoDiv .LogoCardsDiv {
+    flex-direction: row;
+    column-gap: 30px;
+    margin-top: 30px;
+    padding: 0px;
+  }
+
+  .OurLogoDiv .LogoCard {
+    justify-content: flex-start;
+    align-items: center;
+    width: 600px;
+    height: 135px;
+    padding: 0 10px;
+    column-gap: 15px;
+  }
+  .OurLogoDiv .LogoCardPart1 {
+    width: 15%;
+    height: auto;
+    padding-top: 0px;
+  }
+
+  .OurLogoDiv .LogoCardPart2 {
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    padding: 24px 0;
+  }
+  .OurLogoDiv .LogoCard span {
+    font-size: 24px;
+    font-weight: 600;
+  }
+  .OurLogoDiv .LogoCard p {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+  }
+  .OurCoreValuesDiv {
+    padding: 30px;
+  }
+  .CoreValues {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 20px;
+    row-gap: 20px;
+    padding: 30px 0;
+  }
+  .CoreValuesCard {
+    width: 222px;
+    height: 107px;
+    flex-direction: row;
+    column-gap: 10px;
+    padding: 0 20px;
+  }
+  .CoreValuesCardPart1 {
+    width: 40%;
+    height: auto;
+  }
+  .CoreValuesCardPart2 {
+    width: 60%;
+  }
+  .CoreValuesCardPart2 span {
+    font-size: 20px;
+    font-weight: 500;
+  }
+  .OurCoreValuesDiv .Qdiv {
+    padding: 0;
+  }
+}
+
+@media (max-width: 1025px) {
+  .cardCarowsel {
+    column-gap: 20px;
+  }
+}
+
+@media (max-width: 780px) and (min-width: 480px) {
+  .mobileBanner {
+    height: 200px;
+  }
+  .Qdiv h2 {
+    font-size: 20px;
+    line-height: 24px;
+  }
+  .Qdiv p {
+    font-size: 16px;
+    line-height: 25px;
+  }
+  .cardCarowsel {
+    column-gap: 20px;
+    display: flex;
+    flex-wrap: nowrap;
+    overflow: auto;
+  }
+  .GlucoseCard {
+    padding: 0 10px;
+    column-gap: 10px;
+  }
+  .GlucoseCardPart1 {
+    width: 25%;
+  }
+  .GlucoseCardPart2 {
+    width: 70%;
+    line-height: 18px;
+    font-size: 14px;
+  }
+  .OurLogoDiv .LogoCard span {
+    font-size: 16px;
+  }
+  .OurLogoDiv .LogoCard p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .OurLogoDiv .logoDiv {
+    width: 40%;
+  }
+  .OurLogoDiv .Qdiv p {
+    font-size: 16px;
+  }
+  .CoreValuesCard {
+    width: 210px;
+    height: 80px;
+  }
+  .CoreValuesCardPart1 {
+    width: 30%;
+    height: auto;
+  }
+  .CoreValuesCardPart2 {
+    width: 55%;
+  }
+  .CoreValuesCardPart2 span {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 350px) {
+  .CoreValuesCard {
+    width: 80px;
+    height: 110px;
+    row-gap: 10px;
+  }
+}

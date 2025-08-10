@@ -1,0 +1,38 @@
+.noDataModel {
+    height: calc(100vh - 12rem);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.box{
+ 
+    margin: 3rem auto;
+}
+.emptyImage {
+    border: 1px solid gainsboro;
+    border-radius: 59%;
+    height: 19rem;
+    width: 19rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.button {
+    width: 34rem;
+    font-size: 2rem;
+    color: #fff;
+    height: 60px;
+    background: #E5184E 0% 0% no-repeat padding-box;
+    border-radius: 5px;
+    opacity: 1;
+    font-weight: 500;
+    border: 1px solid #E5184E;
+    font-family: "jost";
+}
+
+
+@media(max-width:580px){
+ 
+}

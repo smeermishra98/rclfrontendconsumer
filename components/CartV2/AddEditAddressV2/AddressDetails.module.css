@@ -1,0 +1,184 @@
+.cont {
+  width: 450px;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 16px;
+}
+
+.head>svg {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.head>h6 {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 31px;
+  color: #2b2b2b;
+}
+
+.subHead {
+  font-family: var(--font-primary);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+}
+
+.selectedLocation {
+  padding: 24px;
+  border-bottom: 1px solid #ebebeb;
+  border-top: 1px solid #ebebeb;
+  margin: 0;
+}
+
+.form__wrapper {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inputCont {
+  margin-top: 0;
+}
+
+.inputCont>h6 {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  color: #000000;
+}
+
+.inputCont>input {
+  width: 100%;
+  outline: none;
+  border: 1px solid #D9D9D9;
+  margin-top: 5px;
+  border-radius: 15px;
+  padding: 10px;
+  font-size: 14px;
+  font-family: var(--font-primary);
+}
+
+.lower__div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  gap: 22px;
+}
+
+.del__icon {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f5f5;
+  border-radius: 15px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.inputCont:first-child>div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* gap: 16px; */
+  flex-wrap: wrap;
+  margin-top: 5px;
+}
+
+.mono__book__option {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 44px;
+  text-transform: capitalize;
+  color: #000000;
+  height: 44px;
+  cursor: pointer;
+  border-radius: 15px;
+  text-align: center;
+  width: calc((100% - 50px) / 4);
+  transition: all 250ms linear;
+  background-color: white;
+}
+
+@media screen and (max-width: 576px) {
+  .cont {
+    margin: 0;
+    border: none;
+    width: 100vw;
+    padding: 20px 0px;
+  }
+
+  .head {
+    padding: 0 16px 18px 16px;
+  }
+
+  .head>h6 {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+
+    color: #2b2b2b;
+  }
+
+  .selectedLocation {
+    padding: 20px 16px;
+  }
+
+  .form__wrapper {
+    padding: 20px 16px;
+  }
+
+  .inputCont>h6 {
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 18px;
+    color: #000000;
+  }
+
+  .inputCont>input {
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 18px;
+    /* text-transform: capitalize; */
+    color: #000000;
+  }
+
+  .del__icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .head>svg {
+    font-size: 20px;
+    cursor: pointer;
+  }
+
+  /* .inputCont:first-child>div {
+    gap: 6px;
+  } */
+
+  .mono__book__option {
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 18px;
+    color: #000000;
+    height: 42px;
+    line-height: 42px;
+    cursor: none;
+    border-radius: 15px;
+    width: calc((100% - 30px) / 4);
+    cursor: none;
+  }
+}

@@ -1,0 +1,143 @@
+.main__container {
+  max-width: 1233px;
+  margin: auto;
+  font-family: "Poppins";
+  width: 100%;
+}
+.main__subContainer {
+  display: flex;
+  justify-content: space-between;
+  height: auto;
+  padding-top: 40px;
+  grid-gap: 18px;
+}
+
+.main__container h2 {
+  font-size: 24px;
+  color: #0e3f6c;
+  font-weight: 600;
+  line-height: 24px;
+}
+.counts__icon {
+  min-width: 34px;
+  border-radius: 50%;
+  width: 43px;
+  height: 43px;
+  padding: 10px;
+  background: linear-gradient(223.23deg, #ffffff -39.74%, #dbf5f9 94.44%);
+  color: #000;
+  text-align: center;
+  font: 16px Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+.subHeading__bookTest {
+  width: 294px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 27px;
+  color: #0e3f6c;
+  font-family: "Poppins";
+  font-style: normal;
+  margin-top: 16px;
+}
+
+.bookTestHeading {
+  height: 72px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  margin-top: 6px;
+}
+
+@media (max-width: 600px) {
+  .main__container {
+    margin: auto;
+    font-family: "Poppins";
+    width: 100%;
+  }
+  .main__subContainer {
+    justify-content: space-between;
+    height: 100%;
+    flex-direction: column;
+    padding: 20px 34px 10px 16px;
+    gap: 28px;
+  }
+  .main__container h2 {
+    width: 237px;
+    height: 24px;
+    margin-left: 16px;
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    text-transform: capitalize;
+    background: #0e3f6c;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+  }
+  .bookTestPointOne {
+    display: flex;
+    column-gap: 19px;
+  }
+  .subHeading__bookTest {
+    width: 100%;
+    height: 21x;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 27px;
+    color: #0e3f6c;
+    font-family: "Poppins";
+    font-style: normal;
+    margin-top: 0px;
+    left: 69px;
+  }
+  .bookTestHeading {
+    width: 100%;
+    height: 36px;
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+    color: #000000;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1100px) {
+  .main__container {
+    margin: auto;
+    padding: 0px 16px;
+    width: 100%;
+  }
+  .main__container h2 {
+    font-size: 24px;
+    color: #0e3f6c;
+    font-weight: 600;
+    line-height: 24px;
+  }
+  .main__subContainer {
+    display: flex;
+    justify-content: space-between;
+    height: auto;
+    padding-top: 40px;
+    grid-gap: 18px;
+  }
+  .subHeading__bookTest {
+    width: auto;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 27px;
+    color: #0e3f6c;
+    font-family: "Poppins";
+    font-style: normal;
+    margin-top: 16px;
+  }
+}

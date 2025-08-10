@@ -1,0 +1,824 @@
+.imagine_Ourpackage_Lp {
+ background-color: #f5f5f5;
+}
+.lpImagingMainDiv {
+  width: 100%;
+}
+.lpImagingDiv {
+  width: 100%;
+  height: 93vh;
+  display: flex;
+  flex-direction: column;
+  background: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/6de1c1f6-2eb1-4e63-9178-15825533326b.webp");
+  background-size: 100% 100%;
+  overflow: hidden;
+}
+.imagingLogoDiv {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  height: 8%;
+  margin-top: 2rem;
+  margin-left: 3rem;
+}
+.imagingLogoDiv > img {
+  width: 15rem;
+}
+.imagingTwoDiv {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  height: 85%;
+}
+
+.imagingDiv1 {
+  width: 35%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  margin-top: 5rem;
+}
+.imagingDiv1 .imagingPackageName {
+  font-size: 4.5rem;
+  color: #e5184e;
+  font-weight: 600;
+  padding-left: 8rem;
+  margin-top: 1rem;
+}
+.imagingDiv1 .imagingPara {
+  font-size: 2rem;
+  color: #707070;
+  font-weight: 400;
+  padding-left: 8rem;
+}
+.imagingDiv1 .parameterDiv {
+  width: 90%;
+  background-color: #fff;
+  border: 3px solid #f7ded4;
+  display: flex;
+  flex-direction: column;
+  margin: 2rem 0;
+  /* padding-right: 2rem; */
+  padding: 1rem;
+  padding-left: 8rem;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.imagingLowerDiv {
+  display: flex;
+  flex-direction: column;
+  padding-left: 8rem;
+}
+.spanTitle2 {
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #707070;
+}
+.imagingDiv1 .spanTitle {
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #707070;
+}
+.spanDesC1 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #707070;
+  text-decoration: line-through;
+}
+.imagingDiv1 .spanDesc {
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: #707070;
+}
+.spanDesC2 {
+  font-size: 2rem;
+  font-weight: 500;
+  color: #e5184e;
+  margin-left: 1rem;
+}
+.imagingDiv2 {
+  width: 36%;
+  display: flex;
+}
+.lpImagingFormDiv {
+  width: 100%;
+  display: flex;
+}
+
+.lpImagingFormDiv>form {
+  width: 90%;
+  height: 87%;
+}
+.lpImagingFormDiv .form__div {
+  padding: 2rem;
+  background: #0e3f6c;
+  margin: 0;
+  width: 100%;
+  border-radius: 8px;
+}
+
+.lpImagingFormDiv .form__div>h4 {
+  color: #fff;
+}
+.form__div>h4 {
+  height: 56px;
+  display: flex;
+  align-items: center;
+  letter-spacing: 0;
+  text-transform: capitalize;
+  font-size: 3rem;
+  font-weight: 500;
+  opacity: 1;
+}
+.lpImagingMobile {
+  display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.lpImaging {
+  background: url(https://staticcdn.redcliffelabs.com/media/gallary-file/None/369d3510-bc43-4feb-a1c1-165caf6b2ca5.webp);
+  height: 85vh;
+  width: 100%;
+  background-size: 100% 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.lpImaginContainer {
+  max-width: 1250px;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: auto;
+  padding-left: 1rem;
+}
+.lpImgingLeftside {
+  width: 50%;
+}
+.imglpLogo {
+  width: 16rem;
+  margin: 0 0;
+}
+.imagingText {
+  display: flex;
+  flex-direction: column;
+}
+
+.brightText {
+  font-size: 3.3rem;
+  color: #0e3f6c;
+  font-weight: 800;
+}
+.pinkText {
+  font-size: 3.2rem;
+  color: #e71850;
+  font-weight: 500;
+}
+.subText {
+  text-align: left;
+  /* font: normal normal medium 28px/41px Jost; */
+  letter-spacing: 0;
+  color: #a7a7a7;
+  text-transform: capitalize;
+  opacity: 1;
+  font-size: 2rem;
+  font-weight: 400;
+}
+.ImagingpriceTag {
+  font-size: 3rem;
+  color: gray;
+  font-weight: 500;
+  margin: 2rem 0;
+}
+.ImagingpriceTag >span {
+  color: #31ccb0;
+  font-weight: 500;
+  font-size: 4rem;
+}
+
+.mri_card {
+  width: 62%;
+  display: flex;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+  background: #fff;
+  box-shadow: 0 3px 6px #00000029;
+  border-radius: 10px;
+  opacity: 1;
+  justify-content: space-evenly;
+  padding: 1rem 0;
+}
+.lpImagingCard {
+  display: flex;
+  align-items: center;
+  font-size: 1.5rem;
+  color: gray;
+  width: 16rem;
+  border-radius: 5px;
+  margin: 0.9rem 0;
+}
+.lpImagingCard img {
+  width: 20px;
+  margin: 0 1rem;
+}
+
+.MobilePackageCard{
+  display: none;
+}
+.lpImgingRightside {
+  width: 34%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.lpImagingFormDiv {
+  width: 100%;
+  display: flex;
+}
+.lpImagingFormDiv > form {
+  width: 90%;
+  height: 87%;
+}
+.lpImagingFormDiv .form__div {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  background: #0e3f6c;
+  margin: 0;
+  width: 100%;
+  border-radius: 8px;
+  position: relative;
+}
+.form__div>h4 {
+  height: 56px;
+  display: flex;
+  align-items: center;
+  letter-spacing: 0;
+  text-transform: capitalize;
+  font-size: 3rem;
+  font-weight: 500;
+  opacity: 1;
+}
+.lpImagingFormDiv .form__div>h4 {
+  color: #fff;
+}
+.imagingSubmit {
+  width: 100%;
+}
+.mobileBackground {
+  margin-top: 0;
+}
+
+
+.lpImagingFormDiv .numBox {
+  height: 45px;
+  border-radius: 4px;
+}
+.form__input {
+  display: flex;
+  border: 1px solid #ccc;
+  flex-direction: revert;
+  width: 100%;
+  justify-content: space-between;
+  overflow: hidden;
+  align-items: center;
+  background:#fff;
+  /* height: 53px; */
+}
+.userIcon {
+  padding: 0;
+  font-size: 2.2rem;
+  display: flex;
+  width: 45px;
+  color: gray;
+  margin-left: 12px;
+  margin-right: 7px;
+}
+.inputDiv {
+  width: 100%;
+}
+.inputDiv > input {
+  border: none;
+  width: 90%;
+  height: 40px;
+  font-size: 2rem;
+  font-family: Jost;
+}
+.displayNone {
+  display: none;
+}
+.FormError {
+  color: red;
+  margin-left: 8px;
+  font-size: 18px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+.numIcon {
+  font-size: 2rem;
+  width: 45px;
+  color: gray;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+.lpImagingFormDiv .citySelect {
+  height: 45px;
+  border-radius: 4px;
+}
+
+.citySelect {
+  display: flex;
+  padding: 1px;
+  border: 1px solid #ccc;
+  flex-direction: revert;
+  width: 100%;
+  justify-content: space-between;
+  overflow: hidden;
+  align-items: center;
+  position: relative;
+  background: #fff;
+  /* height: 53px; */
+}
+.lpImagingFormDiv .locIcon {
+  font-size: 2rem;
+}
+.locIcon {
+  /* font-size: 2.2rem; */
+  color: gray;
+  display: flex;
+  margin-left: 10px;
+  width: 45px;
+  align-items: center;
+    justify-content: center;
+}
+.lpImagingFormDiv .citySelect > input {
+  height: 35px;
+  padding-left: 8px;
+}
+.citySelect > input {
+  width: 100%;
+  font-size: 2rem;
+  padding: 0;
+  /* height: 30px; */
+  background: #fff 0 0 no-repeat padding-box;
+  /* border: none; */
+  opacity: 1;
+  font-family: Jost;
+}
+.lpImagingFormDiv .citySelect {
+  height: 45px;
+  border-radius: 4px;
+}
+.lpImagingFormDiv .lastInput {
+  flex-direction: row;
+  background: 0 0;
+  border: none;
+}
+.form__input {
+  display: flex;
+  /* border: 1px solid #ccc; */
+  /* flex-direction: revert; */
+  width: 100%;
+  justify-content: space-between;
+  overflow: hidden;
+  align-items: center;
+  height: 53px;
+}
+.lpImagingFormDiv .lastInputDiv {
+  width: 100%;
+  background: #fefefe;
+  display: flex;
+  padding-left: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  height: 45px;
+  border-radius: 4px;
+}
+.LInputDiv>input {
+  width: 38rem!important;
+}
+.lastInputDiv>input {
+  /* width: 30rem; */
+  font-family: Jost;
+  font-size: 18px;
+}
+.lastInputDiv input[type=file] {
+  display: none;
+}
+.lpImagingFormDiv .lastuserIcon {
+  background: #31ccb0;
+  cursor: pointer;
+  color: #fff;
+  height: 45px;
+  /* width: 15%; */
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  font-size: 2.3rem;
+  border-radius: 4px;
+}
+.lpImagingFormDiv .form__div>button {
+  border-radius: 4px;
+  margin: 0;
+  height: 50px;
+}
+.form__div>button {
+  /* height: 53px; */
+  /* background: #fe4173 0 0 no-repeat padding-box; */
+  box-shadow: 0 3px 6px #00000029;
+  opacity: 1;
+  border: none;
+  /* cursor: pointer; */
+  font-size: 2.5rem;
+  font-weight: 500;
+  /* margin-top: 0; */
+  font-family: Jost,sans-serif;
+  color: #ffff;
+  /* border-radius: 5px; */
+}
+.disabled {
+  cursor: not-allowed!important;
+  background: #ee7e9c!important;
+}
+
+
+.parentDivImagine {
+  max-width: 1250px;
+  margin: 0rem auto;
+  width: 100%;
+  
+}
+.imagine_heading > h2 {
+  font-size: 4.5rem;
+}
+.textPink {
+  color: #e5184e;
+  font-weight: 500;
+}
+.imagine_heading>span {
+  color: gray;
+  font-size: 2.4rem;
+}
+
+.ImagineDiscalimer {
+  background: #0e3f6c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  padding: 15px;
+  font-size: 1.5rem;
+}
+.imagineCardRow {
+  display: flex;
+  margin: 3rem 0;
+  align-items: center;
+  justify-content: space-between;
+}
+.cardImagine {
+  display: flex;
+  flex-direction: column;
+  width: 179px;
+  box-shadow: 0 3px 6px #00000014;
+  height: 175px;
+  background: #fff;
+  align-items: center;
+  justify-content: space-evenly;
+margin: 1rem 0px;}
+  .cardImagine>span {
+    font-size: 2rem;
+}
+.cardImagine > img{
+  width: 54px;
+  height: auto;
+}
+.textBlue{
+  color:#0e3f6c;
+  font-weight: 500;
+}
+.imagineCardRow {
+  display: flex;
+  margin: 0rem 0;
+  padding: 20px 0px;
+  align-items: center;
+  justify-content: space-between;
+}
+.react_multi_carousel_list {
+  position: static!important;
+  width: 1123px;
+  padding: 2rem 0 2rem 0;
+  margin: 0 auto;
+}
+
+@media (max-width: 780px) {
+ 
+  .lpImagingDiv {
+    width: 100%;
+    margin-top: 0;
+   padding: 1.5rem;
+   display: flex;
+   flex-direction: column;
+    background: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/761ab628-5aa8-4ec0-b733-a26a1613005b.webp");
+    background-size: 100% 100%;
+    height: auto;
+    overflow: hidden;
+  }
+
+  /* .lpImagingMobile {
+    width: 100%;
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    background: url( "https://staticcdn.redcliffelabs.com/media/gallary-file/None/e329c26f-4404-419d-b9b6-b6580a6f5bf8.webp");
+    background-size: 100% 100%;
+    padding: 2rem;
+    overflow: hidden;
+} */
+
+.imagingLogoDiv {
+  margin: 0;
+}
+.imagingLogoDiv>img {
+  width: 40%;
+  height: 80%;
+}
+
+.imagingTwoDiv {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  padding-right: 0;
+}
+.imagingDiv1 {
+  width: 100%;
+  margin-top: 0;
+  margin-bottom: 3rem;
+}
+.imagingDiv1 .imagingPackageName {
+  padding-left: 0;
+}
+.imagingDiv1 .imagingPara {
+  padding-left: 0;
+  font-size: 2.4rem;
+  margin-top: 1rem;
+}
+.imagingDiv1 .parameterDiv {
+  padding: 0;
+  width: 100%;
+  background: 0 0;
+  margin: 3rem 0;
+  border: none;
+}
+.imagingDiv1 .spanTitle {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.imagingDiv1 .spanDesc {
+  font-size: 2rem;
+}
+.imagingLowerDiv {
+  padding-left: 0;
+}
+.spanTitle2 {
+  font-size: 2.5rem;
+}
+.spanDesC1 {
+  font-size: 2.2rem;
+}
+.spanDesC2 {
+  font-size: 2.5rem;
+}
+.imagingDiv2 {
+  width: 100%;
+  display: flex;
+}
+.lpImagingFormDiv {
+  width: 100%;
+  display: flex;
+}
+
+
+
+
+.lpImaging {
+    background: url(https://staticcdn.redcliffelabs.com/media/gallary-file/None/cd361700-5ff2-4d1c-8ce8-e233deac7e5d.webp);
+    height: auto;
+    width: 100%;
+    background-size: 100% 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.lpImaginContainer {
+  flex-direction: column;
+  padding: 17px;
+}
+.lpImgingLeftside {
+  width: 100%;
+}
+.imglpLogo {
+  width: 16rem;
+  margin: 2rem 0;
+}
+.mobileBackground {
+  background: #fff;
+  border-radius: 9px;
+  padding: 2rem;
+  margin-top: 0;
+}
+.imagingText {
+  display: flex;
+  flex-direction: column;
+  height: 80px;
+  justify-content: space-evenly;
+}
+.brightText {
+  font-size: 2rem;
+  color: #0e3f6c;
+  font-weight: 700;
+}
+.pinkText {
+  font-size: 2rem;
+  color: #e71850;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+.subText {
+  text-align: left;
+  /* font: normal normal medium 28px/41px Jost; */
+  letter-spacing: 0;
+  color: #a7a7a7;
+  text-transform: capitalize;
+  opacity: 1;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+.mobileBackground {
+  background: #fff;
+  border-radius: 9px;
+  padding: 2rem;
+  margin-top: 0;
+}
+.mri_card {
+  width: 100%;
+  display: flex;
+    flex-wrap: wrap;
+    margin: 1rem 0;
+    background: #fff;
+    box-shadow: 0 3px 6px #00000029;
+    border-radius: 10px;
+    opacity: 1;
+    justify-content: space-evenly;
+    padding: 1rem 0;
+}
+.lpImagingCard {
+  display: flex;
+  align-items: center;
+  width: 47%;
+  font-size: 1.8rem;
+  color: gray;
+  border-radius: 5px;
+  background: #fff;
+  margin: 1rem 0 0 1rem;
+  padding: 9px 0;
+  margin-bottom: 1rem;
+}
+.lpImagingFormDiv {
+  width: 100%;
+  display: flex;
+}
+.lpImagingFormDiv > form {
+  width: 100%;
+  border-radius: 4px;
+  height: 80%;
+}
+.lpImagingFormDiv .form__div {
+  padding: 2rem;
+  background: #0e3f6c;
+  /* margin: 0; */
+  width: 100%;
+  margin: 0;
+  border-radius: 8px;
+  display: flex;
+  position: relative;
+}
+.form__input {
+  display: flex;
+  border: 1px solid #ccc;
+  flex-direction: revert;
+  width: 100%;
+  /* height: 53px; */
+  justify-content: space-between;
+  align-items: center;
+}
+.userIcon {
+  padding: 0;
+  /* font-size: 3rem; */
+  display: flex;
+  width: 45px;
+  color: gray;
+  margin-left: 12px;
+}
+.inputDiv > input {
+  /* border: none; */
+  width: 90%;
+  height: 40px;
+  font-size: 2.5rem;
+  font-family: Jost;
+}
+.locIcon {
+  /* font-size: 2.2rem; */
+  color: gray;
+  /* display: flex; */
+  margin-left: 10px;
+  width: 45px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.citySelect>input {
+  width: 100%;
+  font-size: 2.5rem;
+  padding: 0;
+  /* height: 30px; */
+  background: #fff 0 0 no-repeat padding-box;
+  opacity: 1;
+  font-family: Jost;
+}
+.uploadText>input {
+  font-size: 15px!important;
+}
+.lpImagingFormDiv .lastuserIcon {
+  margin-left: 0;
+}
+.form__div>button {
+  font-size: 20px;
+}
+.lpImgingRightside {
+  width: 100%;
+}
+
+.MobilePackageCard {
+  background: #f5f5f5;
+  padding: 18px;
+  display: block;
+}
+.MobilePackageCard p {
+  font-size: 4.5rem;
+  font-weight: 500;
+  color: #e91e63;
+  margin: 0;
+}
+.MobilePackageCard span {
+  font-size: 2rem;
+  color: grey;
+}
+.imagine_Ourpackage_Lp {
+  display: none;
+}
+.parentDivImagine {
+  max-width: 1250px;
+  margin: 0;
+  width: 100%;
+}
+.lpImagingCardServices {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  font-size: 1.8rem;
+  color: gray;
+  border-radius: 5px;
+  background: #fff;
+  padding: 9px 0;
+  margin-bottom: 1rem;
+}
+.lpImagingCardServices > img {
+  margin: 0.5rem 4rem 0.5rem 3rem;
+  width: 34px;
+  height: auto;
+}
+.MobilePackageCard span {
+  font-size: 2rem;
+  color: grey;
+}
+
+
+
+}

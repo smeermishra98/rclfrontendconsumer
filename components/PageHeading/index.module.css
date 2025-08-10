@@ -1,0 +1,97 @@
+.HeroWrapper{
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    background-color: #fff;
+    /* background-image:  'url(${props.image})'; */
+    background-position: 50%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-bottom: 1px solid #eee;
+    padding-top: 70px;
+    padding-bottom: 50px;
+    
+}
+.HeroWrapper .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.HeroWrapper h2 {
+    font-size: 30px;
+    margin: auto;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.HeroWrapper ul {
+    margin-bottom: 0;
+    list-style-type: none;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -15px;
+    display: inline-block;
+    background-color: #fff;
+    padding: 5px 15px;
+}
+.HeroWrapper li {
+    font-size: 16px;
+    display: inline-block;
+    position: relative;
+    color: #0a406b;
+    margin-left: 12px;
+    margin-right: 12px;
+}
+.HeroWrapper li a {
+    color: #323232;
+}
+.HeroWrapper li a:hover, .HeroWrapper li a:focus, .HeroWrapper li a:active {
+    color: #0a406b;
+}
+.HeroWrapper ul li:first-child {
+    margin-left: 0;
+}
+.HeroWrapper ul li:last-child {
+    margin-right: 0;
+}
+.HeroWrapper ul li:first-child::before {
+    content: '|';
+    font-weight: 900;
+    font-size: 10px;
+    position: absolute;
+    right: -15px;
+    top: 50%;
+    color: #323232;
+    transform: translateY(-50%);
+}
+@media only screen and (max-width: 767px) {
+    .HeroWrapper {
+    padding: 60px 0;
+    }
+    .HeroWrapper ul li {
+        font-size: 13px;
+    }
+    .HeroWrapper ul {
+        padding: 0;
+        left: 0;
+        transform: unset;
+        bottom: 0;
+        position: relative;
+        margin-top: 8px;
+    }
+    .HeroWrapper h2 {
+        font-size: 21px;
+    }
+    .HeroWrapper {
+        text-align: center;
+        position: relative;
+        z-index: 1;
+        background-color: #fff;
+        background-position: 50%;
+        background-size: cover;
+        background-repeat: no-repeat;
+        border-bottom: 1px solid #eee;
+        padding-top: 80px;
+        padding-bottom: 10px;
+    }
+}

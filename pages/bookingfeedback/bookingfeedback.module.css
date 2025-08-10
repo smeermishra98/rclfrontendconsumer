@@ -1,0 +1,358 @@
+.Recommended4444 {
+  display: flex;
+  justify-content: center;
+}
+
+.feedHeading, .instructionsHeading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  font-weight: 500;
+}
+
+.instructionsHeading {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.countNum {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  font-weight: 500;
+}
+
+.feedbackMain {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding-bottom: 2rem;
+  height: 90vh;
+}
+.RecommenorFeedbackButton {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+.feedbackMain > h1 {
+  text-align: center;
+  font-size: 2.4rem;
+
+  letter-spacing: 0px;
+  /* color: #2E2E2E; */
+  color: black;
+  text-transform: capitalize;
+  opacity: 1;
+}
+
+.RecommendForFeedback {
+  width: 50%;
+  height: auto;
+  padding: 4rem 6rem;
+  border: 0.5px solid #a7a7a7;
+  border-radius: 10px;
+  opacity: 1;
+}
+
+.HeadingFeed {
+  font-size: 2rem;
+  color: #2e2e2e;
+  font-weight: 500;
+}
+
+.RecommenorFeedbackButton .btn {
+  width: 49px;
+  height: 47px;
+  border: none;
+  opacity: 1;
+}
+.btn {
+  cursor: pointer;
+}
+.btn:hover {
+  cursor: pointer;
+  outline: 2px solid black;
+}
+
+.RecommendForFeedbackButton {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+}
+
+.RecommendForFeedback > hr {
+  margin: 2rem 0rem;
+  /* color: red; */
+  /* background: rgb(228,62,61); */
+  background: linear-gradient(
+    90deg,
+    rgba(228, 62, 61, 1) 0%,
+    rgba(248, 196, 61, 1) 35%,
+    rgba(90, 175, 43, 1) 100%
+  );
+  /* border: 2px solid red; */
+  height: 3px;
+}
+
+.DivForParaInFeedback {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  font-size: 1.5rem;
+}
+
+.ButtonBack {
+  display: flex;
+  margin: 2rem 0;
+  justify-content: center;
+}
+
+.ButtonBack .btn1a {
+  margin: 5px 10px;
+  width: 12.5rem;
+  height: 40px;
+  background-color: #fff;
+  color: #e5184e;
+  font-size: 1.8rem;
+  border: 1px solid #e5184e;
+  outline: none;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Jost";
+  font-weight: 500;
+  cursor: pointer;
+}
+.container {
+  height: 100%;
+  margin-top: 4rem;
+}
+
+.ButtonBack .btn2b {
+  margin: 5px 10px;
+  width: 12.5rem;
+  height: 40px;
+  background-color: #e5184e;
+  color: #fff;
+  font-size: 1.8rem;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Jost";
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.disabled_btn {
+  cursor: not-allowed;
+  background: #ee7e9c;
+  margin: 5px 10px;
+  width: 12.5rem;
+  height: 40px;
+  font-size: 1.8rem;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Jost";
+  font-weight: 500;
+  color: #fff;
+}
+
+.btn1a > svg,
+.btn2b > svg {
+  font-size: 1.4rem;
+  margin: 0 5px;
+}
+.feedBtny {
+  background-color: #e5184e;
+  color: #fff;
+  width: 17rem;
+  height: 4rem;
+  border: none;
+  margin-left: 1rem;
+  border-radius: 4px;
+  border: 1px solid #e5184e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 500;
+  font-family: "Jost";
+  cursor: pointer;
+  margin-top: 5px;
+}
+.disabled_feed {
+  background-color: #ee7e9c;
+  cursor: not-allowed;
+  color: #fff;
+  width: 17rem;
+  height: 4rem;
+  border: none;
+  margin-left: 1rem;
+  border-radius: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 500;
+  font-family: "Jost";
+  margin-top: 5px;
+}
+
+.bookingfeedback_container {
+  margin-top: 2rem;
+}
+
+.textareaContainer > textarea {
+  width: 100%;
+  height: 100px;
+  padding: 10px;
+  outline: none;
+  border: 1px solid #a7a7a7;
+  border-radius: 10px;
+}
+
+.textareaContainer > textarea:focus {
+  border: 1px solid #a7a7a7;
+  border-radius: 5px;
+  outline: none;
+}
+
+.fieldCont {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 18px;
+  text-transform: capitalize;
+  padding: 0px 16px;
+  position: relative;
+}
+
+.fieldCont > p {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 4px;
+  padding: 7px 0 7px 0;
+}
+
+.fieldCont:hover > .tooltiptext {
+  visibility: visible;
+  opacity: 1;
+}
+
+.field {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 18px;
+  border: 1px solid #d9d9d9;
+  border-radius: 15px;
+  padding: 0 16px;
+  width: 100%;
+  height: 48px;
+}
+
+.contactTitle {
+  font-size: 18px;
+  color: #2e2e2e;
+  font-weight: 500;
+  padding-left: 15px;
+}
+.redBorder {
+  border: 1px solid #d12929;
+}
+
+
+@media screen and (min-width: 601px) {
+  .fieldCont {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 21px;
+    margin: 0px;
+  }
+
+  .fieldCont > p {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 3px;
+  }
+  .field {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 21px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 780px) {
+  .RecommendForFeedback {
+    width: 90%;
+    padding: 4rem 6rem;
+    height: auto;
+  }
+  .disabled_feed {
+    height: 5rem;
+  }
+
+  .feedBtny {
+    height: 5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .RecommendForFeedback {
+    width: 96%;
+    padding: 3rem 2rem;
+  }
+
+  .RecommenorFeedbackButton .btn {
+    width: 30px;
+    height: 30px;
+    font-size: 1.7rem;
+    cursor: pointer;
+  }
+
+  .HeadingFeed {
+    font-size: 1.8rem;
+  }
+  .contactTitle {
+    font-size: 1.8rem;
+  }
+  .container {
+    height: 100%;
+    margin-top: 25vh;
+  }
+  .buttonContainer {
+    padding: 2rem 1rem;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+  }
+  .textareaContainer > textarea {
+    width: 100%;
+    height: 100px;
+    padding: 10px;
+  }
+  .instructionsHeading {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 375px) {
+  .RecommenorFeedbackButton .btn {
+    width: 25px;
+    height: 26px;
+    font-size: 1.6rem;
+  }
+}

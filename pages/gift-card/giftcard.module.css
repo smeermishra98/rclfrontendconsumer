@@ -1,0 +1,14 @@
+.giftCard {
+  background-color: #e5e5e5;
+}
+
+.giftCard__container {
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .giftCard__container {
+    max-width: 601px;
+    margin: auto;
+  }
+}

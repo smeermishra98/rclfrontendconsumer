@@ -1,0 +1,50 @@
+.mainCont {
+  width: 100%;
+}
+.faqContainer {
+}
+.faq {
+  border-radius: 5px;
+  max-width: 1280px;
+  margin: 1.4rem auto;
+  background: #f1f5f9;
+  padding: 1.2rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: gray;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+.faq:hover {
+  outline: 2px solid gainsboro;
+}
+.faqExpand {
+  background-color: #0e3e6c;
+  color: #fff;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  outline: 2px solid gainsboro;
+}
+.faq > span > svg {
+  color: #e5184e;
+  font-size: 2.2rem;
+}
+.faq > span > svg:hover {
+  background-color: white;
+}
+.faqExpand > span > svg:hover {
+  background-color: #0e3e6c;
+}
+.faqExpand > span > svg {
+  color: #fff;
+  font-size: 3rem;
+}
+.answer {
+  padding: 1.5rem;
+  background: #f1f5f9;
+  margin-top: -12px;
+  color: #666;
+  font-size: 1.65rem;
+}

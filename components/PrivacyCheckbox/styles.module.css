@@ -1,0 +1,45 @@
+.privacyCheckbox {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+.privacyCheckbox input[type="checkbox"] {
+  flex: 2;
+  display: block;
+  width: 22px;
+  height: 22px;
+  accent-color: #7b7b7b;
+  filter: brightness(2);
+}
+.privacyCheckbox p {
+  flex-direction: 0.5;
+  font-weight: 400;
+}
+
+.privacyCheckbox p {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  margin-bottom: 1rem;
+}
+
+.privacyCheckbox p a {
+  display: inline-block;
+  text-decoration: underline;
+}
+
+.privacyCheckbox p a:visited {
+  color: inherit;
+}
+
+@media (min-width: 601px) {
+  .privacyCheckbox p {
+    font-size: 12px;
+    margin-bottom: 0px;
+  }
+
+  .privacyCheckbox input[type="checkbox"] {
+    cursor: pointer;
+  }
+}

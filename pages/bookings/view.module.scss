@@ -1,0 +1,8 @@
+@import "/styles/responsive";
+
+@include respond(desktop) {
+  .viewBooking {
+    max-width: 1040px;
+    margin: auto;
+  }
+}

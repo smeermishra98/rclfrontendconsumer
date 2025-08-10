@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="91" height="91" viewBox="0 0 91 91">
+  <g id="Group_10454" data-name="Group 10454" transform="translate(-590 -717)">
+    <rect id="Rectangle_2228" data-name="Rectangle 2228" width="91" height="91" transform="translate(590 717)" fill="#f5f5f5"/>
+    <g id="Icons_file-records" data-name="Icons/ file-records" transform="translate(615.414 745.5)">
+      <g id="Icons_file-records-2" data-name="Icons/ file-records">
+        <path id="Path" d="M38.25,31.95,21.75,6,18,0H3A3.009,3.009,0,0,0,0,3V30a3.009,3.009,0,0,0,3,3H36a3.009,3.009,0,0,0,3-3V9a3.009,3.009,0,0,0-3-3H21.75" fill="none" stroke="#e5184e" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+        <path id="Path-2" data-name="Path" d="M0,.75H10.5" transform="translate(6 12.75)" fill="none" stroke="#e5184e" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+        <path id="Path-3" data-name="Path" d="M0,.75H6" transform="translate(6 18.75)" fill="none" stroke="#e5184e" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+      </g>
+    </g>
+  </g>
+</svg>

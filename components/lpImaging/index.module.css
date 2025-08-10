@@ -1,0 +1,616 @@
+.lpImaging {
+  background: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/369d3510-bc43-4feb-a1c1-165caf6b2ca5.webp");
+  height: 85vh;
+  width: 100%;
+  background-size: 100% 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem 0;
+  /* margin-left: 9rem; */
+}
+.cardcenter{
+  display: flex;
+  justify-content: center;
+  /* margin-left: 7rem; */
+}
+
+.lastInputDiv>input {
+  width: 30rem;
+  font-family: "Jost";
+  font-size: 18px;
+}
+
+.LInputDiv>input {
+  width: 38rem !important;
+}
+
+.parentDivImagine {
+  max-width: 1250px;
+  margin: 0;
+  width: 100%;
+}
+
+.imagingSubmit p {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.imagingSubmit {
+  padding: 2rem;
+  background: #0e3f6c;
+  margin: 0;
+  width: 100%;
+  border-radius: 8px;
+}
+
+.react-multi-carousel-list {
+  position: static;
+  width: 1123px;
+  padding: 2rem 0 0 0;
+  margin: 0 auto;
+}
+
+.parentDivImagine {
+  max-width: 1250px;
+  margin: 4rem auto;
+  width: 100%;
+}
+
+.imagingTest .testimonial {
+  background-color: #ffff;
+  width: 30rem;
+  align-items: center;
+  justify-content: space;
+  justify-content: space-evenly;
+  display: flex;
+  flex-direction: column;
+  height: 45rem;
+  transition: all 0.1s ease-in-out;
+  outline: 1px solid #c5c5c5;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  margin-left: 2rem;
+}
+
+.childDiv {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.container {
+  max-width: 1250px;
+}
+
+.HeaderDiv {
+  width: 100%;
+  /* align-items: center; */
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.divHeading {
+  flex-direction: column;
+  flex: 1;
+  width: 100%;
+  /* align-items: center; */
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-top: 4rem;
+  margin-bottom: 4rem;
+}
+
+.divHeading>h3,
+.divHeading>h2 {
+  top: 990px;
+  font-size: 3rem;
+  text-align: left;
+  font: normal normal medium;
+  font-family: Jost, sans-serif;
+  letter-spacing: 0;
+  color: #000;
+  opacity: 1;
+  font-weight: 600;
+}
+
+.divHeading>p {
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+
+.parentDiv {
+  width: 100%;
+  font-family: "Jost", sans-serif;
+  /* width: 1380px; */
+  margin: auto;
+  background: #fafafa 0% 0% no-repeat padding-box;
+  opacity: 1;
+}
+
+.imagine_heading>h2 {
+  font-size: 4.5rem;
+}
+
+.textPink {
+  color: #e5184e;
+  font-weight: 500;
+}
+
+.imagine_heading>span {
+  color: gray;
+  font-size: 2.4rem;
+}
+
+.cardImagine {
+  display: flex;
+  flex-direction: column;
+  width: 170px;
+  box-shadow: 0 3px 0px #00000014;
+  height: 175px;
+  background: #fff;
+  align-items: center;
+  justify-content: space-evenly;
+  margin: 1rem 0px;
+  margin-left: 1rem !important;
+}
+
+.cardImagine>span {
+  font-size: 2rem;
+}
+
+.cardImagine>img {
+  width: 54px;
+  height: auto;
+}
+
+.mobilePackagelist {
+  display: none;
+}
+
+.lpImaginContainer {
+  max-width: 1250px;
+  /* max-width: 90%; */
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: auto;
+  /* border: 1px solid; */
+  padding-left: 1rem;
+}
+
+.testimonial__cardHeader>img {
+  width: 55px;
+  border-radius: 66%;
+  height: 55px;
+
+  padding: 2px;
+
+  box-shadow: 0px 3px 6px #00000029;
+  border: 1px solid #ffffff;
+}
+
+.testimonial__cardHeader {
+  width: 100%;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 20px;
+  padding: 20px 20px 0 20px;
+  margin: 0px auto;
+}
+
+.card__headerUserDetails {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 52px;
+  margin: 0 0px 0 20px;
+  justify-content: space-evenly;
+}
+
+.card__headerUserDetails>span {
+  text-align: left;
+  /* font: normal normal normal 28px/35px Futura PT; */
+  letter-spacing: 0px;
+  color: #707070;
+  opacity: 1;
+  text-transform: inherit;
+  font-size: 1.8rem;
+  /* text-transform: uppercase; */
+  font-weight: 500;
+}
+
+.testimonial__cardTitle {
+  height: 5rem;
+
+  /* border: 1px solid; */
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.testimonial__cardTitle>span {
+  text-align: left;
+  /* font: normal normal 900 28px/35px Futura PT; */
+  letter-spacing: 0px;
+  color: #707070;
+  opacity: 1;
+  font-weight: 500;
+
+  font-size: 1.8rem;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.testimonial__cardFooter {
+  letter-spacing: 0;
+  color: #707070;
+  opacity: 1;
+  width: 100%;
+  font-size: 1.6rem;
+  text-align: justify;
+  margin-top: 1rem;
+  line-height: 1.5;
+  margin-bottom: auto;
+  padding: 0 20px;
+}
+
+.accordionNew {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1250px;
+  margin-bottom: 6rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.h1style {
+  font-family: "Jost", sans-serif;
+  font-size: 25px;
+  color: #000;
+  margin-bottom: 3rem;
+  /* padding: 1rem 2rem; */
+  margin-top: 2.5rem;
+}
+
+.ImagineDiscalimer {
+  background: #0e3f6c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  /* height: 50px; */
+  padding: 15px;
+  font-size: 1.5rem;
+}
+
+.lpImgingLeftside {
+  width: 50%;
+}
+
+.lpImgingRightside {
+  width: 34%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brightText {
+  font-size: 3.3rem;
+  color: #0e3f6c;
+  font-weight: 800;
+}
+
+.pinkText {
+  font-size: 3.2rem;
+  color: #e71850;
+  font-weight: 500;
+}
+
+.imagingText {
+  display: flex;
+  flex-direction: column;
+}
+
+.subText {
+  text-align: left;
+  font: normal normal medium 28px/41px Jost;
+  letter-spacing: 0px;
+  color: #a7a7a7;
+  text-transform: capitalize;
+  opacity: 1;
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.ImagingpriceTag {
+  font-size: 3rem;
+  color: gray;
+  font-weight: 500;
+  margin: 2rem 0;
+}
+
+.ImagingpriceTag>span {
+  color: #31ccb0;
+  font-weight: 500;
+  font-size: 4rem;
+}
+
+.mri-card {
+  width: 62%;
+  display: flex;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+  background: #ffffff;
+  box-shadow: 0px 3px 6px #00000029;
+  border-radius: 10px;
+  opacity: 1;
+  justify-content: space-evenly;
+  padding: 1rem 0;
+}
+
+.lpImagingCard {
+  /* border: 1px solid #e6e7e8; */
+  display: flex;
+  align-items: center;
+  font-size: 1.5rem;
+  color: gray;
+  width: 16rem;
+
+  border-radius: 5px;
+
+  margin: 0.9rem 0;
+}
+
+.lpImagingCard img {
+  width: 20px;
+  margin: 0 1rem;
+}
+
+.ImagineDiscalimer {
+  background: #0e3f6c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  /* height: 50px; */
+  padding: 15px;
+  font-size: 1.5rem;
+}
+
+.imagingSubmit {
+  width: 100%;
+}
+
+.imglpLogo {
+  width: 16rem;
+  margin: 0rem 0;
+}
+
+.MobilePackageCard {
+  background: whitesmoke;
+  padding: 18px;
+  display: none;
+}
+
+.DesktopPackage {
+  display: block;
+}
+
+.PackageCard {
+  max-width: 1250px;
+  background: red;
+}
+
+/* .mobileBackground {
+      margin-top: 5rem;
+    } */
+.testimonial__cardHeight {
+  height: 100%;
+}
+
+@media (min-width: 1025px) {
+  .mri-card {
+    width: 62%;
+  }
+}
+
+@media (min-width: 1300px) and (max-width: 1329px) {
+  .mobileBackground {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 1329px) {
+  .mobileBackground {
+    margin-top: 0;
+  }
+
+  .testimonialImaging {
+    height: 51rem !important;
+  }
+}
+
+@media (max-width: 780px) {
+  .accordionNew {
+    padding-top: 24px;
+    margin: 0 0 24px 0;
+  }
+
+  /* .accordionNew>.h1style {
+    margin-left: -2rem;
+  } */
+
+  .lpImaging {
+    background: url("https://staticcdn.redcliffelabs.com/media/gallary-file/None/cd361700-5ff2-4d1c-8ce8-e233deac7e5d.webp");
+    height: auto;
+    width: 100%;
+    background-size: 100% 100%;
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+  }
+
+  .lpImaginContainer {
+    flex-direction: column;
+    padding: 17px;
+  }
+
+  .lpImgingRightside,
+  .lpImgingLeftside {
+    width: 100%;
+  }
+
+  .imglpLogo {
+    width: 16rem;
+    margin: 2rem 0;
+  }
+
+  .brightText {
+    font-size: 2rem;
+    color: #0e3f6c;
+    font-weight: 700;
+  }
+
+  .pinkText {
+    font-size: 2rem;
+    color: #e71850;
+    font-weight: 500;
+    text-transform: uppercase;
+  }
+
+  .subText {
+    text-align: left;
+    font: normal normal medium 28px/41px Jost;
+    letter-spacing: 0px;
+    color: #a7a7a7;
+    text-transform: capitalize;
+    opacity: 1;
+    font-size: 1.5rem;
+    font-weight: 400;
+  }
+
+  .mobileBackground {
+    background: #fff;
+    border-radius: 9px;
+    padding: 2rem;
+    margin-top: 0;
+  }
+
+  .imagingText {
+    display: flex;
+    flex-direction: column;
+    height: 80px;
+    /* border: 1px solid; */
+    justify-content: space-evenly;
+  }
+
+  .MobilePackageCard {
+    background: whitesmoke;
+    padding: 18px;
+    display: block;
+  }
+
+  .DesktopPackage {
+    display: none;
+  }
+
+  .MobilePackageCard p {
+    font-size: 4.5rem;
+    font-weight: 500;
+    color: #e91e63;
+    margin: 0;
+  }
+
+  .MobilePackageCard span {
+    font-size: 2rem;
+    color: grey;
+  }
+
+  .mri-card {
+    width: 100%;
+  }
+
+  .lpImagingCard {
+    /* border: 1px solid #e6e7e8; */
+    display: flex;
+    align-items: center;
+    width: 47%;
+    font-size: 1.8rem;
+    color: gray;
+    border-radius: 5px;
+    background: #fff;
+    /* margin-right: 1rem; */
+    /* margin: -4px 5px 1rem 0rem; */
+    /* margin: 1rem; */
+    margin: 1rem 0 0 1rem;
+    padding: 9px 0;
+    margin-bottom: 1rem;
+  }
+
+  .lpImagingCardServices {
+    /* border: 1px solid #e6e7e8; */
+    display: flex;
+    align-items: center;
+    width: 100%;
+    font-size: 1.8rem;
+    color: gray;
+    border-radius: 5px;
+    background: #fff;
+    /* margin-right: 1rem; */
+    /* margin: -4px 5px 1rem 0rem; */
+    /* margin: 1rem; */
+    /* margin: 1rem 0 0 1rem; */
+    padding: 9px 0;
+    margin-bottom: 1rem;
+  }
+
+  .lpImagingCardServices>img {
+    margin: 0.5rem 4rem 0.5rem 3rem;
+  }
+
+  .mobilePackagelist {
+    width: 100%;
+    margin: 2rem 0;
+    font-size: 2rem;
+    display: block;
+  }
+
+  .mobilePackagelist svg {
+    color: #31ccb0;
+    font-size: 3rem;
+    margin-right: 1rem;
+  }
+
+  .mobilePackagelist li {
+    display: flex;
+    align-items: center;
+    margin: 1rem 0;
+    color: gray;
+  }
+
+  .imagine_Ourpackage_Lp {
+    display: none;
+  }
+
+  .divHeading>h2 {
+    margin-left: 2rem;
+    margin-top: 2rem;
+  }
+  .center{
+    margin-left: 0rem;
+  }
+  .imagingTest .testimonial{
+    margin-left: -1rem;
+  }
+}

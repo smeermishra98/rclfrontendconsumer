@@ -1,0 +1,24 @@
+.mobileRec {
+  display: block;
+  width: 90vw;
+}
+
+.deskRec {
+  content-visibility: hidden;
+}
+
+@media screen and (min-width:576px) {
+  .mobileRec {
+    content-visibility: hidden;
+  }
+
+  .image {
+    border: 1px solid transparent;
+    border-radius: 10px;
+  }
+
+  .deskRec {
+    content-visibility: hidden;
+    display: none;
+  }
+}

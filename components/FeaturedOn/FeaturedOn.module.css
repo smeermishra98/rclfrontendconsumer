@@ -1,0 +1,18 @@
+.featured {
+  display: flex;
+  margin-block: 2rem;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-bottom: 5rem;
+}
+@media (max-width: 720px) {
+  .featured {
+    flex-direction: column;
+    border: 1px solid;
+    height: 440px;
+    border: none;
+  }
+  .featuredImg {
+    margin-block: 3.6rem;
+  }
+}

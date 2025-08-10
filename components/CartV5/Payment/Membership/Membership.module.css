@@ -1,0 +1,55 @@
+.cont {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  background: linear-gradient(88.8deg, #FDFDFD -16.57%, #F8D698 101.38%);
+  border-radius: 15px;
+}
+
+.cont>svg {
+  font-size: 3rem;
+  flex-shrink: 0;
+}
+
+.cont>div {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 18px;
+  color: #2F3032;
+  margin-left: 10px;
+  flex-basis: 100%;
+}
+
+.cont>div>span {}
+
+.cont>span {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 18px;
+  color: #2F3032;
+  flex-shrink: 0;
+  text-decoration: underline;
+  cursor: none;
+}
+
+@media screen and (min-width:601px) {
+  .cont>svg {
+    font-size: 2.5rem !important;
+  }
+
+  .cont>div>p {
+    font-size: 16px;
+    line-height: 23px;
+    font-weight: 600;
+  }
+
+  .cont>div>span {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  .cont>span {
+    cursor: pointer;
+  }
+}

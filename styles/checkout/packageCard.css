@@ -1,0 +1,117 @@
+.package__deatils__card__parent {
+  width: 90%;
+  margin: 0px auto;
+}
+
+.product__details__card__tag {
+  font-size: 24px;
+  letter-spacing: 0px;
+  color: #2e2e2e;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+}
+
+.product__details__card__tag + p {
+  color: #707070;
+  font-size: 18px;
+}
+
+.product__details__card__tag > span {
+  display: flex;
+  align-items: center;
+  margin: 0 0 0 10px;
+}
+
+.product__details__card__price__wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 6px 0 0;
+}
+
+.product__details__card__price__wrap > span {
+  font-size: 16px;
+  color: #d6d6d6;
+  margin: 0 0 0 8px;
+}
+
+.product__details__card__price {
+  font-size: 22px;
+  color: #2e2e2e;
+  font-weight: 600;
+}
+
+.package__details__card_del__btn {
+  background-color: #fff;
+  border: 0;
+  cursor: pointer;
+}
+.package__details__card_add__package__btn {
+  padding: 13.5px 0;
+  color: #659ac9;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.package__details__card__delete__icon {
+  height: 16px;
+  width: 16px;
+}
+
+@media screen and (max-width: 768px) {
+  .package__deatils__card__parent {
+    width: 90%;
+    margin: 20px auto 0 auto;
+  }
+
+  .product__details__card__tag {
+    font-size: 16px;
+    letter-spacing: 0px;
+    color: #2e2e2e;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+  }
+
+  .product__details__card__tag + p {
+    color: #707070;
+    font-size: 12px;
+  }
+
+  .product__details__card__tag > span {
+    display: flex;
+    align-items: center;
+    margin: 0 0 0 10px;
+  }
+
+  .product__details__card__price__wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 6px 0 0;
+  }
+
+  .product__details__card__price__wrap > span {
+    font-size: 12px;
+    color: #d6d6d6;
+    margin: 0 0 0 8px;
+  }
+
+  .product__details__card__price {
+    font-size: 16px;
+    color: #2e2e2e;
+    font-weight: 600;
+  }
+
+  .package__details__card_del__btn {
+    background-color: #fff;
+    border: 0;
+  }
+  .package__details__card_add__package__btn {
+    padding: 13.5px 0;
+    color: #659ac9;
+    font-size: 16px;
+    font-weight: 500;
+  }
+}

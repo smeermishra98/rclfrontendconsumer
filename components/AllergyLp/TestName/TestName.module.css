@@ -1,0 +1,105 @@
+.testname_container {
+   margin: 16px;
+  }
+.accordionDiv {
+  width: 100%;
+  padding: 16px;
+  background: #f5f5f5;
+  border-radius: 10px;
+}
+
+.topAccordion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.toolIMg {
+  width: 2.5rem;
+  margin-right: 2rem;
+}
+
+.AccordionHeading {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 100%;
+  color: #0e3f6c;
+  flex: 1 1;
+  padding-left: 0rem;
+  cursor: pointer;
+}
+
+.topAccordion > svg {
+  font-size: 3rem;
+  color: gray;
+  cursor: pointer;
+}
+
+.bottomAccrodion {
+  display: flex;
+  align-items: center;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  color: #2b2b2b;
+  width: 100%;
+}
+
+.AccordionUL > li {
+  list-style-type: decimal;
+  line-height: 20px;
+  font-size: 12px;
+  font-weight: 400;
+  list-style: none;
+}
+.test_icon{
+  margin-right: 10px;
+}
+
+@media (min-width: 601px) {
+  .testname_container {
+    max-width: 1250px;
+    margin: auto;
+    width: 100%;
+  }
+  .AccordionUL > li {
+    margin-left: 0rem;
+  }
+  .bottomAccrodion {
+    width: 100%;
+    margin: 1rem auto;
+    font-size: 14px;
+    line-height: 18px;
+    padding-left: 0px;
+  }
+  .accordionDiv {
+    background: #f5f5f5;
+    border-radius: 10px;
+    padding: 20px 17px;
+    margin: 16px 0px;
+  }
+  .topAccordion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin: auto;
+    background: #F5F5F5;
+  }
+  .AccordionHeading {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 20px;
+    color: #0e3f6c;;
+  }
+  .AccordionUL > li {
+    list-style-type: decimal;
+    line-height: 28px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    list-style: none;
+  }
+}

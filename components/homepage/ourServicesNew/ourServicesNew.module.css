@@ -1,0 +1,195 @@
+.main_container {
+  background-color: #ffffff;
+  padding: 3rem 1rem;
+}
+
+/* .container {
+  border: 1px solid #ffffff;
+  padding: 2rem;
+} */
+  .headingDiv {
+    padding-bottom: 40px;
+  }
+  
+  .contentDiv {
+    border: 1px solid #ffffff;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+    row-gap: 1rem;
+    column-gap: 5rem;
+  }
+  
+  .cardDiv {
+    width: 270px;
+    height: 90px;
+    background: #f6f6f6 0% 0% no-repeat padding-box;
+    border-radius: 10px;
+    display: flex;
+  }
+  
+  .cardpart1 {
+    border-radius: 10px;
+    width: 30%;
+  }
+  
+  .cardpart {
+    width: 70%;
+    height: 90px;
+    padding-top: 2rem;
+    background: #dbf5f9 0% 0% no-repeat padding-box;
+    border-radius: 10px;
+    z-index: -1;
+  }
+  .cardpart span {
+    margin: 2.2rem 1.5rem 2.2rem 1rem;
+    left: 3rem;
+    top: 0px;
+    z-index: 1;
+  }
+  
+  .cardpart2 {
+    width: 70%;
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin: 3rem 0.8rem 1rem 0.8rem;
+    color: #2e2e2e;
+  }
+
+  .cardDiv span {
+    transition: all 0.3s ease;
+  }
+  
+  .cardDiv:hover span {
+    scale: 1.2;
+  }
+  
+  @media (max-width: 1440px) and (min-width: 1280px) {
+    .cardDiv {
+      width: 270px;
+    }
+    .contentDiv {
+      column-gap: 2rem;
+      justify-content: none;
+    }
+  }
+  
+  @media (max-width: 1280px) and (min-width: 1000px) {
+    .cardDiv {
+      width: 225px;
+    }
+    .contentDiv {
+      column-gap: 2rem;
+      justify-content: none;
+    }
+  }
+  
+  @media (max-width: 1000px) and (min-width: 750px) {
+    .cardDiv {
+      width: 300px;
+      height: 120px;
+    }
+    .cardpart {
+      height: 120px;
+    }
+    .cardpart2 {
+      margin: 5rem 0.8rem 1rem 0.8rem;
+    }
+    .contentDiv {
+      column-gap: 2rem;
+      row-gap: 2rem;
+      justify-content: center;
+    }
+    .cardpart span {
+      left: 4rem;
+      top: 2rem;
+      z-index: 1;
+    }
+  }
+  @media (max-width: 480px) {
+    .main_container {
+      background-color: #ffffff;
+      padding: 2rem;
+    }
+    
+    .headingDiv {
+      padding-bottom: 20px;
+    }
+  
+    .contentDiv {
+      border: 1px solid #ffffff;
+      display: flex;
+      flex-wrap: wrap;
+      flex-direction: row;
+      justify-content: space-between;
+      column-gap: 1rem;
+      row-gap: 1.5rem;
+    }
+  
+    .cardDiv {
+      width: 48%;
+      height: 70px;
+      background: #f6f6f6 0% 0% no-repeat padding-box;
+      border-radius: 10px;
+      display: flex;
+    }
+  
+    .cardpart1 {
+      border-radius: 10px;
+      width: 40%;
+    }
+  
+    .cardpart {
+      width: 50%;
+      height: 70px;
+      padding-top: 2rem;
+      background: #dbf5f9 0% 0% no-repeat padding-box;
+      border-radius: 10px;
+    }
+  
+    .cardpart span {
+      margin: 2.2rem 1.5rem 2.2rem 1rem;
+      left: 2rem;
+      top: 0px;
+      z-index: 1;
+    }
+  
+    .cardpart2 {
+      width: 50%;
+      font-size: 1.6rem;
+      font-weight: 600;
+      margin: 1.5rem 0.8rem 1rem 0.8rem;
+      color: #2e2e2e;
+    }
+  }
+  
+  @media (max-width: 345px) {
+    .cardDiv {
+      height: 70px;
+    }
+    .cardpart {
+      padding-top: 2rem;
+      height: 70px;
+    }
+    .cardpart2 {
+      font-size: 1.4rem;
+    }
+  }
+  @media (max-width: 330px) {
+    .cardDiv {
+      height: 70px;
+    }
+    .cardpart span {
+      left: 1.5rem;
+      top: 2rem;
+      z-index: 1;
+    }
+    .cardpart {
+      padding: 0;
+    }
+    .cardpart2 {
+      font-size: 1.4rem;
+    }
+  }
+  

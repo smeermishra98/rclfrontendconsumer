@@ -1,0 +1,64 @@
+.pdfContainerOuter{
+  width: 100%;
+  height: 100%;
+  overflow: scroll;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+}
+
+
+
+
+.pdfContainer {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: column;
+  overflow-x: scroll;
+  overflow-y: auto;
+  border: 1px solid #d9d9d9;
+  transform-origin: top left;
+  gap: 5px;
+  background: transparent;
+}
+ .pdfContainer::-webkit-scrollbar{
+  display: none;
+ }
+
+   
+.pdfContainer > div {
+  width: 100%;
+  height: 100%;
+  min-width: 100% !important;
+  max-width: 100% !important;
+}
+
+.pdfContainer canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.zoom_icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  position: absolute;
+  bottom: 130px;
+  right: 50px;
+  gap: 30px;
+}
+
+.zoom_icon > button {
+  background-color: transparent;
+  outline: none;
+  border: none;
+  cursor: pointer;
+}
+.singlePagePdf > div {
+  display: none;
+}

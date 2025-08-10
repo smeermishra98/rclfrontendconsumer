@@ -1,0 +1,354 @@
+.VerifySlidingPaneClass {
+  transform: translateX(0%);
+}
+
+.VerifySlidingPaneClass .slide-pane__content {
+  padding: 0px !important;
+  border: 1px solid !important;
+}
+
+.loginVerifyContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlayVerifySlidingPaneClass {
+  z-index: 1003;
+  background-color: rgba(0, 0, 0, 0.3);
+  transition: background-color 0.5s;
+}
+
+.loginVerifyContainer > .OTPFormnew {
+  margin-top: 7rem;
+  width: 85%;
+}
+
+.OTPFormnew > .containerHead {
+  display: flex;
+  align-items: center;
+  margin-bottom: 5rem;
+}
+
+.OTPFormnew > .containerHead > .containerHead_arrow {
+  font-size: 2.5rem;
+  color: #707070;
+  margin-right: 2rem;
+  cursor: pointer;
+}
+
+.OTPFormnew > .containerHead > h2 {
+  font-size: 2rem;
+}
+
+.veriTextContainer > .veriText {
+  font-size: 1.8rem;
+  color: #2e2e2e;
+  font-weight: 500;
+}
+
+.veriTextContainer > .veriText2 {
+  font-size: 1.6rem;
+  color: #a7a7a7;
+  padding: 1rem 0rem;
+}
+
+.otpContainer > span {
+  font-size: 1.8rem;
+  color: #000;
+  font-weight: 500;
+}
+
+.otpInputContainer > div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.otpInputContainer > div > div:first-child {
+  margin-left: -0.5rem !important;
+}
+
+.otpInputContainer > div > div:last-child {
+  margin-right: -0.5rem !important;
+}
+
+.otpContainer > .otpContainer_text {
+  display: flex;
+  justify-content: space-between;
+}
+
+.otpContainer > .otpContainer_text > .otpContainer_textOne {
+  color: #a7a7a7;
+  font-size: 1.4rem;
+}
+
+.otpContainer > .otpContainer_text > .otpContainer_textTwo {
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+
+.otpContainer > .otpContainer_text > .otpContainer_textTwo > button {
+  border: none;
+  outline: none;
+  padding-right: 5px;
+  background: white;
+  color: #2e2e2e;
+  font-size: 1.4rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.otpContainer > .otpContainer_text > .otpContainer_textTwo > button:disabled {
+  color: #949494;
+  cursor: not-allowed;
+}
+
+.otpContainer > .otpContainer_text > .otpContainer_textTwo > span {
+  color: #659ac9;
+}
+
+.containerBody > .changeNum_container {
+  padding: 3rem 0rem;
+  width: 100%;
+}
+
+.changeNum_container > .changeNumHeading {
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #707070;
+}
+
+.changeNum_container .changeNum_inputDiv {
+  display: flex;
+  position: relative;
+}
+
+.changeNum_inputDiv > .changeNum_inputImg {
+  border: 1px solid #eee;
+  border-right: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 5rem;
+  padding: 1.2rem 0rem 1.2rem 1.2rem;
+  border-radius: 5px 0 0 5px;
+}
+
+.changeNum_inputDiv > .changeNum_inputImg > img {
+  width: 2rem;
+  height: auto;
+  margin-right: 5px;
+}
+
+.changeNum_inputDiv .changeNum_inputCc {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.changeNum_inputDiv .changeNum_inputCc::after {
+  content: "|";
+  word-spacing: 1em;
+  margin-left: 15px;
+  color: #000;
+}
+
+.changeNum_inputDiv > .changeNum_inputContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  border: 1px solid #eee;
+  border-left: none;
+  height: 5rem;
+  font-size: 1.5rem;
+  border-radius: 0 5px 5px 0;
+  padding: 1rem;
+}
+
+.changeNum_inputDiv > .changeNum_inputContainer > p {
+  margin-bottom: 0rem;
+}
+
+.changeNum_inputDiv > .changeNum_inputContainer > .changeNum_input {
+  border: none;
+  width: 10rem;
+}
+
+.changeNum_inputDiv > .errorsText {
+  color: red;
+  margin-bottom: 10px;
+  position: absolute;
+  font-size: 13px;
+  top: -54px;
+  position: absolute;
+}
+
+.changeNum_inputDiv > .changeNum_inputContainer > span {
+  color: #659ac9;
+  font-weight: 500;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.containerBody > .changeNum_container > .changeNum_btn {
+  border-radius: 5px;
+  color: #fff;
+  font-size: 2rem;
+  background: linear-gradient(to right, #0e3f6c, #295e8f);
+  outline: none;
+  border: none;
+  margin: 2rem 0;
+  padding: 1rem 5rem;
+  width: 100%;
+  box-shadow: 0px 3px 6px #00000029;
+  cursor: pointer;
+}
+
+.containerBody > .changeNum_container > .changeNum_btn:disabled {
+  background: linear-gradient(to right, #133352, #0d2133);
+  cursor: not-allowed;
+}
+
+@media (max-width: 1300px) and (min-width: 480px) {
+  .otpInputContainer > div > div > input {
+    width: 5rem !important;
+    height: 5rem !important;
+  }
+
+  .changeNum_inputDiv > .errorsText {
+    top: -59px;
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .loginVerifyContainer {
+    width: 100% !important;
+    justify-content: initial;
+    overflow: hidden;
+  }
+
+  .loginVerifyContainer > .OTPFormnew {
+    margin-top: 0rem;
+    width: 100%;
+  }
+
+  .OTPFormnew > .containerHead {
+    width: 100vw;
+    background-color: #f5f5f5;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 4rem !important;
+    margin-top: 0rem !important;
+    margin-bottom: 0rem;
+  }
+
+  .OTPFormnew > .containerHead > h2 {
+    font-size: 2.4rem;
+  }
+
+  .OTPFormnew > .containerBody {
+    padding: 5rem;
+    width: 95% !important;
+  }
+
+  .veriTextContainer > .veriText {
+    font-size: 2.8rem;
+  }
+
+  .veriTextContainer > .veriText2 {
+    font-size: 2rem;
+  }
+
+  .otpContainer > span {
+    font-size: 2.8rem;
+  }
+
+  .otpInputContainer > div > div > input {
+    width: 6rem !important;
+    height: 6rem !important;
+  }
+
+  .otpContainer > .otpContainer_text > .otpContainer_textOne {
+    font-size: 2rem;
+  }
+
+  .otpContainer > .otpContainer_text > .otpContainer_textTwo {
+    font-size: 2rem;
+  }
+
+  .otpContainer > .otpContainer_text > .otpContainer_textTwo > button {
+    font-size: 2rem;
+  }
+
+  .changeNum_inputDiv > .changeNum_inputImg {
+    height: 7rem;
+  }
+
+  .changeNum_inputDiv > .changeNum_inputImg > img {
+    width: 3rem;
+  }
+
+  .changeNum_inputDiv .changeNum_inputCc {
+    font-size: 2.4rem;
+  }
+
+  .changeNum_inputDiv > .changeNum_inputContainer {
+    height: 7rem;
+  }
+
+  .changeNum_inputDiv > .changeNum_inputContainer > .changeNum_input {
+    font-size: 2.4rem;
+    width: 15rem;
+  }
+
+  .changeNum_inputDiv > .changeNum_inputContainer > p {
+    font-size: 2.4rem;
+  }
+
+  .changeNum_inputDiv > .changeNum_inputContainer > span {
+    font-size: 2rem;
+  }
+
+  .containerBody > .changeNum_container > .changeNum_btn {
+    margin: 3rem 0;
+    padding: 2rem 5rem;
+    font-size: 2.2rem;
+  }
+
+  .changeNum_inputDiv > .errorsText {
+    top: -70px;
+    font-size: 2rem;
+  }
+
+  .changeNum_container > .changeNumHeading {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 425px) {
+  .otpInputContainer > div > div > input {
+    width: 5rem !important;
+    height: 5rem !important;
+  }
+
+  .OTPFormnew > .containerBody {
+    padding: 5rem;
+    width: 94% !important;
+  }
+}
+
+@media (max-width: 400px) {
+  .otpInputContainer > div > div > input {
+    width: 4rem !important;
+    height: 4rem !important;
+  }
+}
+
+@media (max-width: 375px) {
+  .OTPFormnew > .containerBody {
+    padding: 5rem;
+    width: 83% !important;
+  }
+}

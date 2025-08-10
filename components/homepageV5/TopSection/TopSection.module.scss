@@ -1,0 +1,228 @@
+@import "../../../styles/_responsive.scss";
+
+.banner__input--desktop {
+  display: none;
+}
+
+.banner {
+  padding: 10px 16px;
+  display: flex;
+  justify-content: center;
+
+  .banner__container {
+    width: 100%;
+  }
+}
+
+.banner__input {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 15px;
+  cursor: none;
+  padding: 11px 0;
+  border: 1px solid #d9d9d9;
+
+  > svg {
+    width: 15%;
+    height: 24px;
+    margin-left: 10px;
+  }
+
+  &__icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    // width: 30px;
+    width: auto;
+    height: 24px;
+    padding-right: 14px;
+    border-left: 1.75px solid #d9d9d9;
+    padding-left: 13px;
+
+    &__micIcon {
+      border: 1px solid;
+      display: flex;
+      flex-shrink: 0;
+    }
+  }
+
+  p {
+    flex: 1;
+    color: #616161;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 18px;
+    margin-top: 1px;
+  }
+
+  span {
+    color: #616161;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 18px;
+    transition: all 0.5s ease-in-out;
+  }
+  &__carousel {
+    position: relative;
+    height: 2em;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  &__carousel__item {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    opacity: 0;
+    transition: opacity 0.1s ease-in-out;
+  }
+
+  &__carousel__item.active {
+    top: 0;
+    opacity: 1;
+    transition-delay: 0.5s;
+    transition: all 0.5s ease-in-out;
+  }
+}
+
+.banner__options {
+  display: flex;
+  gap: 8px;
+
+  margin-top: 20px;
+}
+
+.banner__option {
+  background: #fff;
+
+  border: 1px solid #d9d9d9;
+  border-radius: 15px;
+  padding: 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  width: 100%;
+  text-decoration: none;
+
+  &--icon {
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &--icon:first-child > svg {
+    width: 30px;
+    height: auto;
+  }
+
+  &--icon:last-child > svg {
+    width: 29px;
+    height: 34px;
+  }
+
+  p {
+    color: #000000;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 18px;
+    display: flex;
+    align-items: center;
+  }
+}
+
+// @include respond(desktop)
+
+@media (min-width: 601px) {
+  .banner {
+  //   background: rgb(17, 68, 114);
+  //   background: linear-gradient(90deg, rgba(5,12,75,1) 35%, rgba(36,4,40,1) 100%);
+    padding: 0;
+    cursor: pointer;
+  }
+
+  .banner__input--desktop {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 20px;
+
+    h1 {
+      color: #fff;
+      font-weight: 600;
+      font-size: 24px;
+      line-height: 36px;
+    }
+  }
+
+  .banner__container {
+    // background: url("https://static-redcliffelabs.s3.amazonaws.com/media/gallary-file/None/cd5e8efe-25af-460e-921d-85c2cf3fb2a2.webp");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 1440px;
+    padding: 35px 0;
+
+    &__inputsContainer {
+      max-width: 1250px;
+      width: 100%;
+      &__inputs {
+        width: fit-content;
+      }
+    }
+  }
+
+  .banner__options {
+    width: 740px;
+    margin: auto;
+    margin-top: 20px;
+    gap: 20px;
+  }
+
+  .banner__option {
+    gap: 24px;
+
+    &--icon {
+      width: 62px;
+      height: 62px;
+      padding: 16px;
+    }
+
+    p {
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 27px;
+    }
+  }
+
+  .banner__input {
+    display: none;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  .banner__container {
+    background-position: 62%;
+    &__inputsContainer {
+      padding-left: 16px;
+    }
+  }
+
+  .banner__options {
+    width: 660px;
+  }
+}
+

@@ -1,0 +1,275 @@
+.success {
+  height: auto;
+}
+
+.bookingSummary {
+  padding: 2rem;
+  max-width: 1250px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.bookingDiv {
+  width: 100%;
+}
+
+.bookingHeader {
+  display: flex;
+  padding: 1rem;
+  align-items: center;
+  justify-content: space-around;
+  background: #f0f0f0f0;
+}
+
+.bookingSummary h1,
+.bookingSummary h2 {
+  font-size: 2.4rem;
+  font-weight: 500;
+}
+
+.bookingText {
+  font-size: 2rem;
+
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.bookingMain,
+.sampleCollect {
+  font-size: 1.6rem;
+  padding: 12px 0;
+}
+
+.bookingMainChild,
+.paymentDetails,
+.sampleCollect {
+  /* border: 1px solid; */
+  margin: 12px 0;
+  box-shadow: 1px 1px 1px solid;
+  border-radius: 5px;
+  padding: 12px;
+  /* box-shadow: 1px 0px 0px 1px; */
+  background: #fff;
+  box-shadow: 0px 3px 15px #00000029;
+}
+
+.colorBlue {
+  color: gray;
+  text-transform: lowercase;
+  white-space: nowrap;
+}
+
+.twoDiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* justify-content: stretch; */
+}
+
+.orderDetails {
+  padding: 1rem 0;
+}
+
+.userInfoCont {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.userInfoCont>p {
+  font-weight: 400;
+  font-size: 17px;
+  color: #2e2e2e;
+  position: relative;
+  top: 15px;
+  white-space: nowrap;
+}
+
+.userName {
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 2rem;
+}
+
+.userName>span {
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.paymentTop {
+  /* border-style: dashed; */
+  /* border-bottom: 1px dashed; */
+  /* height: 57px; */
+  display: flex;
+  /* border-bottom: 1px cornsilk; */
+  /* border-bottom: 1px solid; */
+  flex-direction: column;
+  justify-content: space-between;
+  /* border-style: dashed; */
+  /* border-bottom: 1px solid; */
+}
+
+.paymentTop>div:first-child>span:first-child {
+  width: 150px;
+  flex-shrink: 0;
+}
+
+.child {
+  display: flex;
+  justify-content: space-between;
+  gap: 100px;
+}
+
+.child>span:last-child {
+  text-align: right;
+}
+
+.orderAmount {
+  /* border-top: 1px dashed; */
+  /* border-bottom: 1px dashed; */
+  /* height: 72px; */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  /* margin: 1rem 0; */
+  padding: 1rem 0 0 1rem;
+}
+
+.totalPaid {
+  /* border-bottom: 1px dashed; */
+  padding-bottom: 9px;
+}
+
+.totalFinalAmount {
+  font-weight: 500;
+  padding: 1rem 0 0 1rem;
+}
+
+.totalFinalAmount>h4 {
+  font-weight: 500;
+}
+
+.testCont {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 0 0 1rem;
+  font-weight: 400;
+  gap: 100px;
+}
+
+.testCont>h4 {
+  font-weight: 400;
+}
+
+.patientNameAndTests {
+  margin-top: 10px;
+  display: flex;
+  gap: 5px;
+  flex-direction: column;
+}
+
+.patientNameAndTests>h4 {
+  font-weight: 400;
+  margin-top: 1rem;
+}
+
+.payButton__buy {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: #0e3f6c;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 23px;
+  color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+
+@media (max-width: 780px) {
+  .success>h1 {
+    font-size: 3rem;
+  }
+
+  /* .bookingSummary {
+    margin-top: 9rem;
+  } */
+
+  .bookingDiv {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+
+  .bookingSummary {
+    padding: 1rem 0;
+    width: 90vw;
+  }
+
+  .bookingSummary h1,
+  .bookingSummary h2 {
+    font-size: 20px;
+  }
+
+  .bookingDiv {
+    margin-top: 1rem;
+  }
+
+  .userInfoCont {
+    column-gap: 20px;
+  }
+
+  .userInfoCont>p {
+    font-size: 14px;
+    font-weight: 500;
+    top: 12px;
+  }
+
+  .testCont {
+    gap: 20px;
+  }
+
+  .paymentTop>div:first-child {
+    flex-direction: column;
+  }
+
+  .paymentTop>div:first-child>span:first-child {
+    font-weight: 500;
+  }
+
+  .paymentTop>div:first-child>span:last-child {
+    padding: 0 0 1rem 2rem;
+  }
+
+  .child {
+    gap: unset;
+  }
+
+  /* .child>span:first-child {
+    font-weight: 500;
+  } */
+
+  .child>span:last-child {
+    text-align: start;
+  }
+
+  .orderDetails {
+    padding: 1rem 0 0 0;
+  }
+
+  .orderAmount {
+    padding-top: 0;
+  }
+
+  .totalFinalAmount {
+    padding: 0 0 0 1rem;
+  }
+}
